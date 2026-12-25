@@ -1,7 +1,7 @@
 /* Kiểm tra toàn bộ nội dung bài và tạo data/index.js.
    Chạy: node tools/build-index.mjs          (lỗi nào cũng dừng, không ghi file)
          node tools/build-index.mjs --stats  (in thêm thống kê) */
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -86,6 +86,30 @@ for (const tr of Object.keys(TRACKS)) for (const file of readdirSync(join(data, 
   for (const [, v] of src.matchAll(/var\((--[a-z0-9-]+)/g)) if (!cssVars.has(v)) errs.push(`${f}: hình dùng biến màu ${v} không có trong style.css`);
   if (/<text[^>]* fill="/.test(src)) errs.push(`${f}: chữ trong hình phải tô bằng style="fill:…", thuộc tính fill bị CSS ghi đè`);
   try { vm.runInNewContext(src, { L: (id, o) => lesson(id, o, f) }, { filename: f }); } catch (e) { errs.push(`${f}: ${e.message}`); }
+}
+
+/* Phần giảng thêm: s = ý chính, x = giảng kỹ, v = bản dịch từng nhóm câu */
+const more = {}, groups = {};
+for (const tr of Object.keys(TRACKS)) for (const file of readdirSync(join(data, tr)).filter(x => x.endsWith('.js')).sort()) {
+  const f = `${tr}/${file.slice(0, -3)}`;
+  vm.runInNewContext(readFileSync(join(data, tr, file), 'utf8'), { L: (id, o) => { groups[id] = (o.q || []).filter(x => !Array.isArray(x)); } });
+  const p = join(data, 'more', tr, file); if (!existsSync(p)) continue;
+  const src = readFileSync(p, 'utf8'); hash.update(src);
+  try { vm.runInNewContext(src, { M: (id, o) => {
+    if (!les[id] || les[id].f !== f) return errs.push(`more/${f}: ${id} không thuộc file này`);
+    if (more[id]) errs.push(`more ${id}: khai báo hai lần`); more[id] = o; les[id].x = 1;
+    for (const k of Object.keys(o)) if (!['s', 'x', 'v'].includes(k)) errs.push(`more ${id}: mục "${k}" lạ`);
+    if (!Array.isArray(o.s) || o.s.length < 2) errs.push(`more ${id}: thiếu ý chính`);
+    [...(o.s || []), ...(o.x || []).flat(), ...(o.v || []).filter(z => z !== null)].forEach(z => typeof z !== 'string' || !text(z) ? errs.push(`more ${id}: có mục trống`) : tagsOk(z, `more ${id}`));
+    (o.x || []).forEach(z => { if (!Array.isArray(z) || z.length < 2) errs.push(`more ${id}: đoạn giảng "${z}" thiếu nội dung`); });
+    if ((o.v || []).length !== groups[id].length) errs.push(`more ${id}: có ${(o.v || []).length} bản dịch, bài có ${groups[id].length} đoạn`);
+    (o.v || []).forEach((v, i) => { const s = groups[id][i] && groups[id][i].s; if (s && v) { const w = z => z.trim().split(/\n+/).map(l => (l.trim().match(/^([FMN]\d?)[:：]/) || [])[1]).join(); if (w(s) !== w(v)) errs.push(`more ${id}: bản dịch ${i + 1} lệch lượt nói (${w(s)} / ${w(v)})`); } });
+  } }, { filename: 'more/' + f }); } catch (e) { errs.push(`more/${f}: ${e.message}`); }
+}
+{
+  const no = Object.keys(les).filter(id => !more[id]), nx = Object.keys(les).filter(id => (les[id].mode || 'lesson') === 'lesson' && more[id] && !more[id].x);
+  if (no.length) console.log(`Chưa có phần giảng thêm: ${no.length} bài (${no.slice(0, 5).join(', ')}…)`);
+  if (nx.length) console.log(`Bài học chưa có mục Giảng kỹ: ${nx.join(', ')}`);
 }
 
 const missing = [];

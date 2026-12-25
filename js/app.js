@@ -123,10 +123,22 @@
       <p class="muted">${ex === T.exam ? T.examNote : 'Ngày thi do bạn tự đặt trong Cài đặt.'}</p>
       ${T.rhythm ? `<section><h2>Nhịp trong tuần</h2><ol class="rhythm" style="--c:${T.color}">${T.rhythm.map(([d, x]) => `<li><small>${d}</small><b>${x}</b></li>`).join('')}</ol></section>` : ''}
       <section><h2>Các chặng và điều kiện qua chặng</h2><div class="phs">${T.phases.map((p, i) => `<article class="card phc" style="--c:${T.color}"><p class="ph-d">Chặng ${i + 1} · ${D.dm(p.from)} – ${D.dm(p.to)}</p><h3>${p.n}</h3><p>${p.goal}</p><ul class="gates">${p.gates.map(gateLine).join('')}</ul></article>`).join('')}</div><p class="muted">Tỷ lệ tính từ câu bạn trả lời trong 45 ngày gần nhất.</p></section>
-      <section><h2>Bài học theo ${T.weekly ? 'tuần' : 'chủ đề'}</h2><div class="line" style="--c:${T.color}">${chs.map(x => `<details class="chap ${x.dn === x.ls.length ? 'full' : ''}" ${x === cur ? 'open' : ''}><summary><i class="dot"></i><span><b>${T.weekly ? `Tuần ${x.ci + 1}: ` : ''}${x.c.t}</b><small>${D.dm(x.a)} – ${D.dm(x.b)} · ${x.dn}/${x.ls.length} bài${x.now ? ' · đang ở đây' : ''}</small></span></summary><ul class="lrows">${x.ls.map(row).join('')}</ul></details>`).join('')}<p class="endst"><i class="dot sq"></i><b>Thi ${D.dmy(ex)}</b></p></div></section>
+      <section><h2>Bài học theo ${T.weekly ? 'tuần' : 'chủ đề'}</h2><p class="acts"><a class="btn ghost" href="#/so-tay/${id}">Đọc sổ tay tóm tắt ý chính</a></p><div class="line" style="--c:${T.color}">${chs.map(x => `<details class="chap ${x.dn === x.ls.length ? 'full' : ''}" ${x === cur ? 'open' : ''}><summary><i class="dot"></i><span><b>${T.weekly ? `Tuần ${x.ci + 1}: ` : ''}${x.c.t}</b><small>${D.dm(x.a)} – ${D.dm(x.b)} · ${x.dn}/${x.ls.length} bài${x.now ? ' · đang ở đây' : ''}</small></span></summary><ul class="lrows">${x.ls.map(row).join('')}</ul></details>`).join('')}<p class="endst"><i class="dot sq"></i><b>Thi ${D.dmy(ex)}</b></p></div></section>
       <div class="cols"><section class="card"><h2>Việc cần làm ngoài bài học</h2><ul class="todos">${T.todos.map(x => todoItem({ ...x, tr: id })).join('')}</ul></section>
       <section class="card"><h2>Kỳ thi gồm những gì</h2><dl class="facts">${T.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></section></div>
       <section class="src"><h2>Nguồn và lưu ý</h2><p>${T.note}</p><ul>${T.sources.map(([a, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${a}</a></li>`).join('')}</ul></section>`;
+  }
+
+  /* ---------- Sổ tay tóm tắt ---------- */
+  async function digest(id) {
+    const T = TRACKS[id];
+    if (!T) { main.innerHTML = `<header class="ph"><h1>Sổ tay tóm tắt</h1><p>Ý chính của từng bài, gom theo tuần hoặc chủ đề. Dùng để đọc lướt trước giờ học và những ngày sát kỳ thi.</p></header><ul class="lrows">${TIDS.map(t => `<li><a class="lrow" href="#/so-tay/${t}">${badge(t)}<span class="lr-t"><b>${TRACKS[t].name}</b><small>${TRACKS[t].count} bài</small></span></a></li>`).join('')}</ul>`; return; }
+    main.innerHTML = wait;
+    await Promise.all([...new Set(ORDER[id].map(l => l.f))].map(f => QZ.load(ORDER[id].find(l => l.f === f).id)));
+    if (location.hash !== `#/so-tay/${id}`) return;
+    let k = 0, nx = ST.nextOf(id);
+    main.innerHTML = `<nav class="crumb"><a href="#/so-tay">Sổ tay</a><a href="#/lo-trinh/${id}">${T.name}</a></nav><header class="ph"><h1>Sổ tay ${T.name}</h1><p>Bấm vào tên bài để mở phần giảng kỹ và câu hỏi.</p></header>
+      <div class="digest" style="--c:${T.color}">${T.chapters.map((c, ci) => { const ls = ORDER[id].slice(k, k += c.n), on = nx ? ls.includes(nx) : !ci; return `<details class="card" ${on ? 'open' : ''}><summary>${T.weekly ? `Tuần ${ci + 1}: ` : ''}${c.t}</summary>${ls.map(l => { const s = QZ.more(l.id).s; return s ? `<section><h3><a href="${href(l)}">${l.t}</a></h3><ul>${s.map(x => `<li>${x}</li>`).join('')}</ul></section>` : ''; }).join('')}</details>`; }).join('')}</div>`;
   }
 
   /* ---------- Lịch tháng ---------- */
@@ -158,7 +170,7 @@
   function review() {
     const due = ST.dueCards(), total = Object.keys(ST.s.cards).length, wrong = ST.wrongList(), now = wrong.filter(q => ST.s.ans[q].d <= D.today());
     const has = id => Object.keys(TAGS).filter(t => TAGS[t].t === id && ORDER[id].some(l => l.q.includes(t) && (ST.isDone(l.id) || ST.dateOf(l.id) <= D.today())));
-    main.innerHTML = `<header class="ph"><h1>Ôn tập</h1><p>Câu sai quay lại sau 1, 3 rồi 7 ngày. Đúng ba lần liền thì ra khỏi sổ.</p></header>
+    main.innerHTML = `<header class="ph"><h1>Ôn tập</h1><p>Câu sai quay lại sau 1, 3 rồi 7 ngày. Đúng ba lần liền thì ra khỏi sổ.</p><p class="acts"><a class="btn ghost" href="#/so-tay">Mở sổ tay tóm tắt</a></p></header>
       <div class="cols"><section class="card"><h2>Thẻ nhớ</h2><p>${total ? `${due.length} thẻ đến hạn trong tổng số ${total} thẻ.` : 'Làm xong một bài có từ mới, thẻ của bài đó sẽ vào đây từ hôm sau.'}</p>${due.length ? '<a class="btn" href="#/the">Ôn thẻ</a>' : ''}</section>
       <section class="card"><h2>Sổ câu sai</h2><p>${wrong.length ? `${wrong.length} câu trong sổ, ${now.length} câu đến hạn làm lại.` : 'Chưa có câu sai nào được ghi.'}</p>${wrong.length ? '<a class="btn" href="#/luyen/sai">Làm lại câu sai</a>' : ''}</section></div>
       <section><h2>Luyện theo dạng câu</h2><p class="muted">Mỗi lượt 6 câu, lấy từ những bài đã đến lịch.</p>${TIDS.map(id => { const ts = has(id); return ts.length ? `<h3 class="tgh">${badge(id)}${TRACKS[id].name}</h3><ul class="tags">${ts.map(t => { const a = ST.recent([t]); return `<li><a href="#/luyen/${t}"><b>${TAGS[t].n}</b><small>${TAGS[t].d}</small><span>${a.enough ? `${a.p}%` : a.n ? `${a.n} câu` : 'chưa làm'}</span></a></li>`; }).join('')}</ul>` : ''; }).join('') || '<p class="card muted">Các dạng câu sẽ mở dần theo lịch học, bắt đầu từ 28/12.</p>'}</section>`;
@@ -271,11 +283,13 @@
     body.innerHTML = `
       <section class="goalbox"><h2>Mục tiêu</h2><ul>${(C.g || []).map(x => `<li>${x}</li>`).join('')}</ul></section>
       ${know ? `<section class="know"><h2>${mixed ? 'Trước khi làm' : 'Kiến thức'}</h2>${know}</section>` : ''}
+      ${test ? '' : QZ.deepBox(id) + QZ.sumBox(id)}
       ${mixed && l.mode === 'review' ? weekReport(l) : ''}
       ${hold ? `<section class="card" id="go"><h2>Sẵn sàng?</h2><p>${items.length} câu${C.lim ? `, gợi ý ${C.lim} phút` : ''}. Đồng hồ chỉ chạy sau khi bạn bấm Bắt đầu.</p><p class="acts"><button class="btn" type="button">Bắt đầu làm bài</button></p></section>` : ''}
       ${items.length ? `<section id="qsec" ${hold ? 'hidden' : ''}><h2>${test ? 'Đề luyện' : l.mode === 'review' ? 'Kiểm tra' : 'Câu hỏi luyện tập'}</h2>${test && !E.f ? `<p class="muted">${items.length} câu${C.lim ? `, gợi ý ${C.lim} phút` : ''}. Đáp án và giải thích hiện sau khi nộp bài.</p>` : ''}<div id="qs"></div></section>` : '<p class="card muted">Bài này lấy câu hỏi từ các bài bạn đã học. Hãy làm ít nhất một bài trước đó rồi quay lại.</p>'}
       ${!mixed && l.i > 0 ? `<section><h2>Ôn lại kiến thức cũ</h2>${extra.length ? '<div id="rv"></div>' : '<p class="muted">Chưa có câu cũ nào đến lúc ôn. Phần này lấy từ những câu bạn đã trả lời ở các ngày trước.</p>'}</section>` : ''}
       <div id="res"></div>
+      ${test ? '<div id="after"></div>' : ''}
       ${test && items.length && !E.f ? `<div class="subbar" ${hold ? 'hidden' : ''}><span id="clock"></span><span id="leftn"></span><button class="btn" type="button" id="submit">Nộp bài</button></div>` : ''}`;
 
     const allItems = mixed ? items : [...own, ...extra], groups = [];
@@ -297,6 +311,7 @@
       const p = E.n ? E.k / E.n : 1, nx = ST.on(D.today()).find(x => x.id !== id && !ST.isDone(x.id) && x.ready) || (next && next.ready ? next : null);
       $('#res').innerHTML = `<section class="card result" style="--c:${T.color}"><h2>${E.n ? `Đúng ${E.k}/${E.n} câu` : 'Đã xong bài'}</h2><p>${!E.n ? '' : p >= 0.8 ? 'Nắm khá chắc phần này.' : p >= 0.6 ? 'Đã hiểu phần chính. Đọc lại giải thích của các câu sai trước khi sang bài sau.' : 'Nên xem lại phần kiến thức rồi làm lại bài vào ngày mai.'}${low.length ? ` Câu sai rơi vào: ${low.map(([t]) => TAGS[t].n).join(', ')}.` : ''}${E.n && E.k < E.n ? ' Những câu này đã vào sổ câu sai và sẽ quay lại sau 1 ngày.' : ''}${l.c ? ` ${l.c} thẻ nhớ của bài sẽ đến hạn từ ngày mai.` : ''}</p>${E.h && E.h.length > 1 ? `<p class="muted">Các lần làm: ${E.h.slice(-5).map(([a, b, c]) => `${D.dm(a)}: ${b}/${c}`).join(' · ')}</p>` : ''}<p class="acts">${nx ? `<a class="btn" href="${href(nx)}">Tiếp: ${nx.t}</a>` : '<a class="btn" href="#/">Về hôm nay</a>'}<button class="btn ghost" type="button" id="redo">Làm lại bài</button></p></section>`;
       $('#redo').onclick = () => { E.a = {}; delete E.f; delete E.k; delete E.n; delete E.rv; delete E.ms; ST.save(); scrollTo(0, 0); lesson(id); };
+      if (test) $('#after').innerHTML = QZ.sumBox(id) + QZ.deepBox(id);          // đề: chỉ hiện sau khi nộp
       if (fresh) $('#res').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
     }
 
@@ -324,14 +339,14 @@
   /* ---------- Điều hướng ---------- */
   function notFound() { main.innerHTML = '<div class="card empty"><h1>Không có trang này</h1><p>Đường dẫn có thể đã cũ.</p><a class="btn" href="#/">Về hôm nay</a></div>'; }
   function stopClock() { clearInterval(timer); timer = null; }
-  const TITLES = { '': 'Hôm nay', 'lo-trinh': 'Lộ trình', lich: 'Lịch', 'on-tap': 'Ôn tập', 'tien-do': 'Tiến độ', 'cai-dat': 'Cài đặt', bai: 'Bài học', the: 'Thẻ nhớ', luyen: 'Luyện tập', no: 'Bài còn nợ' };
+  const TITLES = { '': 'Hôm nay', 'lo-trinh': 'Lộ trình', lich: 'Lịch', 'on-tap': 'Ôn tập', 'tien-do': 'Tiến độ', 'cai-dat': 'Cài đặt', bai: 'Bài học', the: 'Thẻ nhớ', luyen: 'Luyện tập', 'so-tay': 'Sổ tay tóm tắt', no: 'Bài còn nợ' };
   let first = true;
   async function route() {
     stopClock(); SAY.stop(); main.onclick = null;
     const [, a = '', b] = location.hash.split('/');
-    document.querySelectorAll('[data-nav]').forEach(x => { const on = x.dataset.nav === (a === 'bai' ? 'lo-trinh' : a === 'the' || a === 'luyen' ? 'on-tap' : a === 'no' ? '' : a); x.toggleAttribute('data-on', on); if (on) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); });
+    document.querySelectorAll('[data-nav]').forEach(x => { const on = x.dataset.nav === (a === 'bai' ? 'lo-trinh' : a === 'the' || a === 'luyen' || a === 'so-tay' ? 'on-tap' : a === 'no' ? '' : a); x.toggleAttribute('data-on', on); if (on) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); });
     scrollTo(0, 0);
-    const v = { '': home, 'lo-trinh': () => b ? track(b) : tracks(), lich: calendar, 'on-tap': review, 'tien-do': progress, 'cai-dat': settings, bai: () => lesson(b), the: cards, luyen: () => practice(b), no: debts }[a] || notFound;
+    const v = { '': home, 'lo-trinh': () => b ? track(b) : tracks(), lich: calendar, 'on-tap': review, 'tien-do': progress, 'cai-dat': settings, bai: () => lesson(b), the: cards, 'so-tay': () => digest(b), luyen: () => practice(b), no: debts }[a] || notFound;
     try { await v(); } catch (e) { console.error(e); main.innerHTML = fail(e); }
     const h = main.querySelector('h1'); document.title = `${a === 'bai' && LES[b] ? LES[b].t : a === 'lo-trinh' && TRACKS[b] ? TRACKS[b].name : TITLES[a] || 'Không có trang này'} · Đúng Tuyến`;
     if (h && !first) { h.tabIndex = -1; h.focus({ preventScroll: true }); } first = false;

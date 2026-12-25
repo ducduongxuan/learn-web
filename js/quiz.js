@@ -4,8 +4,9 @@
   const { LES } = ST;
 
   /* ---------- Tải nội dung theo nhu cầu ---------- */
-  const DATA = {}, files = {};
+  const DATA = {}, MORE = {}, files = {};
   window.L = (id, o) => { DATA[id] = o; };
+  window.M = (id, o) => { MORE[id] = o; };                    // phần giảng thêm: data/more/<tuyến>/*.js
   function loadFile(f) {
     return files[f] || (files[f] = new Promise((ok, no) => {
       const s = document.createElement('script');
@@ -14,7 +15,11 @@
       document.head.append(s);
     }));
   }
-  const load = async id => { if (!DATA[id]) await loadFile(LES[id].f); if (!DATA[id]) throw new Error('Bài này chưa có nội dung.'); return DATA[id]; };
+  const loadMore = id => MORE[id] || !LES[id].x ? Promise.resolve() : loadFile('more/' + LES[id].f).catch(() => {});   // thiếu phần giảng thêm thì bài vẫn mở được
+  const load = async id => { await Promise.all([DATA[id] || loadFile(LES[id].f), loadMore(id)]); if (!DATA[id]) throw new Error('Bài này chưa có nội dung.'); return DATA[id]; };
+  const more = id => MORE[id] || {};
+  const sumBox = id => { const s = more(id).s; return s ? `<section class="card sum"><h2>Ý chính cần nhớ</h2><ul>${s.map(x => `<li>${x}</li>`).join('')}</ul></section>` : ''; };
+  const deepBox = id => { const x = more(id).x; return x ? `<section class="deep"><h2>Giảng kỹ</h2>${x.map(([h, ...ps]) => `<h3>${h}</h3>${ps.map(p => `<p>${p}</p>`).join('')}`).join('')}</section>` : ''; };
 
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const attr = s => esc(String(s).replace(/<[^>]+>/g, ''));
@@ -70,10 +75,10 @@
     return { id, tag, T, g, q, o, c: Array.from({ length: m }, (_, k) => k), multi: m > 1, e, sp: SPOKEN.has(tag) || !!(g && g.sp) };
   }
   function build(lid, C) {
-    const out = []; let i = 0;
+    const out = [], v = more(lid).v || []; let i = 0, gi = 0;
     for (const x of C.q || []) {
       if (Array.isArray(x)) out.push(mk(lid, i++, x, null));
-      else { const g = Object.assign({ key: `${lid}~${i}` }, x); for (const y of x.q) out.push(mk(lid, i++, y, g)); }
+      else { const g = Object.assign({ key: `${lid}~${i}`, v: v[gi++] }, x); for (const y of x.q) out.push(mk(lid, i++, y, g)); }
     }
     return out;
   }
@@ -120,7 +125,7 @@
       let ctx = '';
       if (it.g && it.g.key !== last) {
         const g = it.g, lg = it.T.lang;
-        ctx = `<div class="ctx" data-g="${g.key}">${g.h ? `<p class="ctx-h">${g.h}</p>` : ''}${g.p ? `<div class="passage" lang="${lg.slice(0, 2)}">${paras(g.p)}</div>` : ''}${g.s ? player('g:' + g.key, true) + '<div class="tr" hidden></div>' : ''}</div>`;
+        ctx = `<div class="ctx" data-g="${g.key}">${g.h ? `<p class="ctx-h">${g.h}</p>` : ''}${g.p ? `<div class="passage" lang="${lg.slice(0, 2)}">${paras(g.p)}</div>` : ''}${g.s ? player('g:' + g.key, true) + '<div class="tr" hidden></div>' : ''}${g.v ? '<div class="vi" hidden></div>' : ''}</div>`;
       }
       last = it.g ? it.g.key : null; n++;
       const tg = TAGS[it.tag] || {};
@@ -160,6 +165,7 @@
       } else if (it.multi && o.mode === 'learn') fb.innerHTML = `<button type="button" class="btn" data-act="check" ${s.length === it.c.length ? '' : 'disabled'}>Kiểm tra</button>`;
       else fb.innerHTML = '';
       if (d && it.g && it.g.s) { const box = root.querySelector(`[data-g="${it.g.key}"] .tr`); if (box && box.hidden && items.filter(x => x.g && x.g.key === it.g.key).every(done)) { box.hidden = false; box.innerHTML = transcript(script(it.g.s), it.T.lang); } }
+      if (d && it.g && it.g.v) { const box = root.querySelector(`[data-g="${it.g.key}"] .vi`); if (box && box.hidden && items.filter(x => x.g && x.g.key === it.g.key).every(done)) { box.hidden = false; box.innerHTML = `<details><summary>Bản dịch tiếng Việt</summary>${script(it.g.v).map(([a, t]) => `<p>${it.g.s && a !== 'N' ? `<b>${{ F: 'Nữ', M: 'Nam' }[a[0]] || ''}${a[1] ? ' ' + a[1] : ''}:</b> ` : ''}${t}</p>`).join('')}</details>`; } }
     }
     items.forEach(draw);
 
@@ -217,5 +223,5 @@
     if (r === 'novoice' && window.toast) toast(`Thiết bị chưa có giọng đọc ${b.dataset.lang === 'ja-JP' ? 'tiếng Nhật' : 'tiếng Anh'}. Xem cách cài trong Cài đặt.`);
   });
 
-  window.QZ = { load, blocks, cardsOf, build, fetchItems, mount, esc, spk };
+  window.QZ = { load, more, sumBox, deepBox, blocks, cardsOf, build, fetchItems, mount, esc, spk };
 })();
