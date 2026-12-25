@@ -1,0 +1,103 @@
+/* Kiểm tra toàn bộ nội dung bài và tạo data/index.js.
+   Chạy: node tools/build-index.mjs          (lỗi nào cũng dừng, không ghi file)
+         node tools/build-index.mjs --stats  (in thêm thống kê) */
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import vm from 'node:vm';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..'), data = join(root, 'data');
+const box = { window: {} }; vm.createContext(box);
+vm.runInContext(readFileSync(join(data, 'tracks.js'), 'utf8'), box);
+const { TRACKS, TAGS } = box.window, errs = [], warns = [], les = {}, hash = createHash('sha1');
+const seenWord = new Map(), seenGram = new Map(), seenQ = new Map(), pad = n => String(n).padStart(2, '0');
+const BLOCKS = new Set(['p','h','ul','ol','tip','trap','table','flow','cmp','grid2','fig','read','ex','words','gram','terms']);
+
+const text = s => String(s).replace(/<[^>]+>/g, '').trim();
+function tagsOk(s, where) {                                      // thẻ HTML mở và đóng phải khớp
+  const st = []; for (const m of String(s).matchAll(/<(\/?)([a-z][a-z0-9]*)[^>]*?(\/?)>/gi)) {
+    const t = m[2].toLowerCase(); if (m[3] || ['br', 'hr', 'img', 'path', 'line', 'rect', 'circle', 'polyline'].includes(t) && !m[1]) continue;
+    if (!m[1]) st.push(t); else if (st.pop() !== t) return errs.push(`${where}: thẻ </${t}> không khớp`);
+  }
+  if (st.length) errs.push(`${where}: chưa đóng thẻ <${st.join('>, <')}>`);
+}
+
+function question(id, i, a, g, tr) {
+  const w = `${id}.${i}`, tag = a[0];
+  if (!TAGS[tag] || TAGS[tag].t !== tr) return errs.push(`${w}: dạng câu "${tag}" không thuộc ${tr}`), tag;
+  a.forEach(x => typeof x === 'string' && tagsOk(x, w));
+  if (tag === 'star') {
+    const [, pre, p, post, si, e] = a;
+    if (typeof pre !== 'string' || typeof post !== 'string' || !Array.isArray(p) || p.length !== 4 || new Set(p).size !== 4 || !(si >= 0 && si < 4)) errs.push(`${w}: câu ★ sai cấu trúc`);
+    if (!e) errs.push(`${w}: thiếu giải thích`);
+    return tag;
+  }
+  const [, q, o, e, x] = a;
+  if (!q || !text(q)) errs.push(`${w}: thiếu câu hỏi`);
+  if (!e || text(e).length < 12) errs.push(`${w}: thiếu giải thích`);
+  if (typeof o === 'string') { if (!'ĐSTF'.includes(o) || o.length !== 1) errs.push(`${w}: đáp án đúng/sai không hợp lệ`); }
+  else {
+    const want = { n1: tag === 'quick' ? [3] : [4], toeic: tag === 'p2' ? [3] : [4], pmp: [4, 5, 6], scrum: [3, 4, 5, 6] }[tr];
+    if (!Array.isArray(o) || !want.includes(o.length)) errs.push(`${w}: có ${o && o.length} lựa chọn, cần ${want.join('/')}`);
+    else { o.forEach(z => tagsOk(z, w)); if (new Set(o.map(z => text(z).toLowerCase())).size !== o.length) errs.push(`${w}: lựa chọn trùng nhau`); }
+    const m = (x && x.m) || 1; if (Array.isArray(o) && m >= o.length) errs.push(`${w}: số đáp án đúng không hợp lệ`);
+    if (Array.isArray(o) && m === 1 && tr !== 'n1' && o.every(z => text(z).length > 25)) { const L = o.map(z => text(z).length), mx = Math.max(...L.slice(1)); if (L[0] > mx * 1.45) warns.push(`${w}: đáp án đúng dài hơn hẳn các lựa chọn khác (${L.join(', ')})`); }
+  }
+  const key = text(q) + (g ? g.k0 : '') + (Array.isArray(o) ? text(o[0]) : o);
+  if (seenQ.has(key)) errs.push(`${w}: trùng câu ${seenQ.get(key)}`); else seenQ.set(key, w);
+  return tag;
+}
+
+function lesson(id, o, f) {
+  const m = id.match(/^([a-z0-9]+)-(\d\d)(?:-(\d))?$/), T = m && TRACKS[m[1]];
+  if (!T) return errs.push(`${id}: mã bài không hợp lệ`);
+  if (les[id]) errs.push(`${id}: bị khai báo hai lần`);
+  const no = T.weekly ? (+m[2] - 1) * 7 + +m[3] : +m[2]; if (!(no >= 1 && no <= T.count)) errs.push(`${id}: nằm ngoài ${T.count} bài của lộ trình`);
+  if (!o.t) errs.push(`${id}: thiếu tiêu đề`); if (!Array.isArray(o.g) || !o.g.length) errs.push(`${id}: thiếu mục tiêu`);
+  const mode = o.mode || 'lesson'; if (!['lesson', 'test', 'review'].includes(mode)) errs.push(`${id}: mode lạ`);
+  let cards = 0;
+  for (const b of o.k || []) {
+    if (!BLOCKS.has(b[0])) { errs.push(`${id}: khối "${b[0]}" lạ`); continue; }
+    tagsOk(JSON.stringify(b).replace(/\\"/g, '"'), `${id} [${b[0]}]`);
+    if (b[0] === 'words') b[1].forEach(r => { cards++; if (r.length !== 6 || r.some((z, i) => i !== 3 && !z)) errs.push(`${id}: từ "${r[0]}" thiếu cột`); if (seenWord.has(r[0])) errs.push(`${id}: từ "${r[0]}" đã có ở ${seenWord.get(r[0])}`); seenWord.set(r[0], id); });
+    if (b[0] === 'gram') b[1].forEach(r => { cards++; if (r.length < 6 || r.length % 2) errs.push(`${id}: ngữ pháp "${r[0]}" thiếu cột`); if (seenGram.has(r[0])) errs.push(`${id}: ngữ pháp "${r[0]}" đã có ở ${seenGram.get(r[0])}`); seenGram.set(r[0], id); });
+    if (b[0] === 'terms') b[1].forEach(r => { cards++; if (r.length < 2 || !r[1]) errs.push(`${id}: thuật ngữ "${r[0]}" thiếu nghĩa`); });
+    if (b[0] === 'table') b[2].forEach(r => { if (r.length !== b[1].length) errs.push(`${id}: bảng lệch số cột ở dòng "${text(r[0])}"`); });
+  }
+  const q = []; let i = 0;
+  for (const x of o.q || []) {
+    if (Array.isArray(x)) q.push(question(id, i++, x, null, m[1]));
+    else {
+      if (!x.p && !x.s) errs.push(`${id}: nhóm câu thiếu đoạn văn hoặc lời thoại`);
+      x.k0 = (x.p || x.s || '').slice(0, 30); if (x.p) tagsOk(x.p, `${id} đoạn văn`);
+      if (x.s) x.s.trim().split(/\n+/).forEach(l => { if (!/^[FMN]\d?[:：]/.test(l.trim())) errs.push(`${id}: lời thoại thiếu người nói: "${l.trim().slice(0, 24)}"`); });
+      for (const y of x.q) q.push(question(id, i++, y, x, m[1]));
+    }
+  }
+  if (mode === 'lesson' && !q.length) errs.push(`${id}: bài học không có câu hỏi`);
+  if (mode !== 'lesson' && !q.length && !o.pick) errs.push(`${id}: bài kiểm tra không có câu nào`);
+  les[id] = { t: o.t, g: o.g && o.g[0], f, q }; if (o.m) les[id].m = o.m; if (cards) les[id].c = cards; if (mode !== 'lesson') les[id].mode = mode;
+}
+
+for (const tr of Object.keys(TRACKS)) for (const file of readdirSync(join(data, tr)).filter(x => x.endsWith('.js')).sort()) {
+  const src = readFileSync(join(data, tr, file), 'utf8'), f = `${tr}/${file.slice(0, -3)}`; hash.update(src);
+  try { vm.runInNewContext(src, { L: (id, o) => lesson(id, o, f) }, { filename: f }); } catch (e) { errs.push(`${f}: ${e.message}`); }
+}
+
+const missing = [];
+for (const T of Object.values(TRACKS)) {
+  const slots = T.chapters.reduce((a, c) => a + c.n, 0); if (slots !== T.count) errs.push(`${T.id}: các chương có ${slots} bài, khai báo ${T.count}`);
+  if (T.seg) { let n = 0; for (const [a, b, ds] of T.seg) for (let d = new Date(a + 'T12:00Z'); d <= new Date(b + 'T12:00Z'); d.setUTCDate(d.getUTCDate() + 1)) if (ds.includes(d.getUTCDay() || 7)) n++; if (n !== T.count) errs.push(`${T.id}: lịch có ${n} ngày học, cần ${T.count}`); }
+  for (let i = 0; i < T.count; i++) { const id = T.weekly ? `${T.id}-${pad(Math.floor(i / 7) + 1)}-${i % 7 + 1}` : `${T.id}-${pad(i + 1)}`; if (!les[id]) missing.push(id); }
+}
+warns.forEach(w => console.log('Lưu ý  ' + w));
+if (missing.length) console.log(`Chưa soạn ${missing.length} bài: ${missing.slice(0, 6).join(', ')}${missing.length > 6 ? '…' : ''}`);
+if (process.argv.includes('--stats')) for (const T of Object.values(TRACKS)) {
+  const ls = Object.entries(les).filter(([id]) => id.startsWith(T.id + '-')), c = {}; ls.forEach(([, l]) => l.q.forEach(t => { c[t] = (c[t] || 0) + 1; }));
+  console.log(`${T.name}: ${ls.length}/${T.count} bài, ${Object.values(c).reduce((a, b) => a + b, 0)} câu, ${ls.reduce((a, [, l]) => a + (l.c || 0), 0)} thẻ | ${Object.entries(c).map(([k, v]) => `${k} ${v}`).join(', ')}`);
+}
+if (errs.length) { errs.forEach(e => console.error('LỖI    ' + e)); console.error(`${errs.length} lỗi, chưa ghi data/index.js`); process.exit(1); }
+const sorted = Object.fromEntries(Object.entries(les).sort(([a], [b]) => a.localeCompare(b)));
+writeFileSync(join(data, 'index.js'), `/* Tạo tự động bởi tools/build-index.mjs, không sửa tay. */\nwindow.INDEX = ${JSON.stringify({ v: hash.digest('hex').slice(0, 8), les: sorted })};\n`);
+console.log(`Xong: ${Object.keys(les).length} bài, ${seenQ.size} câu hỏi, ${seenWord.size} từ, ${seenGram.size} mẫu ngữ pháp.`);
