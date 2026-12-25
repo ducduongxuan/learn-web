@@ -12,6 +12,7 @@ const box = { window: {} }; vm.createContext(box);
 vm.runInContext(readFileSync(join(data, 'tracks.js'), 'utf8'), box);
 const { TRACKS, TAGS } = box.window, errs = [], warns = [], les = {}, hash = createHash('sha1');
 const seenWord = new Map(), seenGram = new Map(), seenQ = new Map(), pad = n => String(n).padStart(2, '0');
+const cssVars = new Set([...readFileSync(join(root, 'css/style.css'), 'utf8').matchAll(/(--[a-z0-9-]+)\s*:/g)].map(m => m[1]));
 const BLOCKS = new Set(['p','h','ul','ol','tip','trap','table','flow','cmp','grid2','fig','read','ex','words','gram','terms']);
 
 const text = s => String(s).replace(/<[^>]+>/g, '').trim();
@@ -82,6 +83,8 @@ function lesson(id, o, f) {
 
 for (const tr of Object.keys(TRACKS)) for (const file of readdirSync(join(data, tr)).filter(x => x.endsWith('.js')).sort()) {
   const src = readFileSync(join(data, tr, file), 'utf8'), f = `${tr}/${file.slice(0, -3)}`; hash.update(src);
+  for (const [, v] of src.matchAll(/var\((--[a-z0-9-]+)/g)) if (!cssVars.has(v)) errs.push(`${f}: hình dùng biến màu ${v} không có trong style.css`);
+  if (/<text[^>]* fill="/.test(src)) errs.push(`${f}: chữ trong hình phải tô bằng style="fill:…", thuộc tính fill bị CSS ghi đè`);
   try { vm.runInNewContext(src, { L: (id, o) => lesson(id, o, f) }, { filename: f }); } catch (e) { errs.push(`${f}: ${e.message}`); }
 }
 
