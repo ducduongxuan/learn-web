@@ -89,7 +89,7 @@
     return out;
   }
 
-  const num = s => { const t = String(s).replace(/[,$%€£¥\s]|USD|ngày|tuần/g, ''); return /^-?\d+(\.\d+)?$/.test(t) ? parseFloat(t) : NaN; };
+  const num = s => { const t = String(s).replace(/[,$%€£¥\s[\]]|USD|ngày|tuần/g, ''); return /^-?\d+(\.\d+)?$/.test(t) ? parseFloat(t) : NaN; };
   function order(it) {
     const ix = it.o.map((_, i) => i);
     if (it.fix) return ix;
