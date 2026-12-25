@@ -16,7 +16,7 @@ Web tĩnh (HTML/CSS/JS thuần) chạy trên **GitHub Pages**.
 - **Hôm nay**: bài cần học, thẻ và câu sai đến hạn, việc cần làm (đăng ký thi, thi thử…).
 - **Lộ trình**: từng chặng, điều kiện qua chặng, danh sách bài, cấu trúc đề, nguồn đối chiếu.
 - **Bài học**: mục tiêu → kiến thức → câu hỏi có giải thích → ôn lại kiến thức cũ.
-- **Đề tuần** (Thứ Bảy) có đồng hồ, chỉ hiện đáp án sau khi nộp. **Ôn tuần** (Chủ nhật) chọn câu theo lỗi của bạn.
+- **Đề tuần** (Thứ Bảy) và các bài N1 bấm giờ từ tháng 5: đồng hồ chạy khi bấm *Bắt đầu*, đáp án chỉ hiện sau khi nộp. **Ôn tuần** (Chủ nhật) chọn câu theo lỗi của bạn.
 - Bài chỉ được tính là xong khi đã trả lời hết câu hỏi. Dạng nào chưa đủ 5 câu thì ghi "chưa đủ dữ liệu".
 - Câu sai quay lại sau 1, 3, 7 ngày; đúng ba lần liền mới ra khỏi sổ.
 

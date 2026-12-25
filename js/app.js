@@ -267,15 +267,16 @@
     E.rv = extra.map(x => x.id);
     if (location.hash !== `#/bai/${id}`) return;
     const know = QZ.blocks(C.k, T.lang), mixed = l.mode !== 'lesson', items = mixed ? [...own, ...extra] : own;
-    const body = $('#body');
+    const body = $('#body'), hold = test && items.length > 0 && !E.f && !E.ms && !Object.keys(E.a).length;   // chưa bấm Bắt đầu
     body.innerHTML = `
       <section class="goalbox"><h2>Mục tiêu</h2><ul>${(C.g || []).map(x => `<li>${x}</li>`).join('')}</ul></section>
       ${know ? `<section class="know"><h2>${mixed ? 'Trước khi làm' : 'Kiến thức'}</h2>${know}</section>` : ''}
       ${mixed && l.mode === 'review' ? weekReport(l) : ''}
-      ${items.length ? `<section><h2>${test ? 'Đề luyện' : l.mode === 'review' ? 'Kiểm tra' : 'Câu hỏi luyện tập'}</h2>${test && !E.f ? `<p class="muted">${items.length} câu${C.lim ? `, gợi ý ${C.lim} phút` : ''}. Đáp án và giải thích hiện sau khi nộp bài.</p>` : ''}<div id="qs"></div></section>` : '<p class="card muted">Bài này lấy câu hỏi từ các bài bạn đã học. Hãy làm ít nhất một bài trước đó rồi quay lại.</p>'}
+      ${hold ? `<section class="card" id="go"><h2>Sẵn sàng?</h2><p>${items.length} câu${C.lim ? `, gợi ý ${C.lim} phút` : ''}. Đồng hồ chỉ chạy sau khi bạn bấm Bắt đầu.</p><p class="acts"><button class="btn" type="button">Bắt đầu làm bài</button></p></section>` : ''}
+      ${items.length ? `<section id="qsec" ${hold ? 'hidden' : ''}><h2>${test ? 'Đề luyện' : l.mode === 'review' ? 'Kiểm tra' : 'Câu hỏi luyện tập'}</h2>${test && !E.f ? `<p class="muted">${items.length} câu${C.lim ? `, gợi ý ${C.lim} phút` : ''}. Đáp án và giải thích hiện sau khi nộp bài.</p>` : ''}<div id="qs"></div></section>` : '<p class="card muted">Bài này lấy câu hỏi từ các bài bạn đã học. Hãy làm ít nhất một bài trước đó rồi quay lại.</p>'}
       ${!mixed && l.i > 0 ? `<section><h2>Ôn lại kiến thức cũ</h2>${extra.length ? '<div id="rv"></div>' : '<p class="muted">Chưa có câu cũ nào đến lúc ôn. Phần này lấy từ những câu bạn đã trả lời ở các ngày trước.</p>'}</section>` : ''}
       <div id="res"></div>
-      ${test && items.length && !E.f ? `<div class="subbar"><span id="clock"></span><span id="leftn"></span><button class="btn" type="button" id="submit">Nộp bài</button></div>` : ''}`;
+      ${test && items.length && !E.f ? `<div class="subbar" ${hold ? 'hidden' : ''}><span id="clock"></span><span id="leftn"></span><button class="btn" type="button" id="submit">Nộp bài</button></div>` : ''}`;
 
     const allItems = mixed ? items : [...own, ...extra], groups = [];
     const onAnswer = (it, sel, peek) => {
@@ -304,7 +305,9 @@
       const lim = (C.lim || 0) * 60, clk = $('#clock'), n0 = groups[0].left();
       $('#leftn').textContent = n0 ? `Còn ${n0} câu` : 'Đã trả lời hết';
       const tick = () => { if (document.hidden) return; E.ms = (E.ms || 0) + 1; const r = lim ? lim - E.ms : E.ms, a = Math.abs(r); clk.textContent = `${r < 0 ? 'Quá giờ ' : ''}${Math.floor(a / 60)}:${String(a % 60).padStart(2, '0')}`; clk.classList.toggle('late', r < 0); if (E.ms % 10 === 0) ST.save(); };
-      tick(); timer = setInterval(tick, 1000);
+      const begin = () => { tick(); timer = setInterval(tick, 1000); };
+      if (hold) $('#go button').onclick = () => { $('#go').remove(); $('#qsec').hidden = false; $('.subbar').hidden = false; begin(); ST.save(); $('#qsec').scrollIntoView({ block: 'start' }); const h = $('#qsec h2'); h.tabIndex = -1; h.focus({ preventScroll: true }); };
+      else begin();
       $('#submit').onclick = () => { const n = groups[0].left(); if (n && !confirm(`Còn ${n} câu chưa trả lời. Vẫn nộp bài?`)) { const f = groups[0].firstLeft(); f && f.scrollIntoView({ block: 'center' }); return; } finish(true); };
     }
     if (!E.f && D.today() > d && !Object.keys(E.a).length) body.insertAdjacentHTML('beforeend', '<p class="acts"><button class="btn ghost" type="button" id="skip">Bỏ qua bài này</button></p>');

@@ -212,6 +212,7 @@ thead th { background: var(--soft); font-size: .86rem; } tbody th { font-weight:
 .sign nav a { display: flex; align-items: center; gap: 10px; padding: 12px 18px; color: var(--ink); text-decoration: none; font-weight: 600; min-height: 48px; text-align: left; }
 .sign nav a:last-child { justify-content: flex-end; text-align: right; } .sign nav a:hover small { text-decoration: underline; } .sign nav small { font-size: .84rem; line-height: 1.35; }
 #body { max-width: 780px; margin: 0 auto; }
+[hidden] { display: none !important; }
 .goalbox { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 18px 20px; }
 .goalbox h2 { font-size: 1.05rem; margin-bottom: 8px !important; } .goalbox li { position: relative; padding: 3px 0 3px 22px; }
 .goalbox li::before { content: ""; position: absolute; left: 2px; top: 13px; width: 9px; height: 9px; border: 2px solid var(--mut); border-radius: 50%; }
