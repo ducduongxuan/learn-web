@@ -279,17 +279,18 @@
     E.rv = extra.map(x => x.id);
     if (location.hash !== `#/bai/${id}`) return;
     const know = QZ.blocks(C.k, T.lang), mixed = l.mode !== 'lesson', items = mixed ? [...own, ...extra] : own;
+    const late = test || !!(QZ.more(id).v || []).length;
     const body = $('#body'), hold = test && items.length > 0 && !E.f && !E.ms && !Object.keys(E.a).length;   // chưa bấm Bắt đầu
     body.innerHTML = `
       <section class="goalbox"><h2>Mục tiêu</h2><ul>${(C.g || []).map(x => `<li>${x}</li>`).join('')}</ul></section>
       ${know ? `<section class="know"><h2>${mixed ? 'Trước khi làm' : 'Kiến thức'}</h2>${know}</section>` : ''}
-      ${test ? '' : QZ.deepBox(id) + QZ.sumBox(id)}
+      ${late ? '' : QZ.deepBox(id) + QZ.sumBox(id)}
       ${mixed && l.mode === 'review' ? weekReport(l) : ''}
       ${hold ? `<section class="card" id="go"><h2>Sẵn sàng?</h2><p>${items.length} câu${C.lim ? `, gợi ý ${C.lim} phút` : ''}. Đồng hồ chỉ chạy sau khi bạn bấm Bắt đầu.</p><p class="acts"><button class="btn" type="button">Bắt đầu làm bài</button></p></section>` : ''}
       ${items.length ? `<section id="qsec" ${hold ? 'hidden' : ''}><h2>${test ? 'Đề luyện' : l.mode === 'review' ? 'Kiểm tra' : 'Câu hỏi luyện tập'}</h2>${test && !E.f ? `<p class="muted">${items.length} câu${C.lim ? `, gợi ý ${C.lim} phút` : ''}. Đáp án và giải thích hiện sau khi nộp bài.</p>` : ''}<div id="qs"></div></section>` : '<p class="card muted">Bài này lấy câu hỏi từ các bài bạn đã học. Hãy làm ít nhất một bài trước đó rồi quay lại.</p>'}
       ${!mixed && l.i > 0 ? `<section><h2>Ôn lại kiến thức cũ</h2>${extra.length ? '<div id="rv"></div>' : '<p class="muted">Chưa có câu cũ nào đến lúc ôn. Phần này lấy từ những câu bạn đã trả lời ở các ngày trước.</p>'}</section>` : ''}
       <div id="res"></div>
-      ${test ? '<div id="after"></div>' : ''}
+      ${late ? `<div id="after">${test || !QZ.more(id).x || E.f ? '' : '<p class="muted">Phần Giảng kỹ và Ý chính của bài này hiện ra khi bạn trả lời hết câu hỏi, để không lộ đáp án.</p>'}</div>` : ''}
       ${test && items.length && !E.f ? `<div class="subbar" ${hold ? 'hidden' : ''}><span id="clock"></span><span id="leftn"></span><button class="btn" type="button" id="submit">Nộp bài</button></div>` : ''}`;
 
     const allItems = mixed ? items : [...own, ...extra], groups = [];
@@ -311,7 +312,7 @@
       const p = E.n ? E.k / E.n : 1, nx = ST.on(D.today()).find(x => x.id !== id && !ST.isDone(x.id) && x.ready) || (next && next.ready ? next : null);
       $('#res').innerHTML = `<section class="card result" style="--c:${T.color}"><h2>${E.n ? `Đúng ${E.k}/${E.n} câu` : 'Đã xong bài'}</h2><p>${!E.n ? '' : p >= 0.8 ? 'Nắm khá chắc phần này.' : p >= 0.6 ? 'Đã hiểu phần chính. Đọc lại giải thích của các câu sai trước khi sang bài sau.' : 'Nên xem lại phần kiến thức rồi làm lại bài vào ngày mai.'}${low.length ? ` Câu sai rơi vào: ${low.map(([t]) => TAGS[t].n).join(', ')}.` : ''}${E.n && E.k < E.n ? ' Những câu này đã vào sổ câu sai và sẽ quay lại sau 1 ngày.' : ''}${l.c ? ` ${l.c} thẻ nhớ của bài sẽ đến hạn từ ngày mai.` : ''}</p>${E.h && E.h.length > 1 ? `<p class="muted">Các lần làm: ${E.h.slice(-5).map(([a, b, c]) => `${D.dm(a)}: ${b}/${c}`).join(' · ')}</p>` : ''}<p class="acts">${nx ? `<a class="btn" href="${href(nx)}">Tiếp: ${nx.t}</a>` : '<a class="btn" href="#/">Về hôm nay</a>'}<button class="btn ghost" type="button" id="redo">Làm lại bài</button></p></section>`;
       $('#redo').onclick = () => { E.a = {}; delete E.f; delete E.k; delete E.n; delete E.rv; delete E.ms; ST.save(); scrollTo(0, 0); lesson(id); };
-      if (test) $('#after').innerHTML = QZ.sumBox(id) + QZ.deepBox(id);          // đề: chỉ hiện sau khi nộp
+      if (late) $('#after').innerHTML = QZ.sumBox(id) + QZ.deepBox(id);          // đề và bài có đoạn văn, bài nghe: hiện sau khi làm xong
       if (fresh) $('#res').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
     }
 
