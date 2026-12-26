@@ -2,7 +2,7 @@
 M('n1-21-1', {
   s: [`繰り上げる: dời lên sớm hơn. 繰り下げる: lùi lại.`, `見送る: lần này không làm (ngoài nghĩa tiễn).`, `折り返す: gọi lại; 差し替える: thay cái cũ bằng cái mới.`, `段取り trình tự, 見積もり báo giá, 立て込む dồn dập.`],
   x: [
-    [`Vì sao 上げる lại là sớm?`, `Hình dung lịch viết từ trên xuống dưới: dòng trên là giờ sớm, dòng dưới là giờ muộn. Đẩy lên (上げる) là sớm hơn, đẩy xuống (下げる) là muộn hơn. Người Việt hay nói “dời lên thứ Sáu” với nghĩa muộn hơn, nên rất dễ nhầm.`],
+    [`Vì sao 上げる lại là sớm?`, `Hình dung lịch viết từ trên xuống dưới: dòng trên là giờ sớm, dòng dưới là giờ muộn. Đẩy lên (上げる) là sớm hơn, đẩy xuống (下げる) là muộn hơn. Đừng dịch từng chữ, hãy nhớ hình ảnh tờ lịch này.`],
     [`Nghĩa trong công việc của từ quen`, `今回は<b>見送ります</b>: lần này chúng tôi không nhận. 後ほど<b>折り返します</b>: lát nữa tôi gọi lại. 予定が<b>立て込んで</b>います: lịch kín. Cả ba là cách từ chối hoặc hoãn lịch sự, và thường quyết định đáp án phần nghe.`]
   ]
 });

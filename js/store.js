@@ -53,7 +53,7 @@
       const id = T.weekly ? n1id(i) : `${T.id}-${pad(i + 1)}`;
       const meta = (window.INDEX && INDEX.les[id]) || null;
       LES[id] = { id, tr: T.id, i, ch: c, no: i + 1, t: meta ? meta.t : 'Đang soạn', g: meta ? meta.g : '', m: (meta && meta.m) || T.mins,
-        f: meta && meta.f, q: meta ? meta.q : [], c: meta ? meta.c || 0 : 0, mode: meta ? meta.mode || 'lesson' : 'lesson', ready: !!meta };
+        f: meta && meta.f, q: meta ? meta.q : [], c: meta ? meta.c || 0 : 0, mode: meta ? meta.mode || 'lesson' : 'lesson', ready: !!meta, x: !!(meta && meta.x) };
       ORDER[T.id].push(LES[id]);
     }
   }

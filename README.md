@@ -15,7 +15,9 @@ Web tĩnh (HTML/CSS/JS thuần) chạy trên **GitHub Pages**.
 
 - **Hôm nay**: bài cần học, thẻ và câu sai đến hạn, việc cần làm (đăng ký thi, thi thử…).
 - **Lộ trình**: từng chặng, điều kiện qua chặng, danh sách bài, cấu trúc đề, nguồn đối chiếu.
-- **Bài học**: mục tiêu → kiến thức → câu hỏi có giải thích → ôn lại kiến thức cũ.
+- **Bài học**: mục tiêu → kiến thức → Giảng kỹ → Ý chính cần nhớ → câu hỏi có giải thích → ôn lại kiến thức cũ.
+- Bài đọc, bài nghe và đề: **bản dịch tiếng Việt** hiện khi trả lời xong các câu của đoạn đó; Giảng kỹ và Ý chính hiện khi làm xong bài, để không lộ đáp án.
+- **Sổ tay tóm tắt** (`#/so-tay`): ý chính của mọi bài, gom theo tuần hoặc chủ đề.
 - **Đề tuần** (Thứ Bảy) và các bài N1 bấm giờ từ tháng 5: đồng hồ chạy khi bấm *Bắt đầu*, đáp án chỉ hiện sau khi nộp. **Ôn tuần** (Chủ nhật) chọn câu theo lỗi của bạn.
 - Bài chỉ được tính là xong khi đã trả lời hết câu hỏi. Dạng nào chưa đủ 5 câu thì ghi "chưa đủ dữ liệu".
 - Câu sai quay lại sau 1, 3, 7 ngày; đúng ba lần liền mới ra khỏi sổ.
@@ -72,6 +74,16 @@ L('n1-01-1', {                       // n1-<tuần>-<thứ 1..7>; các tuyến k
 });
 ```
 
+Phần giảng thêm nằm trong `data/more/<tuyến>/<cùng tên file>.js`:
+
+```js
+M('n1-01-3', {
+  s: [`Ý chính 1`, `Ý chính 2`],                          // bắt buộc, từ 2 ý
+  x: [[`Tiêu đề đoạn giảng`, `đoạn 1`, `đoạn 2`]],       // Giảng kỹ
+  v: [`Bản dịch đoạn thứ nhất`, null]                    // một mục cho mỗi đoạn văn/bài nghe trong q, đúng thứ tự; null = không dịch
+});                                                      // bài nghe: giữ nhãn F: M: F2:… đúng lượt như bản gốc
+```
+
 Mã dạng câu (`kanji`, `sth`, `pr6`…) khai báo trong `data/tracks.js`. Không đổi thứ tự câu trong bài đã đăng, vì tiến độ
 của người học gắn với số thứ tự câu; thêm câu mới thì viết vào cuối.
 
@@ -91,6 +103,7 @@ js/quiz.js             vẽ kiến thức, vẽ và chấm câu hỏi
 js/app.js              các trang
 data/tracks.js         4 lộ trình: mục tiêu, chặng, mốc việc, cấu trúc đề, nguồn
 data/<tuyến>/*.js      nội dung bài
+data/more/<tuyến>/*.js ý chính, giảng kỹ, bản dịch
 data/index.js          chỉ mục, tạo tự động
 tools/build-index.mjs  kiểm tra nội dung và tạo chỉ mục
 ```

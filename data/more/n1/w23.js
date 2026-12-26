@@ -3,7 +3,7 @@ M('n1-23-1', {
   s: [`Năm bẫy: âm đục, âm dài ngắn, âm ngắt, hai âm On, âm Kun gần nhau.`, `廃止 はいし, 顕著 けんちょ, 匹敵 ひってき, 施行 しこう, 軽率 けいそつ.`, `Học đọc theo cụm: 規制を廃止する.`],
   x: [
     [`Vì sao người Việt hay sai âm dài?`, `Tiếng Việt không phân biệt nghĩa bằng độ dài nguyên âm, nên tai ta bỏ qua. Gõ tay theo từng phách khi đọc: け-ん-ち-ょ là ba phách (ちょ là một), じょ-う-ち-ょ cũng ba phách nhưng khác chỗ kéo. Gõ sai số phách là biết mình đọc sai.`],
-    [`Khi nào có âm ngắt?`, `Âm On kết thúc bằng ち, つ, く thường biến thành っ trước k, s, t, p: 画期 (かく + き → かっき), 匹敵 (ひつ + てき → ひってき), 撤回 (てつ + かい → てっかい). Quy tắc này giúp đoán đúng phần lớn từ lạ.`],
+    [`Khi nào có âm ngắt?`, `Âm On kết thúc bằng つ, ち thường biến thành っ trước hàng k, s, t, h: 匹敵 (ひつ + てき → ひってき), 撤回 (てつ + かい → てっかい). Âm kết thúc bằng く chỉ biến như vậy trước hàng k: 画期 (かく + き → かっき), còn 学生 vẫn là がくせい. Quy tắc này giúp đoán đúng nhiều từ lạ, nhưng vẫn có ngoại lệ.`],
     [`Đọc cả bốn lựa chọn`, `Các lựa chọn sai chỉ khác một âm. Trước khi chọn, nói thầm cả từ trong câu, không nhìn lựa chọn. Rồi mới tìm cái khớp với âm mình vừa nói. Nhìn lựa chọn trước sẽ làm bạn thấy cái nào cũng quen.`]
   ]
 });
