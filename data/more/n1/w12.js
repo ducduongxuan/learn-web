@@ -1,6 +1,6 @@
 /* Giảng thêm: N1 tuần 12 */
 M('n1-12-1', {
-  s: [`一概に luôn kéo theo phủ định: 一概に〜とは言えない.`, `強いて言えば: nếu cố phải nói thì.`, `ことごとく đi với kết quả, hay là kết quả xấu.`, `あえて: biết là khó, là lạ mà vẫn cố ý làm.`],
+  s: [`一概に thường kéo theo phủ định (〜とは言えない) hoặc lời cảnh báo (〜と決めつけるのは危険だ).`, `強いて言えば: nếu cố phải nói thì.`, `ことごとく đi với kết quả, hay là kết quả xấu.`, `あえて: biết là khó, là lạ mà vẫn cố ý làm.`],
   x: [
     [`Phó từ là lời báo trước`, `Tiếng Nhật để động từ ở cuối câu nên người nghe phải chờ. Phó từ đứng đầu câu báo trước phần cuối: nghe 一概に là biết sắp có “không thể nói”, nghe 強いて là biết sắp có “nếu phải chọn thì”. Nắm được cặp này, bạn đoán được câu trước khi nó kết thúc.`],
     [`あえて, わざわざ, わざと`, `<b>わざと</b>: cố tình, thường là trò xấu. <b>わざわざ</b>: bỏ công làm việc đáng ra không cần. <b>あえて</b>: đã cân nhắc, biết bất lợi mà vẫn chọn: あえて反対意見を言う. Từ thứ ba có sắc thái can đảm, có chủ kiến.`],

@@ -23,7 +23,7 @@ Riêng với sách chưa có người đặt trước kế tiếp, có thể gia
   x: [
     [`Mổ xẻ câu khó`, `<b>中身はとうに空になっていると知っていても、入れ物まで消えてしまうと…</b> とうに là “từ lâu rồi”. まで là “đến cả”: mất kỷ niệm đã đành, đến cái vỏ cũng mất. <b>初めて</b> đi với nó tạo ý “phải tới lúc ấy mới”.`],
     [`Đọc ẩn dụ`, `Khi tác giả nói A là B mà hai thứ không giống nhau (nơi chốn là chiếc hộp), hãy lập bảng nhỏ: hộp = quán, đồ bên trong = thời gian với bạn. Câu hỏi 「入れ物」とは何か sẽ tự có lời giải.`],
-    [`Hai cột cho thông báo`, `Cũ: 10 cuốn, 3 tuần. Mới: 15 cuốn, 2 tuần, gia hạn 2 tuần nếu không ai đặt. Ngoại lệ: mượn trước 31/3 theo luật cũ. Câu hỏi gần như chắc chắn nhắm vào ngoại lệ, sau なお và に限り.`]
+    [`Hai cột cho thông báo`, `Cũ: 10 cuốn, 3 tuần. Mới: 15 cuốn, 2 tuần, gia hạn 2 tuần nếu không ai đặt. Ngoại lệ: sách mượn đến hết ngày 31/3 theo luật cũ (までに tính cả ngày đó). Câu hỏi gần như chắc chắn nhắm vào ngoại lệ, sau なお và に限り.`]
   ]
 });
 M('n1-04-4', {

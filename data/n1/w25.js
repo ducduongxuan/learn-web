@@ -113,7 +113,7 @@ L('n1-25-5', {
   t: 'Từ vựng và ngữ pháp: vá lỗi sau thi thử 1', rv: 6,
   g: ['Phân loại lỗi của bốn bài thi thử', 'Làm lại những câu từng sai'],
   k: [
-    ['table', ['Phần', 'Dưới mức này thì ưu tiên'], [['Từ vựng, ngữ pháp', 'sai từ 6 câu trở lên trong 29 câu'], ['Đọc', 'sai từ 2 câu trở lên trong 5 câu'], ['Nghe', 'sai từ 3 câu trở lên trong 9 câu']]],
+    ['table', ['Phần', 'Dưới mức này thì ưu tiên'], [['Từ vựng, ngữ pháp', 'sai từ 6 câu trở lên trong 28 câu'], ['Đọc', 'sai từ 2 câu trở lên trong 5 câu'], ['Nghe', 'sai từ 3 câu trở lên trong 9 câu']]],
     ['p', 'Phần "Ôn lại kiến thức cũ" bên dưới lấy 6 câu bạn hay sai nhất. Đọc giải thích của cả lựa chọn sai, không chỉ đáp án đúng.']
   ],
   q: [

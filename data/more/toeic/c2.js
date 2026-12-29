@@ -2,7 +2,7 @@
 M('toeic-13', {
   s: [`Trước động từ: they. Sau động từ, giới từ: them. Trước danh từ: their.`, `Đứng một mình thay cho danh từ: theirs.`, `Themselves khi trùng chủ ngữ hoặc nhấn mạnh.`, `Hai cái: one… the other. Nhiều cái: one… another.`],
   x: [
-    [`Đây là câu dễ lấy điểm nhất`, `Chỉ cần nhìn hai bên chỗ trống. Có động từ ngay sau: I, he, they. Có danh từ ngay sau: my, his, their. Không có gì phía sau và phía trước là động từ hay giới từ: me, him, them. Không cần dịch câu.`],
+    [`Đây là câu dễ lấy điểm nhất`, `Chỉ cần nhìn hai bên chỗ trống. Có động từ ngay sau: I, he, they. Có danh từ ngay sau: my, his, their. Không có gì phía sau và phía trước là động từ hay giới từ: me, him, them. Hai ngoại lệ: sau “be” có thể là mine, hers, theirs; người làm và người nhận là một thì dùng -self. Không cần dịch câu.`],
     [`Khi nào dùng dạng -self?`, `Khi câu <b>đã đủ</b> mà vẫn còn chỗ trống: “The manager wrote the report ___.” Câu không thiếu gì, nên “himself” để nhấn mạnh tự tay làm. Hoặc khi người làm và người chịu là một: “She introduced herself”.`],
     [`Those who`, `“Those who” nghĩa là “những người mà”. Đề hay đưa “they who” hoặc “them who” để gài, cả hai đều không dùng.`]
   ]
@@ -18,7 +18,7 @@ M('toeic-14', {
 M('toeic-15', {
   s: [`Người: who. Vật: which. Sở hữu, sau đó là danh từ: whose.`, `Where, when: phía sau là câu đủ ý.`, `Sau dấu phẩy hoặc giới từ không dùng that.`, `Rút gọn: chủ động V-ing, bị động V-ed.`],
   x: [
-    [`Ba bước chọn nhanh`, `Một, từ đứng trước là người hay vật? Hai, sau chỗ trống có danh từ trơn (không mạo từ) rồi tới động từ không? Có thì whose. Ba, phần sau có thiếu chủ ngữ hay tân ngữ không? Thiếu thì who/which, đủ thì where/when.`],
+    [`Ba bước chọn nhanh`, `Một, từ đứng trước là người hay vật? Hai, sau chỗ trống có danh từ trơn (không mạo từ) rồi tới động từ hoặc S + V không? Có thì whose. Ba, phần sau có thiếu chủ ngữ hay tân ngữ không? Thiếu thì who/which, đủ thì where/when.`],
     [`Which hay where?`, `“the hotel ___ we stayed at” còn thiếu tân ngữ sau “at”, dùng which. “the hotel ___ we stayed” đã đủ ý, dùng where. Vì vậy thấy địa điểm mà chọn ngay where là vội.`],
     [`Nhận ra câu rút gọn`, `“All employees working on weekends will receive…”: động từ chính là “will receive”, còn “working” là “who work” rút gọn. Khi câu đã có động từ chính, chỗ trống không thể là một động từ chia thì nữa.`]
   ]
@@ -115,5 +115,5 @@ Nora Blake (9:15): Đúng rồi. Buổi thuyết trình bắt đầu lúc 10:30.
 Victor Cho (9:16): Luis lái xe ra sân bay lúc 9:30. Anh ấy sẽ đi ngang chỗ chị.
 Nora Blake (9:17): Anh cứu tôi rồi! Anh ấy để ở quầy lễ tân được không?
 Victor Cho (9:18): Để tôi hỏi anh ấy ngay.`],
-  x: [[`Giữ nhịp trong ba tháng nghỉ`, `Ngữ pháp hiểu rồi thì khó quên, từ vựng và tai nghe thì mất nhanh. Mỗi ngày ôn thẻ 5 phút, và nếu có thể thì nghe lại một bài đã học khi đi đường. Đầu tháng 7 quay lại, bạn chỉ cần vài buổi để lấy lại tốc độ.`]]
+  x: [[`Giữ nhịp trong hơn ba tuần nghỉ`, `Ngữ pháp hiểu rồi thì khó quên, từ vựng và tai nghe thì mất nhanh. Mỗi ngày ôn thẻ 5 phút, và nếu có thể thì nghe lại một bài đã học khi đi đường. Đầu tháng 7 quay lại, bạn chỉ cần vài buổi để lấy lại tốc độ.`]]
 });

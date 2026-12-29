@@ -30,7 +30,7 @@ L('n1-18-2', {
   k: [
     ['gram', [
       ['〜始末だ', 'rốt cuộc thành ra', 'V る ＋ 始末だ', 'Sau một loạt chuyện xấu. Hay có ついには, しまいには.', '遅刻を重ね、ついには首になる始末だ。', 'Đi trễ liên tục, rốt cuộc bị đuổi việc.'],
-      ['〜きらいがある', 'có tật, có khuynh hướng', 'V る／N の ＋ きらいがある', 'Nhận xét khách quan về thói xấu.', '彼は大げさに言うきらいがある。', 'Anh ấy có tật nói quá.'],
+      ['〜きらいがある', 'có tật, có khuynh hướng', 'V る／V ない／N の ＋ きらいがある', 'Nhận xét khách quan về thói xấu.', '彼は大げさに言うきらいがある。', 'Anh ấy có tật nói quá.'],
       ['〜が関の山だ', 'cùng lắm chỉ', 'N／V るの ＋ が関の山だ', 'Mức tối đa, và mức đó thấp.', '私の実力では、三位が関の山だ。', 'Sức tôi cùng lắm chỉ hạng ba.'],
       ['〜ときたら', 'cứ nói tới… thì', 'N ＋ ときたら', 'Than phiền về người, vật gần gũi.', 'うちの息子ときたら、片づけもしない。', 'Thằng con nhà tôi thì dọn dẹp cũng không.']]],
     ['flow', ['ときたら<small>nêu người bị chê</small>', 'きらいがある<small>tật thường ngày</small>', '始末だ<small>kết cục</small>', 'が関の山だ<small>giới hạn</small>']]
@@ -47,7 +47,7 @@ L('n1-18-2', {
 
 L('n1-18-3', {
   t: 'Đọc hiểu: khi thấy mình không tiến bộ', m: 17,
-  g: ['Đọc bài dài khoảng 850 chữ trong 6 phút', 'Hiểu một nhận định ngược với cảm giác thông thường'],
+  g: ['Đọc bài khoảng 670 chữ trong 5 phút', 'Hiểu một nhận định ngược với cảm giác thông thường'],
   k: [['tip', 'Câu hỏi gạch chân như 「はっとした」 hỏi <b>nhận ra điều gì</b>: đọc 2–3 câu ngay sau nó, tìm 〜のではない。〜のだ.']],
   q: [
     { p: `趣味で陶芸を始めて四年になる。最初の一年は、目覚ましい速さで上達した。ゆがんだ湯飲みが茶わんらしくなり、茶わんが人にあげられるものになる。教室に行くのが待ち遠しくてたまらなかった。ところが、二年目の秋から、ぴたりと進歩が止まった。何度作っても同じような器ができる。むしろ、前より下手になったと感じる日さえあった。

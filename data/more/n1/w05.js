@@ -12,7 +12,7 @@ M('n1-05-2', {
   x: [
     [`Bốn câu với cùng một người thầy`, `教師<b>とはいえ</b>、まだ一年目だ: là thầy đấy, nhưng mới năm đầu. 教師<b>といえども</b>、間違える: đến thầy cũng sai. 疲れてい<b>ながらも</b>、授業を続けた: mệt mà vẫn dạy tiếp. 厳しい先生<b>と思いきや</b>、優しかった: tưởng nghiêm, hóa ra hiền.`],
     [`Phân biệt とはいえ và といえども`, `とはいえ hạ bớt điều vừa nói. といえども nâng lên một ví dụ tột cùng để nói “không ai thoát”. Có いかなる, たとえ ở đầu câu thì gần như chắc là といえども.`],
-    [`Cách nối là lối tắt`, `ながらも nối thể ます bỏ ます, danh từ hoặc tính từ: 迷いながらも, 残念ながらも. Ba mẫu kia nối thể thường. Nhìn chữ ngay trước chỗ trống là loại được một nửa.`]
+    [`Cách nối là lối tắt`, `ながらも nối thể ます bỏ ます, danh từ hoặc tính từ: 迷いながらも, 残念ながらも. Ba mẫu kia nối thể thường (trước とはいえ, といえども thì danh từ và tính từ な bỏ だ). Nhìn chữ ngay trước chỗ trống là loại được một nửa.`]
   ]
 });
 M('n1-05-3', {

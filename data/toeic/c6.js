@@ -128,7 +128,7 @@ L('toeic-66', {
 F: Great, thanks. Everyone’s been very helpful. I’m just having trouble getting into the project folder.
 F2: That’s strange. Did the IT department send you a password?
 F: They did, but it only works for email.
-M: You probably need a separate permission. Karen, you had the same problem last year, didn’t you?
+M: You probably need separate permission. Karen, you had the same problem last year, didn’t you?
 F2: Yes. My manager had to fill in a request form. It took about an hour.
 M: I’ll do that right now. In the meantime, Karen can show you the files on her computer.`,
       q: [
@@ -231,7 +231,7 @@ L('toeic-72', {
   t: 'Ngày cuối: ôn nhẹ và chuẩn bị', mode: 'review', pick: 10,
   g: ['Rà lại các câu còn trong sổ sai', 'Chuẩn bị xong đồ cho ngày thi'],
   k: [
-    ['ul', ['<b>Giấy tờ</b>: phiếu dự thi, giấy tờ tùy thân có ảnh, ảnh thẻ nếu nơi thi yêu cầu.', '<b>Dụng cụ</b>: bút chì, tẩy, đồng hồ kim không kêu.', '<b>Trước giờ thi</b>: nghe tiếng Anh 10 phút cho quen tai.']],
+    ['ul', ['<b>Giấy tờ</b>: phiếu dự thi, giấy tờ tùy thân có ảnh, ảnh thẻ nếu nơi thi yêu cầu.', '<b>Dụng cụ</b>: xem trước quy định của nơi thi. Có nơi cho mang bút chì, tẩy, đồng hồ kim; có nơi phát sẵn và cấm mang đồng hồ.', '<b>Trước giờ thi</b>: nghe tiếng Anh 10 phút cho quen tai.']],
     ['ol', ['Part 1–2: tô ngay, không tiếc câu đã qua.', 'Part 3–4: luôn đọc trước ba câu tiếp theo.', 'Part 5: tối đa 10 phút. Part 6: tối đa 8 phút.', 'Còn 5 phút cuối: tô kín mọi câu chưa làm.']],
     ['p', 'Bạn đã đi hết 72 bài. Chúc bạn đạt mục tiêu.']
   ]

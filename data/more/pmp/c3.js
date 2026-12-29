@@ -3,7 +3,7 @@ M('pmp-16', {
   s: [`Governance trả lời: ai quyết, dựa vào đâu, khi nào phải báo lên.`, `Trong ngưỡng thì quản lý dự án tự xử lý; vượt ngưỡng thì báo lên.`, `PMO: supportive (thấp), controlling (vừa), directive (cao).`, `OPA là tài sản nội bộ; EEF là môi trường phải chấp nhận.`],
   x: [
     [`Ngưỡng giúp cả hai phía`, `Không có ngưỡng, hoặc bạn báo mọi chuyện nhỏ và lãnh đạo mệt, hoặc bạn im lặng tới khi quá muộn. Ngưỡng 5% nghĩa là: lệch 3% thì bạn tự lo, lệch 7% thì báo dù bạn nghĩ mình xử lý được. Báo lên lúc này không phải yếu kém mà là làm đúng khung.`],
-    [`Cách phân biệt OPA và EEF`, `Hỏi: “Tổ chức có tự viết và sửa được không?”. Mẫu báo cáo, quy trình mua sắm, kho bài học: sửa được, là OPA. Luật lao động, tỷ giá, văn hóa công ty: không sửa ngay được, là EEF.`],
+    [`Cách phân biệt OPA và EEF`, `Hỏi: “Đây là tài liệu, quy trình để dự án lấy ra dùng, hay là điều kiện dự án phải chịu?”. Mẫu báo cáo, quy trình mua sắm, kho bài học: lấy ra dùng, là OPA. Luật lao động, tỷ giá, văn hóa công ty, cơ cấu tổ chức, hạ tầng: phải chịu, là EEF.`],
     [`Phase gate`, `Mỗi cổng là một lần hỏi lại: còn đáng làm không? Dừng một dự án không còn giá trị là quyết định tốt. Tiền đã tiêu (sunk cost) không phải lý do để đi tiếp.`]
   ]
 });

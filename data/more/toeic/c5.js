@@ -65,7 +65,7 @@ M:Phần đó chưa bắt đầu. Chị còn khoảng hai mươi phút. Sao ch�
 F:Hay quá. Mang đồ uống vào phòng được không?
 M:Tiếc là chỉ được mang nước đóng chai thôi.`],
   x: [
-    [`Tính giờ bằng một phép trừ`, `Jean tới lúc năm giờ, sớm một tiếng, vậy buổi nói chuyện bắt đầu lúc sáu giờ. Đề thích hỏi giờ bắt đầu trong khi bài chỉ nói giờ tới. Nghe “an hour early” là phải cộng ngay.`],
+    [`Tính giờ bằng một phép cộng`, `Jean tới lúc năm giờ, sớm một tiếng, vậy buổi nói chuyện bắt đầu lúc sáu giờ. Đề thích hỏi giờ bắt đầu trong khi bài chỉ nói giờ tới. Nghe “an hour early” là phải cộng ngay.`],
     [`Từ bảng ra hiện tại`, `Phần tuyển người bắt đầu lúc 11:00 và còn hai mươi phút, nên bây giờ khoảng 10:40, và phòng là A. Một bảng nhỏ có thể sinh ra ba câu hỏi khác nhau, nên đọc kỹ xem đề hỏi giờ, phòng hay tên.`]
   ]
 });

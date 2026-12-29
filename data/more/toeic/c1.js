@@ -1,6 +1,6 @@
 /* Giảng thêm: TOEIC 01–12 */
 M('toeic-01', {
-  s: [`Nghe: Part 1–4, 100 câu. Đọc: Part 5–7, 100 câu trong 75 phút.`, `Mục tiêu thời gian phần đọc: 10 phút Part 5, 8 phút Part 6, 55 phút Part 7.`, `Sai không bị trừ điểm: luôn chọn một đáp án.`],
+  s: [`Nghe: Part 1–4, 100 câu. Đọc: Part 5–7, 100 câu trong 75 phút.`, `Mục tiêu thời gian phần đọc: 10 phút Part 5, 8 phút Part 6, 55 phút Part 7, còn 2 phút soát chỗ tô.`, `Sai không bị trừ điểm: luôn chọn một đáp án.`],
   v: [`F:Chào anh, tôi là Dana ở khách sạn Riverside. Tôi gọi về hoa cho sảnh khách sạn.
 M:Chào chị Dana. Đợt giao sáng nay có vấn đề gì không ạ?
 F:Hoa rất đẹp, nhưng chúng tôi chỉ nhận được bốn bình thay vì sáu, mà trưa nay có một hội nghị.
@@ -14,7 +14,7 @@ M('toeic-02', {
   s: [`Trước danh từ → tính từ; bổ nghĩa động từ, tính từ → trạng từ.`, `Sau a/the và trước of → danh từ.`, `Sau be, become, seem → tính từ.`, `Ngoại lệ: friendly, timely, costly là tính từ; approval, proposal là danh từ.`],
   x: [
     [`Nghĩ như xếp ghế`, `Câu tiếng Anh có chỗ ngồi cố định cho từng loại từ. “The ___ of the store” có mạo từ phía trước và of phía sau, nên chỗ đó chỉ dành cho danh từ. Bạn chọn được “expansion” mà chưa cần biết nó nghĩa là mở rộng.`],
-    [`Hai câu hỏi trước khi chọn`, `Một: chỗ trống bổ nghĩa cho từ nào? Hai: từ đó là danh từ hay động từ? “a ___ detailed report”: chỗ trống bổ nghĩa cho “detailed” là tính từ, nên cần trạng từ như “highly”. “a ___ report”: bổ nghĩa cho danh từ, nên cần tính từ.`],
+    [`Hai câu hỏi trước khi chọn`, `Một: chỗ trống bổ nghĩa cho từ nào? Hai: từ đó là danh từ, động từ hay tính từ? “a ___ detailed report”: chỗ trống bổ nghĩa cho “detailed” là tính từ, nên cần trạng từ như “highly”. “a ___ report”: bổ nghĩa cho danh từ, nên cần tính từ.`],
     [`Khi có hai danh từ cùng họ`, `“applicant” là người nộp đơn, “application” là đơn. Lúc này phải nhìn nghĩa: động từ phía sau hợp với người hay vật? “The ___ was reviewed” là đơn, “The ___ was interviewed” là người.`]
   ]
 });

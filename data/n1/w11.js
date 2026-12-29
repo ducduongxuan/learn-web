@@ -32,8 +32,8 @@ L('n1-11-2', {
       ['〜すら', 'ngay cả', 'N（助詞）＋ すら', 'Văn viết của さえ.', '忙しくて、食事をする時間すらない。', 'Bận tới mức không có cả thời gian ăn.'],
       ['〜だに', 'ngay cả việc… cũng', '想像／微動／考える ＋ だに', 'Hầu như chỉ dùng trong cụm cố định.', 'こんな結末は、想像だにしなかった。', 'Tôi không hề tưởng tượng tới kết cục này.'],
       ['〜たりとも', 'dù chỉ một… cũng không', '一 ＋ đơn vị đếm ＋ たりとも〜ない', '一日, 一人, 一円, 一秒.', '一日たりとも無駄にできない。', 'Không thể phí dù chỉ một ngày.'],
-      ['〜はおろか', 'nói gì tới A, ngay cả B', 'N ＋ はおろか、N も／さえ', 'A khó hơn, B dễ hơn mà cũng không.', '漢字はおろか、ひらがなも書けない。', 'Nói gì tới kanji, hiragana còn chưa viết được.']]],
-    ['trap', '<b>はおろか</b> luôn cần vế thứ hai với も, さえ, すら. Không dùng để ra lệnh hay khuyên.']
+      ['〜はおろか', 'nói gì tới A, ngay cả B', 'N ＋ はおろか、N も／さえ', 'Câu phủ định: A khó đã đành, B dễ hơn cũng không. Câu khẳng định thì ngược lại: 国内はおろか、海外にまで知られている.', '漢字はおろか、ひらがなも書けない。', 'Nói gì tới kanji, hiragana còn chưa viết được.']]],
+    ['trap', '<b>はおろか</b> cần vế thứ hai có も, さえ, すら (câu khẳng định hay có まで). Không dùng để ra lệnh hay khuyên.']
   ],
   q: [
     ['form', '足をけがして、走ること（　　）歩くこともできない。', ['はおろか', 'すら', 'たりとも', 'だに'], 'Chạy đã đành, đi cũng không được: A はおろか B も.'],

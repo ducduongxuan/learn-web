@@ -72,7 +72,7 @@
     }
     const [, q, o, e, x] = a, m = (x && x.m) || 1;
     if (typeof o === 'string') { const en = o === 'T' || o === 'F'; return { id, tag, T, g, q, o: en ? ['True', 'False'] : ['Đúng', 'Sai'], c: [o === 'T' || o === 'Đ' ? 0 : 1], fix: true, e }; }
-    return { id, tag, T, g, q, o, c: Array.from({ length: m }, (_, k) => k), multi: m > 1, e, sp: SPOKEN.has(tag) || !!(g && g.sp) };
+    return { id, tag, T, g, q, o, c: Array.from({ length: m }, (_, k) => k), multi: m > 1 || !!(x && x.all), all: !!(x && x.all), e, sp: SPOKEN.has(tag) || !!(g && g.sp) };
   }
   function build(lid, C) {
     const out = [], v = more(lid).v || []; let i = 0, gi = 0;
@@ -119,6 +119,7 @@
     items.forEach(it => { by[it.id] = it; ord[it.id] = order(it); if (o.saved && o.saved[it.id] != null) sel[it.id] = [].concat(o.saved[it.id]); });
     let reveal = !!o.shown, last = null, n = o.start || 0;
     const ja = it => it.T.id === 'n1';
+    const lgOf = (it, s) => ja(it) ? 'lang="ja"' : /[À-ỹĐđ]/.test(s.replace(/<[^>]+>/g, '')) ? '' : 'lang="en"';     // câu tiếng Anh thì đánh dấu để tra từ và trình đọc màn hình đọc đúng
     const done = it => o.mode === 'learn' ? !!sel[it.id] : reveal;
 
     root.innerHTML = items.map(it => {
@@ -129,9 +130,11 @@
       }
       last = it.g ? it.g.key : null; n++;
       const tg = TAGS[it.tag] || {};
-      return `${ctx}<article class="q" id="q-${it.id}" data-q="${it.id}"><header><b>Câu ${n}</b><span>${tg.n || ''}${tg.d && ja(it) ? ` · ${tg.d}` : ''}</span></header><div class="qq" ${ja(it) ? 'lang="ja"' : ''}></div>${it.multi ? `<p class="hint">Chọn ${it.c.length} đáp án.</p>` : ''}<div class="opts" role="group" aria-label="Lựa chọn câu ${n}"></div><div class="fb" aria-live="polite"></div></article>`;
+      return `${ctx}<article class="q" data-tag="${it.tag}" id="q-${it.id}" data-q="${it.id}"><header><b>Câu ${n}</b><span>${tg.n || ''}${tg.d && ja(it) ? ` · ${tg.d}` : ''}</span></header><div class="qq" ${lgOf(it, it.q)}></div>${it.multi ? `<p class="hint">${it.all ? 'Chọn tất cả đáp án đúng.' : `Chọn ${it.c.length} đáp án.`}</p>` : ''}<div class="opts" role="group" aria-label="Lựa chọn câu ${n}"></div><div class="fb" aria-live="polite"></div></article>`;
     }).join('');
 
+    /* TOEIC có giọng Mỹ, Anh, Úc, Canada: đổi giọng theo bài nếu thiết bị có, không có thì dùng giọng Mỹ */
+    const voice = (it, key) => it.T.id === 'toeic' ? ['en-US', 'en-GB', 'en-AU', 'en-US', 'en-CA', 'en-GB'][Math.floor(ST.rng('giong' + key)() * 6)] : it.T.lang;
     const lines = it => {
       const ls = [], g = it.g;
       if (it.sp && !g) { const a = it.tag === 'quick' || it.tag === 'p2'; const w = ST.rng(it.id)() > 0.5 ? ['F', 'M'] : ['M', 'F']; if (a) ls.push([w[0], it.q]); ord[it.id].forEach((k, i) => ls.push([w[1], `${it.T.id === 'n1' ? i + 1 : 'ABCD'[i]}。 ${it.o[k]}`])); }
@@ -155,14 +158,15 @@
       el.querySelector('.opts').innerHTML = ord[it.id].map((k, i) => {
         const c = it.c.includes(k), m = s.includes(k);
         const cls = d ? (c ? 'ok' : m ? 'no' : 'off') : m ? 'on' : '';
-        return `<button type="button" class="opt ${cls}" data-k="${k}" ${d ? 'disabled' : `aria-pressed="${m}"`}><span class="mk">${d && c ? '✓' : d && m ? '✕' : label(it, i)}</span><span class="tx" ${ja(it) ? 'lang="ja"' : ''}>${hide ? '' : it.o[k]}</span>${d && (c || m) ? `<span class="sr">${c ? 'Đáp án đúng' : 'Bạn đã chọn'}</span>` : ''}</button>`;
+        return `<${d ? 'div' : 'button type="button"'} class="opt ${cls}" data-k="${k}" ${d ? '' : `aria-pressed="${m}"`}><span class="mk">${d && c ? '✓' : d && m ? '✕' : label(it, i)}</span><span class="tx" ${lgOf(it, String(it.o[k]))}>${hide ? '' : it.o[k]}</span>${d && (c || m) ? `<span class="sr">${c ? 'Đáp án đúng' : 'Bạn đã chọn'}</span>` : ''}</${d ? 'div' : 'button'}>`;
       }).join('');
       el.classList.toggle('hide-tx', hide);
       const fb = el.querySelector('.fb');
+      el.classList.toggle('done', d);
       if (d) {
         const right = it.c.map(x => ord[it.id].indexOf(x)).sort().map(x => label(it, x)).join(', ');
         fb.innerHTML = `<div class="exp ${ok ? 'good' : 'bad'}"><b>${ok ? 'Đúng' : s.length ? `Chưa đúng. Đáp án: ${right}` : `Chưa trả lời. Đáp án: ${right}`}</b><div>${it.e}</div>${peeked[it.id] ? '<p class="muted">Bạn đã xem chữ trước khi trả lời nên câu này không tính vào kết quả nghe.</p>' : ''}</div>`;
-      } else if (it.multi && o.mode === 'learn') fb.innerHTML = `<button type="button" class="btn" data-act="check" ${s.length === it.c.length ? '' : 'disabled'}>Kiểm tra</button>`;
+      } else if (it.multi && o.mode === 'learn') fb.innerHTML = `<button type="button" class="btn" data-act="check" ${(it.all ? s.length : s.length === it.c.length) ? '' : 'disabled'}>Kiểm tra</button>`;
       else fb.innerHTML = '';
       if (d && it.g && it.g.s) { const box = root.querySelector(`[data-g="${it.g.key}"] .tr`); if (box && box.hidden && items.filter(x => x.g && x.g.key === it.g.key).every(done)) { box.hidden = false; box.innerHTML = transcript(script(it.g.s), it.T.lang); } }
       if (d && it.g && it.g.v) { const box = root.querySelector(`[data-g="${it.g.key}"] .vi`); if (box && box.hidden && items.filter(x => x.g && x.g.key === it.g.key).every(done)) { box.hidden = false; box.innerHTML = `<details><summary>Bản dịch tiếng Việt</summary>${script(it.g.v).map(([a, t]) => `<p>${it.g.s && a !== 'N' ? `<b>${{ F: 'Nữ', M: 'Nam' }[a[0]] || ''}${a[1] ? ' ' + a[1] : ''}:</b> ` : ''}${t}</p>`).join('')}</details>`; } }
@@ -184,7 +188,7 @@
         }
         if (pl.classList.contains('playing')) { SAY.stop(); return; }
         const rate = (b.dataset.act === 'slow' ? 0.75 : 1) * (ST.s.cfg.rate || 1), play = pl.querySelector('.play span');
-        const r = SAY.play(kind === 'q' ? lines(it) : groupLines(it.g), it.T.lang, rate, () => { pl.classList.remove('playing'); play.textContent = 'Nghe lại'; });
+        const r = SAY.play(kind === 'q' ? lines(it) : groupLines(it.g), voice(it, key), rate, () => { pl.classList.remove('playing'); play.textContent = 'Nghe lại'; });
         if (r === 'ok' || r === 'novoice') { pl.classList.add('playing'); play.textContent = 'Dừng'; }
         const lg = it.T.lang === 'ja-JP' ? 'tiếng Nhật' : 'tiếng Anh';
         note.textContent = r === 'novoice' ? `Thiết bị chưa có giọng ${lg}. Xem cách cài ở mục Cài đặt, hoặc bấm "Hiện lời thoại" để luyện bằng chữ.` : r === 'unsupported' ? 'Trình duyệt này không đọc được thành tiếng. Hãy bấm "Hiện lời thoại".' : '';
@@ -194,16 +198,16 @@
       const it = by[art.dataset.q]; if (done(it)) return;
       if (b.classList.contains('opt')) {
         const k = +b.dataset.k;
-        if (it.multi) { let s = pending[it.id] || (o.mode === 'test' ? sel[it.id] || [] : []); s = s.includes(k) ? s.filter(x => x !== k) : [...s, k].slice(-it.c.length); pending[it.id] = s; if (o.mode === 'test') { sel[it.id] = s; if (!s.length) delete sel[it.id]; o.onAnswer(it, s); draw(it); } else drawPending(it, s); }
+        if (it.multi) { let s = pending[it.id] || (o.mode === 'test' ? sel[it.id] || [] : []); s = s.includes(k) ? s.filter(x => x !== k) : it.all ? [...s, k] : [...s, k].slice(-it.c.length); pending[it.id] = s; if (o.mode === 'test') { sel[it.id] = s; if (!s.length) delete sel[it.id]; o.onAnswer(it, s); draw(it); } else drawPending(it, s); }
         else { sel[it.id] = [k]; o.onAnswer(it, [k], peeked[it.id]); draw(it); }
-        const again = art.querySelector(`.opt[data-k="${k}"]`); if (again && !again.disabled) again.focus({ preventScroll: true });
+        const again = art.querySelector(`.opt[data-k="${k}"]`); if (again && again.tagName === 'BUTTON') again.focus({ preventScroll: true });
       } else if (b.dataset.act === 'check') { sel[it.id] = pending[it.id]; o.onAnswer(it, sel[it.id], peeked[it.id]); draw(it); }
     };
     /* câu nhiều đáp án ở chế độ học: mới chọn, chưa bấm Kiểm tra */
     function drawPending(it, s) {
       const el = root.querySelector(`[data-q="${it.id}"]`);
       el.querySelectorAll('.opt').forEach(b => { const on = s.includes(+b.dataset.k); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
-      el.querySelector('[data-act="check"]').disabled = s.length !== it.c.length;
+      el.querySelector('[data-act="check"]').disabled = it.all ? !s.length : s.length !== it.c.length;
     }
 
     return {
@@ -223,5 +227,5 @@
     if (r === 'novoice' && window.toast) toast(`Thiết bị chưa có giọng đọc ${b.dataset.lang === 'ja-JP' ? 'tiếng Nhật' : 'tiếng Anh'}. Xem cách cài trong Cài đặt.`);
   });
 
-  window.QZ = { load, more, sumBox, deepBox, blocks, cardsOf, build, fetchItems, mount, esc, spk };
+  window.QZ = { loadFile, load, more, sumBox, deepBox, blocks, cardsOf, build, fetchItems, mount, esc, spk };
 })();

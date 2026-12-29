@@ -140,7 +140,7 @@ L('scrum-28', {
   k: [
     ['table', ['Thuật ngữ', 'Xếp loại', 'Ghi chú'], [
       ['User story, story point, planning poker', 'Bổ sung', 'Được dùng, không bắt buộc'],
-      ['Velocity, burndown, Definition of Ready', 'Bổ sung', 'Công cụ hỗ trợ, không thay empiricism'],
+      ['Velocity, burn-down, Definition of Ready', 'Bổ sung', 'Công cụ hỗ trợ, không thay empiricism. Riêng burn-down, burn-up, cumulative flow được Scrum Guide nhắc tên làm ví dụ, vẫn không bắt buộc'],
       ['Sprint 0, hardening Sprint, release Sprint', 'Trái Scrum', 'Sprint nào cũng phải có Increment dùng được'],
       ['Project Manager trong nhóm', 'Trái Scrum', 'Chỉ có 3 trách nhiệm'],
       ['Development Team, role, 3 câu hỏi hằng ngày', 'Bản cũ', 'Bản 2020 bỏ hoặc đổi cách gọi'],

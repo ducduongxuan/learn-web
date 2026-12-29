@@ -68,7 +68,7 @@ F: I have one in my car, actually. I’ll be right back.`,
       q: [
         ['p3', 'What will the woman do next week?', ['Go hiking', 'Buy a car', 'Meet a friend', 'Open a shop'], '“I’m going to the mountains next week.”'],
         ['p3', 'Why does the man recommend a different product?', ['It will be more comfortable.', 'It is the most popular one.', 'It is made of real leather.', 'It has a longer warranty.'], 'Giày da mới lúc đầu đi không thoải mái.'],
-        ['p3', 'Why does the woman go to her car?', ['To get some old boots', 'To pick up her friend', 'To look for her wallet', 'To check the parking time'], 'Đôi giày cũ đang ở trong xe, mang vào được giảm 20 USD.']
+        ['p3', 'Why will the woman go to her car?', ['To get some old boots', 'To pick up her friend', 'To look for her wallet', 'To check the parking time'], 'Đôi giày cũ đang ở trong xe, mang vào được giảm 20 USD.']
       ] }
   ]
 });
@@ -274,7 +274,7 @@ L('toeic-57', {
     ['p5vocab', 'The apartment is fully ______, so you only need to bring your clothes.', ['furnished', 'finished', 'published', 'polished'], '“Fully furnished”: có đủ đồ đạc.'],
     ['p5vocab', 'You need a ______ from a doctor to buy this medicine.', ['prescription', 'description', 'subscription', 'inscription'], '“Prescription”: đơn thuốc.'],
     ['p5form', 'The living room is ______ enough for a large sofa.', ['spacious', 'space', 'spaciously', 'spaces'], '“is ___ enough”: tính từ.'],
-    ['p5vocab', 'Patients should ______ ten minutes before their appointment.', ['arrive', 'reach', 'attend', 'visit'], 'Ba từ kia cần tân ngữ trực tiếp.'],
+    ['p5vocab', 'Patients should ______ ten minutes before their appointment.', ['arrive', 'reach', 'attend', 'visit'], '“Arrive” là đến nơi, không cần tân ngữ. “Reach” phải có nơi đến ngay sau; “attend” là tham dự, “visit” là ghé thăm nên lệch nghĩa.'],
     ['p5link', 'The rent includes all utilities ______ electricity.', ['except', 'unless', 'although', 'instead'], '“Except + danh từ”: trừ.'],
     { h: 'Letter', p: `Dear Patient,
 Lakeside Clinic will move to a new building on September 1. Our new address is 200 Harbor Street, <b>(1) ______</b> the city library. The building has more parking spaces and a pharmacy on the ground floor. We <b>(2) ______</b> patients at our current location until August 30. <b>(3) ______</b> Our phone number and opening hours will stay the same. We thank you for your <b>(4) ______</b> and look forward to welcoming you.`,

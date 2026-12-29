@@ -49,7 +49,7 @@ M('n1-13-5', {
   s: [`見合わせる: tạm ngưng, hay gặp trong thông báo tàu.`, `言い張る: khăng khăng dù bị nghi ngờ.`, `めく: có hơi hướng, 春めく, 謎めいた.`, `ずくめ: toàn là, 黒ずくめ, いいことずくめ.`],
   x: [
     [`見合わせる ở nhà ga`, `「運転を見合わせております」 là tàu tạm ngừng chạy. Nghĩa khác là nhìn nhau: 顔を見合わせる. Trong email, 見合わせていただきたい là lời từ chối hoặc hoãn lịch sự, đúng như bài kiểm tra tuần này.`],
-    [`ずくめ, だらけ, まみれ`, `<b>ずくめ</b>: toàn một thứ, trung tính hoặc tốt, chỉ vài cụm quen. <b>だらけ</b>: đầy thứ không hay, 間違いだらけ. <b>まみれ</b>: dính khắp bề mặt, 泥まみれ, 汗まみれ. Lỗi sai, bụi bẩn thì không dùng ずくめ.`],
+    [`ずくめ, だらけ, まみれ`, `<b>ずくめ</b>: cả bộ chỉ một loại, tốt hay xấu đều được (黒ずくめ, 規則ずくめ), chỉ vài cụm quen. <b>だらけ</b>: đầy thứ không hay, 間違いだらけ. <b>まみれ</b>: dính khắp bề mặt, 泥まみれ, 汗まみれ. Lỗi sai, bụi bẩn thì không dùng ずくめ.`],
     [`めく dùng cho gì?`, `Cho mùa và cho vẻ ngoài: 春めく, 秋めく, 冗談めいた口調, 皮肉めいた言い方. Nó nói rằng sự vật <b>có dáng</b> như vậy, chưa chắc là vậy. Trước danh từ dùng めいた.`]
   ]
 });
@@ -60,5 +60,5 @@ M('n1-13-6', {
 });
 M('n1-13-7', {
   s: [`Năm mẫu có ばかり: nhìn chữ đứng ngay trước.`, `Động từ ghép: nghĩa nằm ở mảnh sau.`, `Bài dài kể hai chuyện: tìm điểm chung ở đoạn áp chót.`],
-  x: [[`Phân biệt ばかり trong một phút`, `Trước ばかり là câu trích, có と: “như thể nói”. Là んば: “gần như sắp”. Là た mà sau không có に: “vừa mới”. Là た mà sau có に: “chỉ vì”. Là て: “suốt ngày chỉ”. Đọc đúng hai chữ quanh ばかり là đủ, không cần dịch cả câu.`]]
+  x: [[`Phân biệt ばかり trong một phút`, `Trước ばかり là câu trích, có と: “như thể nói”. Là ん (言わんばかりに): “gần như sắp”. Là た mà sau không có に: “vừa mới”. Là thể thường mà sau có に: “chỉ vì” (知識があるばかりに). Là て: “suốt ngày chỉ”. Đọc đúng hai chữ quanh ばかり là đủ, không cần dịch cả câu.`]]
 });

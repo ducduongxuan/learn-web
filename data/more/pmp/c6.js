@@ -34,7 +34,7 @@ M('pmp-51', {
 M('pmp-52', {
   s: [`Đọc tiêu đề, trục, chú thích trước khi đọc câu hỏi.`, `Tách hai loại câu: hỏi ý nghĩa và hỏi hành động.`, `Hỏi hành động thì vẫn tìm nguyên nhân trước.`],
   x: [
-    [`Bảng nhận diện trong đầu`, `Hai đường, một thẳng dốc xuống: burndown. Ba đường cong đi lên: EVM. Nhiều dải màu chồng nhau: CFD. Đường gấp khúc giữa hai vạch ngang: biểu đồ kiểm soát. Cột cao dần thấp kèm đường cong: Pareto. Nhận ra loại biểu đồ là đã giải được nửa câu.`],
+    [`Bảng nhận diện trong đầu`, `Hai đường, một thẳng dốc xuống: burndown. Ba đường cong đi lên: EVM. Nhiều dải màu chồng nhau: CFD. Đường gấp khúc giữa hai vạch ngang: biểu đồ kiểm soát. Cột thấp dần kèm đường cong đi lên: Pareto. Nhận ra loại biểu đồ là đã giải được nửa câu.`],
     [`Bẫy thường gặp`, `Đường burndown thực tế nằm trên đường kế hoạch: nhiều người thấy “cao hơn” nên nghĩ là tốt. Trục dọc là việc <b>còn lại</b>, nên cao hơn là chậm hơn. Luôn đọc tên trục dọc trước khi kết luận tốt hay xấu.`]
   ]
 });

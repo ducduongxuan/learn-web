@@ -7,11 +7,11 @@ M('n1-01-1', {
   ]
 });
 M('n1-01-2', {
-  s: [`が早いか: hai việc gần như chồng lên nhau, nhấn tốc độ.`, `や否や: việc sau là phản ứng trước việc trước.`, `なり: cùng chủ ngữ, việc sau gây bất ngờ.`, `そばから: lặp lại nhiều lần, thấy phiền.`, `Cả bốn kể việc đã xảy ra, không dùng để ra lệnh hay rủ.`],
+  s: [`が早いか: hai việc gần như chồng lên nhau, nhấn tốc độ.`, `や否や: việc sau là phản ứng trước việc trước.`, `なり: cùng chủ ngữ, việc sau gây bất ngờ.`, `そばから: lặp lại nhiều lần, thấy phiền.`, `Cả bốn kể việc quan sát được, không dùng để ra lệnh hay rủ.`],
   x: [
     [`Bốn mẫu, bốn cách nhìn`, `Hãy nghĩ như người quay phim. <b>が早いか</b> quay cận cảnh tốc độ: vừa ngồi xuống đã ăn. <b>や否や</b> quay hai cảnh nối nhau: kết quả công bố, cả hội trường reo. <b>なり</b> quay gương mặt ngạc nhiên của người chứng kiến: bố đọc thư xong lặng lẽ bỏ ra ngoài. <b>そばから</b> quay một vòng lặp: dọn, bừa, dọn, bừa.`],
     [`Loại nhanh khi làm bài`, `Hai vế khác chủ ngữ thì loại なり. Việc chỉ xảy ra một lần thì loại そばから. Vế sau là 〜ください, 〜よう thì cả bốn đều sai, phải dùng たら hoặc 〜次第.`],
-    [`Vì sao không dùng để ra lệnh được?`, `Vì các mẫu này là lời kể của người quan sát một việc đã rồi. Ra lệnh là nói về việc chưa xảy ra. Tiếng Việt “vừa về là gọi tôi nhé” nghe tự nhiên, nên người Việt rất dễ sai chỗ này.`]
+    [`Vì sao không dùng để ra lệnh được?`, `Vì các mẫu này là lời kể của người quan sát: một việc đã rồi, hoặc với そばから là một việc cứ tái diễn. Ra lệnh là nói về việc chưa xảy ra. Tiếng Việt “vừa về là gọi tôi nhé” nghe tự nhiên, nên người Việt rất dễ sai chỗ này.`]
   ]
 });
 M('n1-01-3', {
@@ -21,7 +21,7 @@ Nhưng những lúc ý nghĩ bỗng gọn lại, hay chợt nhớ ra một cuộ
 Ban đầu chúng tôi định giao ngày 15 (thứ Tư), nhưng do máy in trục trặc, dự kiến tới ngày 17 (thứ Sáu) mới giao đủ được. Tôi nghe nói triển lãm bắt đầu từ ngày 16 (thứ Năm), nên chúng tôi cũng có thể giao trước 200 tờ cho ngày đầu trong ngày 15, phần còn lại chở thẳng tới hội trường trong buổi sáng ngày 17.
 Rất mong anh/chị cho biết cách này có được không, hoặc có yêu cầu gì về số lượng, nơi giao hay không, trước 12 giờ trưa mai, ngày 13 (thứ Hai).`],
   x: [
-    [`Mổ xẻ câu khó`, `<b>隙間を埋めることに熱心なあまり、…</b> Mẫu 〜あまり nghĩa là “vì quá… nên dẫn tới điều không tốt”. 熱心 vốn là khen, thêm あまり thành phê phán: hăng quá hóa hại.`, `<b>情報が途切れて初めて</b>: 〜て初めて là “phải tới khi… mới”. Đầu óc chỉ bắt đầu sắp xếp sau khi thông tin ngừng.`],
+    [`Mổ xẻ câu khó`, `<b>隙間を埋めることに熱心なあまり、…</b> Mẫu 〜あまり nghĩa là “vì quá… nên dẫn tới kết quả khác thường”, phần lớn là không tốt, nhưng cảm xúc mạnh như 嬉しさのあまり cũng dùng. 熱心 vốn là khen, thêm あまり thành phê phán: hăng quá hóa hại.`, `<b>情報が途切れて初めて</b>: 〜て初めて là “phải tới khi… mới”. Đầu óc chỉ bắt đầu sắp xếp sau khi thông tin ngừng.`],
     [`Câu hỏi mà không phải câu hỏi`, `〜ているのではないだろうか trông như đang hỏi, nhưng tác giả đang nói ý mình một cách mềm mỏng. Dịch là “tôi cho rằng có lẽ…”. Ở N1, câu này gần như luôn là đáp án cho “tác giả muốn nói gì”.`],
     [`Đọc email kính ngữ`, `Bỏ phần lịch sự đi, email chỉ còn: máy in hỏng, đủ hàng ngày 17, có thể giao trước 200 tờ, trả lời trước trưa mai. 〜いただければ幸いです nghĩa là “xin hãy làm giúp”, tức là yêu cầu chính.`]
   ]
@@ -45,7 +45,7 @@ M('n1-01-5', {
   s: [`裁量 quyền tự quyết, 手腕 bản lĩnh, 抜擢 cất nhắc, 担う gánh vác.`, `てからというもの: từ đó thay đổi hẳn và kéo dài tới nay.`, `を皮切りに: mở đầu một chuỗi việc cùng loại.`],
   x: [
     [`てからというもの khác てから thường ở đâu?`, `てから chỉ nói thứ tự: tắm xong rồi ngủ. てからというもの mang cảm giác “từ dạo ấy cuộc sống khác hẳn”. Vì vậy vế sau phải là trạng thái kéo dài (毎日が充実している), không phải một việc làm một lần.`],
-    [`を皮切りに là phát súng mở màn`, `Osaka là nơi đầu tiên, sau đó là những nơi khác, đều cùng loại sự kiện. Vế sau hay có 次々と, 全国で, 各地で. Nếu chỉ có một việc xảy ra, không dùng được. Mẫu này cũng không dùng cho động đất hay tai nạn, vì nó mang giọng tích cực, có kế hoạch.`],
+    [`を皮切りに là phát súng mở màn`, `Osaka là nơi đầu tiên, sau đó là những nơi khác, đều cùng loại sự kiện. Vế sau hay có 次々と, 全国で, 各地で. Nếu chỉ có một việc xảy ra, không dùng được. Mẫu này không dùng cho hiện tượng tự nhiên như động đất. Phần lớn là chuỗi hoạt động có kế hoạch, nhưng báo chí cũng viết 不祥事の発覚を皮切りに cho chuỗi việc xấu.`],
     [`担う và 担当する`, `担当する là phụ trách theo phân công. 担う nặng hơn, gánh trên vai điều quan trọng: 将来を担う若者, lớp trẻ gánh vác tương lai.`]
   ]
 });

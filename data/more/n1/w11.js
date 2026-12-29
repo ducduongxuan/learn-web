@@ -10,7 +10,7 @@ M('n1-11-1', {
 M('n1-11-2', {
   s: [`すら = さえ trong văn viết.`, `だに chỉ trong cụm cố định: 想像だにしない, 微動だにしない.`, `たりとも: 一 + đơn vị + phủ định.`, `はおろか: A thì khỏi nói, đến B cũng không.`],
   x: [
-    [`はおろか: xếp khó trước, dễ sau`, `漢字はおろか、ひらがなも書けない: chữ Hán khó đã đành, đến hiragana dễ cũng không viết được. Phần gây ngạc nhiên là B. Nếu đảo thứ tự, câu mất nghĩa. Dịch thử bằng “đừng nói là A, ngay cả B cũng”.`],
+    [`はおろか: phần đã đành trước, phần gây ngạc nhiên sau`, `漢字はおろか、ひらがなも書けない: chữ Hán khó đã đành, đến hiragana dễ cũng không viết được. Phần gây ngạc nhiên là B. Nếu đảo thứ tự, câu mất nghĩa. Dịch thử bằng “đừng nói là A, ngay cả B cũng”.`],
     [`たりとも luôn bắt đầu từ một`, `一日, 一人, 一円, 一秒. Lấy đơn vị nhỏ nhất rồi phủ định: đến một ngày cũng không được phí. Không ai nói 三日たりとも. Thấy chữ 一 đứng trước và ない ở cuối là chọn được.`],
     [`想像だにしなかった`, `“Đến tưởng tượng cũng không”, mạnh hơn 想像もしなかった. 微動だにしない là đứng im không nhúc nhích. Chỉ cần thuộc hai cụm này là đủ cho だに ở phần lớn đề luyện.`]
   ]

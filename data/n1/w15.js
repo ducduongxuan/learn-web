@@ -29,11 +29,11 @@ L('n1-15-2', {
   g: ['Phân biệt 〜ばこそ, 〜ゆえに, 〜こととて, 〜手前', 'Chọn theo thái độ: tâm huyết, văn viết, xin lỗi, thể diện'],
   k: [
     ['gram', [
-      ['〜ばこそ', 'chính vì', 'V ば／N であれば ＋ こそ', 'Lý do tích cực, tâm huyết.', '君を思えばこそ、厳しく言うのだ。', 'Chính vì nghĩ cho em nên tôi mới nói nghiêm.'],
+      ['〜ばこそ', 'chính vì', 'V ば／N であれば ＋ こそ', 'Nhấn mạnh lý do sâu xa: tình cảm, niềm tin, có khi là khó khăn (苦労すればこそ). Hay kết bằng のだ.', '君を思えばこそ、厳しく言うのだ。', 'Chính vì nghĩ cho em nên tôi mới nói nghiêm.'],
       ['〜ゆえに', 'vì', '普通形／N（の） ＋ ゆえに', 'Văn viết. N ゆえの N.', '貧しさゆえに、進学をあきらめた。', 'Vì nghèo nên đã từ bỏ học lên.'],
       ['〜こととて', 'vì… (mong thông cảm)', 'N の／普通形 ＋ こととて', 'Vế sau hay là lời xin lỗi.', '慣れぬこととて、ご迷惑をおかけしました。', 'Vì chưa quen nên đã làm phiền quý vị.'],
       ['〜手前', 'vì giữ lời, giữ thể diện', 'N の／V た ＋ 手前', 'Vế sau: không thể, đành phải.', '約束した手前、断れない。', 'Đã hứa rồi nên không từ chối được.']]],
-    ['table', ['Vế sau', 'Mẫu'], [['のだ, のです (tâm huyết)', 'ばこそ'], ['すみません, お許しください', 'こととて'], ['やめられない, 行くしかない', '手前'], ['văn viết, trung tính', 'ゆえに']]]
+    ['table', ['Vế sau', 'Mẫu'], [['のだ, のです (lý do sâu xa)', 'ばこそ'], ['すみません, お許しください', 'こととて'], ['やめられない, 行くしかない', '手前'], ['văn viết, trung tính', 'ゆえに']]]
   ],
   q: [
     ['form', '子供の将来を考えれ（　　）、厳しく叱るのだ。', ['ばこそ', 'ゆえに', 'こととて', '手前'], 'Trước chỗ trống là 考えれ nên chỉ nối được ばこそ.'],
@@ -89,7 +89,7 @@ L('n1-15-5', {
       ['誇る', 'ほこる', 'tự hào', 'khoa', '世界に誇る技術。', 'Kỹ thuật đáng tự hào với thế giới.'],
       ['際立つ', 'きわだつ', 'nổi bật', 'tế lập', '赤い屋根が際立つ。', 'Mái đỏ nổi bật.']]],
     ['gram', [
-      ['〜とあいまって', 'kết hợp với, cùng tạo nên', 'N ＋ と（が）あいまって', 'Hai yếu tố làm kết quả mạnh hơn. Viết 相まって.', '秋の光と相まって、寺は一層美しく見えた。', 'Cùng với ánh thu, ngôi chùa càng đẹp hơn.'],
+      ['〜とあいまって', 'kết hợp với, cùng tạo nên', 'N ＋ とあいまって／N1 と N2 が ＋ あいまって', 'Hai yếu tố làm kết quả mạnh hơn. Viết 相まって.', '秋の光と相まって、寺は一層美しく見えた。', 'Cùng với ánh thu, ngôi chùa càng đẹp hơn.'],
       ['〜ではあるまいし', 'đâu phải là… mà', 'N ＋ ではあるまいし（じゃあるまいし）', 'Vế sau: khuyên, chê.', '子供ではあるまいし、一人で行けるよ。', 'Đâu phải trẻ con, tôi tự đi được.']]]
   ],
   q: [

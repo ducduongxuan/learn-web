@@ -1,6 +1,6 @@
 /* Scrum 31–36: Luyện đề tiếng Anh */
 L('scrum-31', {
-  t: 'Đề tiếng Anh 1: lý thuyết và nhóm', mode: 'test', lim: 12, pick: 4,
+  t: 'Đề tiếng Anh 1: lý thuyết và nhóm', mode: 'test', lim: 11, pick: 4,
   g: ['Đọc và trả lời câu tiếng Anh trong khoảng 45 giây', 'Đạt từ 85%'],
   k: [['tip', 'Đề thật: 80 câu trong 60 phút, tức <b>45 giây mỗi câu</b>. Câu nào nghĩ quá một phút thì chọn tạm, đánh dấu và đi tiếp.']],
   q: [
@@ -18,7 +18,7 @@ L('scrum-31', {
 });
 
 L('scrum-32', {
-  t: 'Đề tiếng Anh 2: sự kiện', mode: 'test', lim: 12, pick: 4,
+  t: 'Đề tiếng Anh 2: sự kiện', mode: 'test', lim: 11, pick: 4,
   g: ['Trả lời chắc các câu về mục đích, timebox, người dự', 'Đạt từ 85%'],
   k: [['tip', 'Từ <b>only, always, must, never</b> làm phát biểu trở nên tuyệt đối. Hãy dò xem Scrum Guide có thật sự nói tuyệt đối như vậy không.']],
   q: [
@@ -36,7 +36,7 @@ L('scrum-32', {
 });
 
 L('scrum-33', {
-  t: 'Đề tiếng Anh 3: tạo tác và Done', mode: 'test', lim: 12, pick: 4,
+  t: 'Đề tiếng Anh 3: tạo tác và Done', mode: 'test', lim: 11, pick: 4,
   g: ['Nắm chắc từ khóa emergent, ordered, usable, additive', 'Đạt từ 85%'],
   k: [['table', ['Từ khóa', 'Gắn với'], [['emergent, ordered', 'Product Backlog'], ['by and for the Developers', 'Sprint Backlog'], ['stepping stone, additive, usable', 'Increment'], ['formal description of the state', 'Definition of Done'], ['future state of the product', 'Product Goal']]]],
   q: [
@@ -54,7 +54,7 @@ L('scrum-33', {
 });
 
 L('scrum-34', {
-  t: 'Đề tiếng Anh 4: tình huống', mode: 'test', lim: 14, pick: 4,
+  t: 'Đề tiếng Anh 4: tình huống', mode: 'test', lim: 11, pick: 4,
   g: ['Chọn hành động đầu tiên đúng vai trò', 'Đạt từ 85%'],
   k: [['tip', 'Với "What should the Scrum Master do?", ưu tiên đáp án có <b>help, coach, facilitate, encourage, make transparent</b>. Cảnh giác với <b>decide, assign, tell, approve, report</b>.']],
   q: [
@@ -72,7 +72,7 @@ L('scrum-34', {
 });
 
 L('scrum-35', {
-  t: 'Đề tiếng Anh 5: câu dễ nhầm', mode: 'test', lim: 15, pick: 8,
+  t: 'Đề tiếng Anh 5: câu dễ nhầm', mode: 'test', lim: 14, pick: 8,
   g: ['Phân biệt bản 2017 và 2020 trong đáp án gài', 'Đạt từ 85%'],
   k: [['ul', ['<b>Nhóm</b>: 10 người trở xuống, không phải 3–9 Developers.', '<b>Cải tiến</b>: có thể đưa vào Sprint Backlog, không bắt buộc.', '<b>Sprint Goal</b>: cả Scrum Team cùng xác định.', '<b>DoD</b>: Scrum Team tạo, Developers tuân thủ.']]],
   q: [
@@ -90,8 +90,8 @@ L('scrum-35', {
 });
 
 L('scrum-36', {
-  t: 'Thi thử cuối: 30 câu', mode: 'test', lim: 25, pick: 30,
-  g: ['Đạt từ 90% ở hai lần liên tiếp rồi hãy đăng ký thi', 'Rà lại mọi câu còn trong sổ câu sai'],
+  t: 'Ôn tổng: 30 câu đã học', mode: 'test', lim: 23, pick: 30,
+  g: ['Đạt từ 90%. Đây là câu cũ, sức thật đo bằng hai đề thi thử 80 câu mới', 'Rà lại mọi câu còn trong sổ câu sai'],
   k: [
     ['ol', ['Làm bài này một lượt, không tra cứu.', 'Vào scrum.org làm bài <b>Scrum Open</b> miễn phí nhiều lần, đến khi đạt 100% ổn định.', 'Đọc lại Scrum Guide 2020 lần cuối.', 'Mua lượt thi (200 USD) và chọn lúc yên tĩnh, mạng ổn định. Mỗi lượt mua thi được một lần.']],
     ['table', ['Ngày thi', 'Con số'], [['Số câu', '80'], ['Thời gian', '60 phút'], ['Điểm đạt', '85% (68 câu đúng)'], ['Dạng câu', 'Một đáp án, nhiều đáp án, đúng/sai']]]

@@ -1,6 +1,6 @@
 /* Giảng thêm: Scrum 31–36 */
 M('scrum-31', {
-  s: [`Đề thật: 80 câu trong 60 phút, khoảng 45 giây một câu.`, `Scrum là <i>lightweight framework</i>, nền là <i>empiricism</i> và <i>lean thinking</i>.`, `<i>Cross-functional</i> nói về cả nhóm, <i>self-managing</i> là tự quyết who, when, how.`],
+  s: [`Đề thật: 80 câu trong 60 phút, khoảng 45 giây một câu.`, `Scrum là <i>lightweight framework</i>, nền là <i>empiricism</i> và <i>lean thinking</i>.`, `<i>Cross-functional</i> nói về cả nhóm, <i>self-managing</i> là tự quyết <i>who does what, when, and how</i>.`],
   x: [[`Sai vì tiếng Anh hay sai vì kiến thức?`, `Đọc lại câu sai và tự dịch ra tiếng Việt. Dịch xong mà trả lời đúng ngay thì vấn đề là tốc độ đọc: hãy đọc Scrum Guide bản tiếng Anh thêm một lượt. Dịch xong vẫn sai thì quay lại bài gốc tiếng Việt.`]]
 });
 M('scrum-32', {

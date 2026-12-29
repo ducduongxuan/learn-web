@@ -64,7 +64,7 @@ M:Chưa. Tôi có tìm trên trang web nhưng không thấy.
 F:Hôm nay đường dẫn bị lỗi. Tôi sẽ gửi mẫu đơn qua email. Anh gửi lại kèm bản sao giấy khai sinh nhé.`],
   x: [
     [`Khi hai từ nghe giống hệt`, `“Hire” và “higher” phát âm gần như một. Không tách được bằng tai, phải tách bằng vị trí: “We need to ___ more staff” cần động từ, là hire. “a ___ salary” cần tính từ, là higher. Ngữ pháp giúp cho cả phần nghe.`],
-    [`Chi tiết phụ hay bị hỏi`, `Trong bài thứ hai, lý do đổi gói là có em bé, vấn đề là đường dẫn hỏng, giấy tờ cần nộp là giấy khai sinh. Ba câu hỏi rơi đúng vào ba điểm này: vì sao gọi, vướng gì, phải làm gì.`]
+    [`Chi tiết phụ hay bị hỏi`, `Trong bài thứ hai, lý do đổi gói là có em bé, vấn đề là đường dẫn hỏng, giấy khai sinh là thứ người đàn ông phải nộp. Ba câu hỏi rơi vào: gọi để làm gì, vướng gì, và người phụ nữ sẽ gửi gì. Câu cuối cài bẫy: thứ được gửi là mẫu đơn, không phải giấy khai sinh.`]
   ]
 });
 M('toeic-31', {

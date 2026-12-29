@@ -31,7 +31,7 @@ L('n1-08-2', {
     ['gram', [
       ['〜に足る', 'đáng để, đủ để', 'Vる / N ＋ に足る', 'Đánh giá tốt: 信頼, 尊敬, 満足.', '信頼に足る人物だ。', 'Là người đáng tin cậy.'],
       ['〜に堪えない', 'không chịu nổi khi (nghe, xem); hết sức', 'Vる / N ＋ に堪えない', 'Với 見る, 聞く, 読む: quá tệ. Với 感謝, 遺憾: vô cùng.', '聞くに堪えない悪口だ。', 'Lời nói xấu nghe không lọt tai.'],
-      ['〜にかたくない', 'không khó để (hình dung)', 'Vる / N ＋ にかたくない', 'Chỉ đi với 想像, 察する, 理解.', '家族の悲しみは、想像にかたくない。', 'Không khó hình dung nỗi buồn của gia đình.'],
+      ['〜にかたくない', 'không khó để (hình dung)', 'Vる / N ＋ にかたくない', 'Đi với từ chỉ suy đoán, thấu hiểu: 想像, 察する, 理解, 推測.', '家族の悲しみは、想像にかたくない。', 'Không khó hình dung nỗi buồn của gia đình.'],
       ['〜にはあたらない', 'không đáng phải', 'Vる / N ＋ にはあたらない', 'Đi với 驚く, 責める, 悲しむ, 非難.', '彼の成功は、驚くにはあたらない。', 'Thành công của anh không có gì đáng ngạc nhiên.']]],
     ['table', ['Động từ đứng trước', 'Mẫu gần như chắc chắn'], [['想像・察する・理解', 'にかたくない'], ['信頼・尊敬・満足', 'に足る'], ['見る・聞く・読む', 'に堪えない'], ['驚く・責める・悲しむ', 'にはあたらない']]]
   ],

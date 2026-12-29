@@ -29,7 +29,7 @@ L('n1-06-2', {
   g: ['Phân biệt 〜べく và 〜んがため', 'Phân biệt 〜ことなしに và 〜なくして theo từ đứng trước'],
   k: [
     ['gram', [
-      ['〜べく', 'nhằm, để', 'Vる ＋ べく（する → すべく）', 'Văn viết. Vế sau là hành động đã làm hoặc đang làm, không phải nhờ vả hay mệnh lệnh.', '留学の費用をためるべく、夜も働いた。', 'Để dành tiền du học, tôi làm cả buổi tối.'],
+      ['〜べく', 'nhằm, để', 'Vる ＋ べく（する → すべく）', 'Văn viết. Vế sau là hành động có chủ đích của người nói tới (đã, đang hoặc sẽ làm), không phải nhờ vả hay mệnh lệnh.', '留学の費用をためるべく、夜も働いた。', 'Để dành tiền du học, tôi làm cả buổi tối.'],
       ['〜んがため（に）', 'cốt để, chỉ vì muốn', 'Vない ＋ んがため（する → せんがため）', 'Mạnh hơn べく: bằng mọi giá phải đạt mục đích.', '生きんがために、どんな仕事もした。', 'Để sống, tôi đã làm đủ mọi nghề.'],
       ['〜ことなしに', 'nếu không… thì không', 'Vる ＋ ことなしに', 'Vế sau thường là phủ định khả năng.', '努力することなしに、成功は望めない。', 'Không nỗ lực thì không mong gì thành công.'],
       ['〜なくして（は）', 'không có… thì không', 'N ＋ なくして', 'Danh từ thường là điều quý: 協力, 信頼, 愛.', '信頼なくして、友情は成り立たない。', 'Không có lòng tin thì không có tình bạn.']]],
@@ -138,6 +138,6 @@ L('n1-06-7', {
       ['Vる', '〜べく / 〜ことなしに / 〜べからず', '作るべく / 見ることなしに / 入るべからず'],
       ['Gốc ない', '〜んがため', '勝たんがため, せんがため'],
       ['Danh từ', '〜なくして / 〜なしに', '信頼なくして / 許可なしに']]],
-    ['p', 'Đọc thuộc 5 ví dụ trong bảng rồi làm 10 câu bên dưới.']
+    ['p', 'Đọc thuộc các ví dụ trong bảng rồi làm 10 câu bên dưới.']
   ]
 });

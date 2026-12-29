@@ -52,7 +52,7 @@ M('pmp-43', {
   x: [
     [`Taxi hay bao xe?`, `Trả trọn gói 500 nghìn cho chuyến ra sân bay: tắc đường thì tài xế chịu, đó là <b>fixed price</b>. Đi theo đồng hồ: bạn chịu phần tắc đường, giống <b>cost reimbursable</b> hoặc <b>T&M</b>. Biết rõ đi đâu thì nên trọn gói. Đi vòng vòng chưa biết điểm dừng thì không ai dám nhận trọn gói.`],
     [`Ép fixed price khi phạm vi mờ`, `Bên bán hoặc cộng thêm nhiều tiền phòng thân, hoặc ký rồi đòi thêm mỗi khi có thay đổi. Cả hai đều tệ. Chưa rõ thì làm một hợp đồng nhỏ để khảo sát trước, rồi mới ký phần chính.`],
-    [`Chữ cái cuối cho biết phần thưởng`, `<b>IF</b> là incentive fee: thưởng theo chỉ tiêu tính được, như xong sớm. <b>AF</b> là award fee: thưởng theo đánh giá của bên mua. <b>FF</b> sau “cost plus” là phí cố định, không đổi dù chi nhiều hay ít.`]
+    [`Hai chữ cái cuối cho biết cách trả phí`, `<b>IF</b> là incentive fee: thưởng theo chỉ tiêu tính được, như xong sớm. <b>AF</b> là award fee: thưởng theo đánh giá của bên mua. <b>FF</b> sau “cost plus” là phí cố định, không đổi dù chi nhiều hay ít.`]
   ]
 });
 M('pmp-44', {

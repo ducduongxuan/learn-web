@@ -9,7 +9,7 @@ L('n1-21-1', {
       ['差し替える', 'さしかえる', 'thay bằng cái khác', 'sai thế', '資料を差し替える。', 'Thay tài liệu.'],
       ['繰り上げる', 'くりあげる', 'dời lên sớm hơn', 'sào thượng', '開始時間を繰り上げる。', 'Dời giờ bắt đầu lên sớm.'],
       ['見送る', 'みおくる', 'tạm gác, lần này không làm', 'kiến tống', '今回は導入を見送る。', 'Lần này tạm chưa đưa vào dùng.'],
-      ['立て込む', 'たてこむ', 'dồn dập, bận rộn', 'lập nhập', '仕事が立て込んでいる。', 'Công việc đang dồn dập.'],
+      ['立て込む', 'たてこむ', 'dồn dập, bận rộn', 'lập', '仕事が立て込んでいる。', 'Công việc đang dồn dập.'],
       ['折り返す', 'おりかえす', 'gọi lại; quay ngược lại', 'chiết phản', 'すぐに折り返します。', 'Tôi sẽ gọi lại ngay.'],
       ['手間取る', 'てまどる', 'mất thời gian hơn dự tính', 'thủ gian thủ', '準備に手間取る。', 'Chuẩn bị lâu hơn dự tính.']]],
     ['cmp', ['Sớm hơn', ['繰り上げる, 前倒しにする', '早める']], ['Muộn hơn', ['繰り下げる, 後ろにずらす', '延ばす, 延期する']], ['Không làm', ['見送る, 取りやめる', '中止にする']]]
@@ -31,10 +31,10 @@ L('n1-21-1', {
 L('n1-21-2', {
   t: 'Ngữ pháp: dạng rút gọn trong lời nói', mode: 'test', lim: 8, pick: 2,
   g: ['Nghe hoặc đọc dạng rút gọn là hiểu ngay dạng đầy đủ', '10 câu trong 8 phút'],
-  k: [['table', ['Nói', 'Dạng đầy đủ', 'Nghĩa'], [
-    ['〜なきゃ, 〜なくちゃ', '〜なければ, 〜なくては', 'phải'], ['〜ちゃう, 〜じゃう', '〜てしまう', 'lỡ, xong mất'], ['〜とく', '〜ておく', 'làm sẵn'],
-    ['〜たって, 〜だって', '〜ても, 〜でも', 'dù'], ['〜もんか', '〜ものか', 'không đời nào'], ['〜っこない', '〜はずがない', 'làm sao mà được'],
-    ['〜んだった', '〜べきだった', 'đáng lẽ nên làm'], ['〜じゃあるまいし', '〜ではあるまいし', 'đâu phải là… mà']]]],
+  k: [['table', ['Nói', 'Dạng đầy đủ hoặc cách nói tương đương', 'Nghĩa'], [
+    ['〜なきゃ, 〜なくちゃ', '〜なければ, 〜なくては', 'phải'], ['〜ちゃう, 〜じゃう', '〜てしまう, 〜でしまう', 'lỡ, xong mất'], ['〜とく', '〜ておく', 'làm sẵn'],
+    ['〜たって, 〜だって', '〜ても, 〜でも', 'dù'], ['〜もんか', '〜ものか', 'không đời nào'], ['〜っこない', 'gần nghĩa 〜はずがない', 'làm sao mà được'],
+    ['〜んだった', '〜のだった, gần nghĩa 〜べきだった', 'đáng lẽ nên làm'], ['〜じゃあるまいし', '〜ではあるまいし', 'đâu phải là… mà']]]],
   q: [
     ['form', '「こんなに混むなら、もっと早く家を出る（　　）。」', ['んだった', 'もんか', 'っけ', 'ってば'], 'Tiếc vì đã không làm: 〜んだった.'],
     ['form', '「一晩で全部覚えるなんて、（　　）よ。」', ['できっこない', 'できてやまない', 'できずにはおかない', 'できてしかるべきだ'], '〜っこない: làm sao mà được. なんて báo thái độ không tin.'],
@@ -50,7 +50,7 @@ L('n1-21-2', {
 L('n1-21-3', {
   t: 'Đọc hiểu: tìm thông tin trong 5 phút', mode: 'test', lim: 8, pick: 2,
   g: ['Đọc câu hỏi trước, chỉ tra đúng dòng cần', 'Không bỏ sót dòng ghi chú có dấu ・'],
-  k: [['tip', 'Tính tiền thì đi theo thứ tự: <b>dòng đúng → cộng phụ thu → nhân hệ số</b>. Ba lựa chọn sai thường là kết quả khi quên một bước.']],
+  k: [['tip', 'Tính tiền thì đi theo thứ tự: <b>dòng đúng → có bị tăng giá không → có phụ thu không</b>. Ba lựa chọn sai thường là kết quả khi quên một bước.']],
   q: [
     { h: '市民ホールの利用案内を見て、質問に答えなさい。', p: `<p><b>市民ホール　部屋の貸し出し</b></p><div class="scroll"><table><thead><tr><th>部屋</th><th>定員</th><th>午前 9–12時</th><th>午後 13–17時</th><th>夜間 18–21時</th></tr></thead><tbody><tr><th>第一会議室</th><td>12人</td><td>900円</td><td>1,200円</td><td>1,500円</td></tr><tr><th>第二会議室</th><td>30人</td><td>1,800円</td><td>2,400円</td><td>3,000円</td></tr><tr><th>和室</th><td>20人</td><td>1,200円</td><td>1,600円</td><td>2,000円</td></tr><tr><th>音楽室</th><td>25人</td><td>2,000円</td><td>2,600円</td><td>3,200円</td></tr></tbody></table></div><p>・市内に住んでいる方、または市内で働いている方が代表者の場合の料金です。それ以外の場合は、五割増しになります。</p><p>・土曜、日曜、祝日は、一回につき三百円を加えます。</p><p>・予約は、利用日の二か月前の月の一日から、窓口またはホームページで受け付けます。電話での予約はできません。</p><p>・取り消しは、利用日の七日前までは無料です。それを過ぎると、全額いただきます。</p><p>・食事ができるのは和室だけです。ほかの部屋では、飲み物のみ可能です。</p><p>・楽器の使用は、音楽室に限ります。</p>`,
       q: [
@@ -143,7 +143,7 @@ F:花は、お父さんが帰りに買ってくるから。`,
     ['context', '申請の手続きが（　　）で、途中で嫌になった。', ['煩雑', '閑静', '円満', '健やか'], 'Thủ tục rườm rà: 煩雑.'],
     ['para', '先生が、二人のけんかを<u>仲裁した</u>。', ['間に入って収めた', '遠くから見ていた', '厳しく叱った', '周りに知らせた'], '仲裁する: đứng giữa giải hòa.'],
     ['form', '断られたら、別の会社に頼む（　　）。', ['までのことだ', 'きらいがある', 'に足る', '始末だ'], 'Thì chỉ việc nhờ công ty khác: までのことだ.'],
-    ['star', '彼女の', ['歌声は、', '一度', '聞いた', 'が最後、'], '忘れられない。', 2, 'Giọng hát của cô ấy đã nghe một lần là không quên được.']
+    ['star', '彼女の', ['耳に', '秘密が', '入った', 'が最後、'], '町中に広まってしまう。', 2, 'Bí mật mà đã lọt vào tai cô ấy là cả phố biết ngay. 〜たが最後 báo kết cục không cứu vãn được.']
   ]
 });
 
@@ -151,9 +151,9 @@ L('n1-21-7', {
   t: 'Ôn tập và kiểm tra tuần 21', mode: 'review', pick: 12,
   g: ['Sửa lỗi tuần 21', 'Biết mình hỏng ở dạng nghe nào'],
   k: [
-    ['table', ['Dạng nghe', 'Số câu (khoảng)', 'Câu hỏi in sẵn?', 'Ghi gì'], [
-      ['課題理解', '5', 'có, cả lựa chọn', 'thứ tự việc'], ['ポイント理解', '6', 'có, cả lựa chọn', 'lý do bị gạch bỏ'], ['概要理解', '5', 'không', 'nói về gì, muốn gì'],
-      ['即時応答', '11', 'không', 'không ghi, chọn ngay'], ['統合理解', '3', 'một phần', 'bảng người × lựa chọn']]],
-    ['p', 'Mở lại một bài hội thoại bạn sai, bấm "Hiện lời thoại", rồi nói đuổi theo giọng đọc hai lượt. Tai quen nhịp nhanh hơn nhiều so với nghe thêm bài mới.']
+    ['table', ['Dạng nghe', 'Số câu (khoảng)', 'Trên giấy đề có gì?', 'Ghi gì'], [
+      ['課題理解', '5', 'chỉ 4 lựa chọn, câu hỏi nghe trong băng', 'thứ tự việc'], ['ポイント理解', '6', 'chỉ 4 lựa chọn, câu hỏi nghe trong băng', 'lý do bị gạch bỏ'], ['概要理解', '5', 'không', 'nói về gì, muốn gì'],
+      ['即時応答', '11', 'không', 'không ghi, chọn ngay'], ['統合理解', '3', 'chỉ câu cuối có lựa chọn', 'bảng người × lựa chọn']]],
+    ['p', 'Mở lại một bài hội thoại bạn sai, bấm "Hiện lời thoại", rồi đọc to theo hai lượt để quen từ. Giọng trên trang là giọng máy; muốn luyện ngữ điệu thật, hãy nói đuổi theo file nghe của đề mẫu chính thức. Tai quen nhịp nhanh hơn nhiều so với nghe thêm bài mới.']
   ]
 });

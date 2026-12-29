@@ -47,13 +47,13 @@ L('pmp-69', {
       ['EVM', 'CV = EV − AC · SV = EV − PV · CPI = EV ÷ AC · SPI = EV ÷ PV'],
       ['Dự báo', 'EAC = BAC ÷ CPI · ETC = EAC − AC · VAC = BAC − EAC · TCPI = (BAC − EV) ÷ (BAC − AC)'],
       ['Ước lượng', 'PERT = (O + 4M + P) ÷ 6 · tam giác = (O + M + P) ÷ 3'],
-      ['Khác', 'Kênh = n(n − 1) ÷ 2 · EMV = P × I · WSJF = chi phí trì hoãn ÷ quy mô · thời gian chờ = WIP ÷ throughput']]]
+      ['Khác', 'Kênh = n(n − 1) ÷ 2 · EMV = P × I · WSJF = chi phí trì hoãn ÷ quy mô · cycle time trung bình = WIP ÷ throughput']]]
   ],
   q: [
     ['pr6', 'EV = 200, PV = 250, AC = 160. Which statement is true?', ['Behind schedule and under budget', 'Behind schedule and over budget', 'Ahead of schedule and under budget', 'Ahead of schedule and over budget'], 'SV = −50 (chậm), CV = +40 (tiết kiệm).'],
     ['pr6', 'BAC = 500, EV = 200, AC = 250. The overrun came from a single event that will not happen again. What is the EAC?', ['550', '625', '500', '450'], 'Sự cố một lần: AC + (BAC − EV) = 250 + 300 = 550. BAC ÷ CPI = 625 là khi xu hướng tiếp tục.'],
     ['pr9', 'On a cumulative flow diagram, the "in review" band becomes wider every week. What does it mean?', ['Items are entering review faster than they leave', 'The review step is becoming faster every week', 'The team is finishing more items than planned', 'The total scope of the project is shrinking'], 'Dải rộng dần là tồn đọng ở khâu đó.'],
-    ['pr8', 'A team has 18 items in progress and finishes 6 items per week. What is the average lead time?', ['3 weeks', '6 weeks', '12 weeks', '108 weeks'], 'Little: 18 ÷ 6 = 3 tuần.'],
+    ['pr8', 'A team has 18 items in progress and finishes 6 items per week. What is the average cycle time?', ['3 weeks', '6 weeks', '12 weeks', '108 weeks'], 'Little: 18 ÷ 6 = 3 tuần.'],
     ['pr3', 'Cost of delay and job size: X = 30 and 10, Y = 16 and 4, Z = 21 and 7. Which item comes first under WSJF?', ['Y', 'X', 'Z', 'X and Z together'], 'X = 3, Y = 4, Z = 3. Số lớn nhất làm trước.'],
     ['pr5', 'A cost-plus-incentive-fee contract has a target cost of $200,000, a target fee of $20,000 and an 80/20 share. The actual cost is $180,000. What is the seller\'s fee?', ['$24,000', '$20,000', '$36,000', '$40,000'], 'Tiết kiệm 20.000, bên bán hưởng 20% là 4.000. Phí = 24.000.'],
     ['be5', 'A risk has a 10% probability and an impact of $90,000. Preventing it costs $6,000 and removes it completely. Based on EMV only, what should you do?', ['Prevent it, because $6,000 is less than $9,000', 'Accept it, because the probability is only 10%', 'Accept it, because $6,000 is more than $900', 'Transfer it, because the impact is too large'], 'EMV = 0,1 × 90.000 = 9.000, lớn hơn chi phí phòng ngừa 6.000.']
@@ -84,7 +84,7 @@ L('pmp-72', {
   g: ['Rà nhanh các câu còn trong sổ sai', 'Chuẩn bị xong mọi thứ cho ngày thi'],
   k: [
     ['ul', ['<b>Giấy tờ</b>: giấy tờ tùy thân có ảnh, tên khớp chính xác với tên đăng ký.', '<b>Thi tại nhà</b>: kiểm tra máy, mạng, phòng trống, bàn sạch từ hôm trước.', '<b>Thi tại trung tâm</b>: đi thử đường, đến sớm 30 phút.', '<b>Tối nay</b>: ngủ đủ, không học thêm phần mới.']],
-    ['ol', ['Trong bài: đọc câu cuối trước.', 'Nghỉ đúng hai lần 5 phút, đứng dậy vận động.', 'Nhớ là sau mỗi lần nghỉ không quay lại sửa phần trước được.', 'Không bỏ trống câu nào, vì trả lời sai không bị trừ điểm.']],
+    ['ol', ['Trong bài: đọc câu cuối trước.', 'Nghỉ đúng hai lần 10 phút, đứng dậy vận động.', 'Nhớ là sau mỗi lần nghỉ không quay lại sửa phần trước được.', 'Không bỏ trống câu nào, vì trả lời sai không bị trừ điểm.']],
     ['p', 'Bạn đã đi hết 72 bài. Hãy tin vào những gì đã luyện.']
   ]
 });

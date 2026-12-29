@@ -8,10 +8,10 @@ M('n1-15-1', {
   ]
 });
 M('n1-15-2', {
-  s: [`ばこそ: chính vì điều tốt đẹp ấy nên mới làm.`, `ゆえに: vì, văn viết trung tính.`, `こととて: vì… mong bỏ qua cho.`, `手前: đã trót nói, trót hứa nên không rút lui được.`],
+  s: [`ばこそ: chính vì điều đó (và không vì gì khác) nên mới thế.`, `ゆえに: vì, văn viết trung tính.`, `こととて: vì… mong bỏ qua cho.`, `手前: đã trót nói, trót hứa nên không rút lui được.`],
   x: [
     [`Cùng là “vì”, khác tấm lòng`, `Mẹ mắng con: 思え<b>ばこそ</b>, tình thương. Sách lịch sử: 貧しさ<b>ゆえに</b>, khách quan. Nhân viên mới xin lỗi: 慣れぬ<b>こととて</b>, nhún nhường. Người lỡ hứa: 約束した<b>手前</b>, giữ thể diện. Đọc giọng điệu của câu trước, rồi mới tìm mẫu.`],
-    [`ばこそ không đi với chuyện xấu`, `Lý do trước ばこそ phải là điều người nói trân trọng: tình yêu, lòng tin, sức khỏe. 病気であればこそ欠席した thì sai, vì ốm chỉ là lý do thường. Vế sau hay kết bằng のだ.`],
+    [`ばこそ không dùng cho nguyên nhân thông thường`, `ばこそ nêu một lý do sâu xa mà người nghe có thể chưa thấy: 君を思えばこそ, 健康であればこそ. Hoàn cảnh khó khăn cũng dùng được: 苦労すればこそ、人の痛みが分かる. Còn 病気であればこそ欠席した thì sai, vì ốm nên nghỉ là nguyên nhân bình thường, dùng ので là đủ. Vế sau hay kết bằng のだ.`],
     [`手前 gốc là “phía trước mặt”`, `Có người đang nhìn mình nên không thể làm khác: 子供の手前、泣けなかった. Hình dung có một cặp mắt đang nhìn là hiểu ngay mẫu này. Vế sau luôn là “không thể” hoặc “đành phải”.`]
   ]
 });

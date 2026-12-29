@@ -125,7 +125,7 @@ L('pmp-21', {
       ['watch list', 'danh sách theo dõi', 'Rủi ro thấp, chỉ xem lại định kỳ.']]]
   ],
   q: [
-    ['be5', 'Câu nào mô tả rủi ro đúng nhất?', ['Vì chỉ có một máy hàn, máy hỏng có thể làm chậm lắp đặt một tuần', 'Máy hàn đã hỏng từ hôm qua nên việc lắp đặt phải dừng lại', 'Dự án có nhiều rủi ro về thiết bị cần được chú ý sớm', 'Cần mua thêm một máy hàn dự phòng trước cuối tháng này'], 'Có đủ nguyên nhân, sự kiện chưa chắc xảy ra và tác động. Câu hai là vấn đề đã xảy ra, câu ba quá chung, câu bốn là hành động.'],
+    ['be5', 'Câu nào mô tả rủi ro đúng nhất?', ['Vì chỉ có một máy hàn, máy hỏng có thể làm chậm lắp đặt một tuần', 'Máy hàn đã hỏng từ hôm qua nên việc lắp đặt phải dừng lại', 'Dự án có nhiều rủi ro về thiết bị cần được chú ý sớm', 'Cần mua thêm một máy hàn dự phòng trước cuối tháng này'], 'Có đủ nguyên nhân, sự kiện chưa chắc xảy ra và tác động. Máy đã hỏng là vấn đề đã xảy ra; “nhiều rủi ro về thiết bị” quá chung; mua thêm máy là hành động ứng phó.'],
     ['be5', 'Bốn rủi ro có xác suất và tác động (thang 10): A 30% và 8, B 70% và 5, C 90% và 2, D 10% và 10. Rủi ro nào ưu tiên cao nhất?', ['B', 'A', 'C', 'D'], 'A = 2,4; B = 3,5; C = 1,8; D = 1,0. Không chọn theo riêng xác suất hay riêng tác động.'],
     ['be5', 'Rủi ro luôn là điều xấu cho dự án.', 'S', 'Rủi ro có thể là cơ hội, ví dụ tỷ giá đổi theo hướng có lợi. Cơ hội cũng cần kế hoạch để tận dụng.'],
     ['be5', 'Nên làm gì với rủi ro có điểm thấp?', ['Đưa vào watch list và xem lại định kỳ', 'Xóa khỏi risk register cho gọn', 'Lập kế hoạch ứng phó chi tiết như mọi rủi ro khác', 'Chuyển cho nhà thầu chịu trách nhiệm'], 'Rủi ro có thể thay đổi theo thời gian, nên không xóa mà cũng không tốn sức quá mức.'],

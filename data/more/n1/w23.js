@@ -2,7 +2,7 @@
 M('n1-23-1', {
   s: [`Năm bẫy: âm đục, âm dài ngắn, âm ngắt, hai âm On, âm Kun gần nhau.`, `廃止 はいし, 顕著 けんちょ, 匹敵 ひってき, 施行 しこう, 軽率 けいそつ.`, `Học đọc theo cụm: 規制を廃止する.`],
   x: [
-    [`Vì sao người Việt hay sai âm dài?`, `Tiếng Việt không phân biệt nghĩa bằng độ dài nguyên âm, nên tai ta bỏ qua. Gõ tay theo từng phách khi đọc: け-ん-ち-ょ là ba phách (ちょ là một), じょ-う-ち-ょ cũng ba phách nhưng khác chỗ kéo. Gõ sai số phách là biết mình đọc sai.`],
+    [`Vì sao người Việt hay sai âm dài?`, `Tiếng Việt không phân biệt nghĩa bằng độ dài nguyên âm, nên tai ta bỏ qua. Gõ tay theo từng phách khi đọc: け-ん-ちょ là ba phách (ちょ tính một), じょ-う-ちょ cũng ba phách nhưng phách thứ hai là âm kéo dài, không phải ん. Gõ sai số phách là biết mình đọc sai.`],
     [`Khi nào có âm ngắt?`, `Âm On kết thúc bằng つ, ち thường biến thành っ trước hàng k, s, t, h: 匹敵 (ひつ + てき → ひってき), 撤回 (てつ + かい → てっかい). Âm kết thúc bằng く chỉ biến như vậy trước hàng k: 画期 (かく + き → かっき), còn 学生 vẫn là がくせい. Quy tắc này giúp đoán đúng nhiều từ lạ, nhưng vẫn có ngoại lệ.`],
     [`Đọc cả bốn lựa chọn`, `Các lựa chọn sai chỉ khác một âm. Trước khi chọn, nói thầm cả từ trong câu, không nhìn lựa chọn. Rồi mới tìm cái khớp với âm mình vừa nói. Nhìn lựa chọn trước sẽ làm bạn thấy cái nào cũng quen.`]
   ]
@@ -12,7 +12,7 @@ M('n1-23-2', {
   x: [
     [`Hỏi hai câu cho mỗi nhóm`, `Nhóm thời điểm: một lần hay nhiều lần? Cùng chủ ngữ hay khác? Nhóm lý do: người nói tự hào, xin lỗi, hay giữ thể diện? Nhóm “lỡ”: hậu quả to, không dừng được, hay công cốc? Mỗi câu hỏi loại được một nửa.`],
     [`とあって và ばこそ`, `初日<b>とあって</b>、客が多い: lý do là một <b>dịp</b>, người nói đứng ngoài quan sát. 信頼していれ<b>ばこそ</b>、任せた: lý do là <b>tấm lòng</b>, người nói ở trong cuộc. Vế sau có のだ thì nghiêng về ばこそ.`],
-    [`Cặp dễ nhầm: なり và なり〜なり`, `立ち上がる<b>なり</b>、出て行った: vừa đứng lên đã đi. 電話する<b>なり</b>メールする<b>なり</b>: gọi hoặc nhắn. Đếm số なり trong câu là phân biệt được.`]
+    [`Cặp dễ nhầm: なり và なり〜なり`, `立ち上がる<b>なり</b>、出て行った: vừa đứng lên đã đi. 電話する<b>なり</b>メールする<b>なり</b>: gọi hoặc nhắn. Nhìn vế sau: việc đã xảy ra ngay lập tức là nghĩa đầu; lời khuyên, đề nghị (誰かに聞く<b>なり</b>してください) là nghĩa sau, dù chỉ có một なり.`]
   ]
 });
 M('n1-23-3', {

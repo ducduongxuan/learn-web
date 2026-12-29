@@ -37,7 +37,7 @@ L('n1-01-2', {
       ['〜や否や', 'ngay khi… thì…', 'Vる ＋ や否や', 'Việc sau thường là phản ứng trước việc trước. Hai vế khác chủ ngữ cũng được. Văn viết.', '結果が発表されるや否や、会場から歓声が上がった。', 'Kết quả vừa công bố, cả hội trường reo hò.'],
       ['〜なり', 'vừa… đã (làm điều bất ngờ)', 'Vる ＋ なり', 'Hai vế phải cùng chủ ngữ. Việc sau khác thường, gây ngạc nhiên.', '父は手紙を読むなり、黙って部屋を出ていった。', 'Bố vừa đọc thư xong đã lặng lẽ ra khỏi phòng.'],
       ['〜そばから', 'cứ vừa… lại…', 'Vる / Vた ＋ そばから', 'Việc lặp đi lặp lại, người nói thấy phiền.', '片づけるそばから、子供が散らかす。', 'Cứ dọn xong là con lại bày ra.']]],
-    ['trap', 'Cả bốn mẫu đều kể lại việc đã xảy ra. Vế sau không dùng mệnh lệnh, ý định, lời rủ (〜なさい, 〜つもりだ, 〜ましょう).'],
+    ['trap', 'Cả bốn mẫu đều kể việc người nói quan sát được: ba mẫu đầu thường là một việc đã xảy ra, 〜そばから là việc cứ lặp lại. Vế sau không dùng mệnh lệnh, ý định, lời rủ (〜なさい, 〜つもりだ, 〜ましょう).'],
     ['table', ['Dạng câu ngữ pháp', 'Nội dung'], [
       ['文法形式の判断', 'Chọn dạng ngữ pháp cho chỗ trống trong một câu'],
       ['文の組み立て', 'Xếp 4 mảnh thành câu, chọn mảnh ở vị trí ★'],
@@ -109,7 +109,7 @@ L('n1-01-5', {
       ['煩わしい', 'わずらわしい', 'phiền toái, rắc rối', 'phiền', '煩わしい手続きを省く。', 'Bỏ bớt thủ tục phiền toái.']]],
     ['gram', [
       ['〜てからというもの', 'kể từ khi… (thay đổi hẳn)', 'Vて ＋ からというもの', 'Sau mốc đó có thay đổi lớn và kéo dài đến nay.', '転職してからというもの、毎日が充実している。', 'Từ khi đổi việc, ngày nào cũng trọn vẹn.'],
-      ['〜を皮切りに', 'bắt đầu từ… rồi lần lượt', 'N ＋ を皮切りに（して）', 'Sau điểm mở đầu là một chuỗi việc cùng loại. Không dùng cho hiện tượng tự nhiên hay việc xấu.', '大阪を皮切りに、全国で説明会を開く。', 'Mở hội thảo trên toàn quốc, bắt đầu từ Osaka.']]]
+      ['〜を皮切りに', 'bắt đầu từ… rồi lần lượt', 'N ＋ を皮切りに（して）', 'Sau điểm mở đầu là một chuỗi việc cùng loại. Thường là hoạt động mở rộng dần; đôi khi dùng cho chuỗi việc xấu trong xã hội (不祥事の発覚を皮切りに). Không dùng cho hiện tượng tự nhiên.', '大阪を皮切りに、全国で説明会を開く。', 'Mở hội thảo trên toàn quốc, bắt đầu từ Osaka.']]]
   ],
   q: [
     ['kanji', '次の時代を<u>担う</u>若者を育てたい。', ['になう', 'やしなう', 'おぎなう', 'さそう'], '担う đọc là になう. やしなう là 養う (nuôi dưỡng), おぎなう là 補う (bù đắp), さそう là 誘う (rủ).'],

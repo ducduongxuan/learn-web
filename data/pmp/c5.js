@@ -62,7 +62,7 @@ L('pmp-39', {
     ['pr6', 'BAC 200, EV 80, AC 100. Phần vượt là do một sự cố chỉ xảy ra một lần. EAC là bao nhiêu?', ['220', '250', '200', '180'], 'AC + (BAC − EV) = 100 + 120 = 220. Từ khóa "một lần" cho biết không dùng BAC ÷ CPI.'],
     ['pr6', 'BAC 200, EV 80, AC 100. TCPI để giữ đúng ngân sách là bao nhiêu?', ['1,2', '0,8', '1,0', '0,83'], '(200 − 80) ÷ (200 − 100) = 120 ÷ 100 = 1,2: mỗi đồng còn lại phải tạo ra 1,2 đồng giá trị.'],
     ['pr6', 'VAC bằng −50 triệu nghĩa là gì?', ['Dự báo cuối dự án sẽ vượt ngân sách 50 triệu', 'Đã chi vượt 50 triệu tính tới hôm nay', 'Còn 50 triệu trong quỹ dự phòng', 'Cần thêm 50 triệu để hoàn thành phần còn lại'], 'VAC = BAC − EAC, nói về thời điểm hoàn thành. Vượt tới hôm nay là CV; cần thêm bao nhiêu là ETC.'],
-    ['pr6', 'CPI của dự án là 0,75 sau 60% công việc, còn TCPI để giữ BAC là 1,9. Nên làm gì?', ['Báo cáo theo quy định quản trị và đề xuất dự báo mới', 'Động viên nhóm cố gắng hơn để đạt được TCPI', 'Chờ thêm một tháng xem chỉ số có tự cải thiện', 'Tính lại EV theo cách khác để CPI đẹp hơn'], 'Phải hiệu quả gấp hơn hai lần hiện tại là không thực tế. Cần minh bạch và cập nhật dự báo qua quy trình.']
+    ['pr6', 'CPI của dự án là 0,75 sau 60% công việc, còn TCPI để giữ BAC là 2,0. Nên làm gì?', ['Báo cáo theo quy định quản trị và đề xuất dự báo mới', 'Động viên nhóm cố gắng hơn để đạt được TCPI', 'Chờ thêm một tháng xem chỉ số có tự cải thiện', 'Tính lại EV theo cách khác để CPI đẹp hơn'], 'Phải hiệu quả gấp hơn hai lần hiện tại là không thực tế. Cần minh bạch và cập nhật dự báo qua quy trình.']
   ]
 });
 

@@ -30,7 +30,7 @@ L('n1-03-2', {
   k: [
     ['gram', [
       ['〜たる（者）', 'đã là … thì phải', 'N ＋ たる ＋ 者', 'Danh từ chỉ vị trí đáng trọng. Vế sau nói về yêu cầu, chuẩn mực. Văn viết.', '教師たる者、生徒の手本となるべきだ。', 'Đã là giáo viên thì phải làm gương cho học sinh.'],
-      ['〜なりに', 'theo cách, theo sức của…', 'N / A / V 普通形 ＋ なりに', 'Thừa nhận có giới hạn, nhưng đã cố trong giới hạn đó.', '子供なりに考えて出した答えだ。', 'Đó là câu trả lời đứa trẻ tự nghĩ theo cách của nó.'],
+      ['〜なりに', 'theo cách, theo sức của…', 'N / なA（bỏ だ） / いA / V 普通形 ＋ なりに', 'Thừa nhận có giới hạn, nhưng đã cố trong giới hạn đó.', '子供なりに考えて出した答えだ。', 'Đó là câu trả lời đứa trẻ tự nghĩ theo cách của nó.'],
       ['〜ならでは', 'chỉ có ở…', 'N ＋ ならではの ＋ N', 'Khen nét đặc trưng không nơi nào khác có.', '京都ならではの風景を楽しむ。', 'Thưởng thức cảnh sắc chỉ có ở Kyoto.'],
       ['〜あっての', 'có … mới có', 'N ＋ あっての ＋ N', 'Thiếu cái trước thì cái sau không tồn tại.', 'お客様あっての商売だ。', 'Có khách mới có việc làm ăn.']]],
     ['tip', 'Nhớ theo cặp: <b>たる＋者</b>, <b>私なりに</b>, <b>〜ならではの味</b>, <b>〜あっての今日</b>.']

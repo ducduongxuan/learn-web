@@ -9,7 +9,7 @@ M('pmp-56', {
 });
 M('pmp-57', {
   s: [`<i>Might, could</i> → risk. <i>Has occurred</i> → issue. <i>Requests</i> → change.`, `<i>Regulation, law, audit</i> → compliance, không đánh đổi được.`, `<i>Resistance, reorganization</i> → thay đổi tổ chức, xử lý bằng đối thoại.`],
-  x: [[`Thì của động từ là manh mối`, `“The supplier may be late” là rủi ro: phân tích, lập ứng phó. “The supplier is late” là vấn đề: thực hiện kế hoạch đã có, ghi issue log. Chỉ khác một động từ mà đáp án khác hẳn. Hãy khoanh động từ của câu mô tả sự việc.`]]
+  x: [[`Động từ là manh mối: “có thể” hay “đã”`, `“The supplier may be late” là rủi ro: phân tích, lập ứng phó. “The supplier is late” là vấn đề: thực hiện kế hoạch đã có, ghi issue log. Chỉ khác một động từ mà đáp án khác hẳn. Hãy khoanh động từ của câu mô tả sự việc.`]]
 });
 M('pmp-58', {
   s: [`Thứ tự backlog: product owner. Cách làm: nhóm. Trở ngại: người dẫn dắt gỡ.`, `Không kéo dài vòng lặp; việc chưa xong quay lại backlog.`, `Vấn đề về cách làm việc: đưa ra retrospective.`],

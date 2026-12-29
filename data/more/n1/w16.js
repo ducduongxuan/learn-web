@@ -12,7 +12,7 @@ M('n1-16-2', {
   x: [
     [`Chọn bằng hình thức`, `Đuôi 〜よう → ものなら. Đuôi 〜た → が最後. Đuôi 〜ば → それまでだ. Danh từ → ならいざしらず. Bốn đuôi khác hẳn nhau, nên câu điền mẫu này gần như chỉ cần nhìn một chữ đứng trước.`],
     [`Khác nhau ở chỗ hỏng thế nào`, `遅刻し<b>ようものなら</b>、ひどく叱られる: hậu quả <b>dữ dội</b>. 寝<b>たが最後</b>、朝まで起きない: tình trạng <b>không dừng được</b>. 事故に遭え<b>ばそれまでだ</b>: mọi thứ <b>vô nghĩa</b>. Ba kiểu hỏng, ba mẫu.`],
-    [`ならいざしらず hay đi với なんて`, `Khuôn: A ならいざしらず、B が…なんて. A là người được châm chước (trẻ con, người mới), B là người không được châm chước. Vế sau luôn có ngạc nhiên hoặc trách.`]
+    [`ならいざしらず hay đi với なんて`, `Khuôn: A ならいざしらず、B が…なんて. A là người được châm chước (trẻ con, người mới), B là người không được châm chước. Vế sau nêu điều trái ngược, hay kèm ngạc nhiên, trách móc hoặc bất lực.`]
   ]
 });
 M('n1-16-3', {

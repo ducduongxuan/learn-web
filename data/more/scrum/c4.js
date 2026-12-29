@@ -48,9 +48,9 @@ M('scrum-27', {
   ]
 });
 M('scrum-28', {
-  s: [`Bổ sung, được dùng nhưng không bắt buộc: user story, story point, velocity, burndown, Definition of Ready.`, `Trái Scrum: Sprint 0, hardening Sprint, Project Manager trong Scrum Team.`, `Bản 2020 thêm Product Goal và ba cam kết; bỏ Development Team riêng và ba câu hỏi Daily.`],
+  s: [`Bổ sung, được dùng nhưng không bắt buộc: user story, story point, velocity, Definition of Ready. Burn-down được Scrum Guide nhắc làm ví dụ dự báo, cũng không bắt buộc.`, `Trái Scrum: Sprint 0, hardening Sprint, Project Manager trong Scrum Team.`, `Bản 2020 thêm Product Goal và ba cam kết; bỏ Development Team riêng và ba câu hỏi Daily.`],
   x: [
-    [`Ba ngăn để phân loại`, `Nghe một thuật ngữ, hỏi lần lượt: (1) Scrum Guide có nhắc không? Có thì thuộc Scrum. (2) Nếu không, nó có cản trở luật nào không? Không cản trở thì là thực hành bổ sung. (3) Có cản trở thì trái Scrum.`, `Story point không cản trở gì nên là bổ sung. Hardening Sprint ngầm nói rằng các Sprint trước chưa tạo ra thứ dùng được, nên trái Scrum.`],
+    [`Ba ngăn để phân loại`, `Nghe một thuật ngữ, hỏi lần lượt: (1) Scrum Guide có quy định đó là một phần của khung không? Có thì thuộc Scrum (burn-down chỉ được nêu làm ví dụ nên không tính). (2) Nếu không, nó có cản trở luật nào không? Không cản trở thì là thực hành bổ sung. (3) Có cản trở thì trái Scrum.`, `Story point không cản trở gì nên là bổ sung. Hardening Sprint ngầm nói rằng các Sprint trước chưa tạo ra thứ dùng được, nên trái Scrum.`],
     [`Definition of Ready có hại không?`, `Dùng như gợi ý thì ổn. Dùng như cánh cổng cứng, “thiếu một mục thì không nhận”, nó khiến nhóm quay về làm việc theo từng giai đoạn. Vì vậy đề chỉ coi nó là tùy chọn.`]
   ]
 });

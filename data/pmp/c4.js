@@ -61,7 +61,7 @@ L('pmp-30', {
   q: [
     ['pr2', 'Nhóm đã kiểm tra và xác nhận sản phẩm đạt chuẩn. Bước tiếp theo là gì?', ['Mời khách hàng nghiệm thu', 'Đóng dự án', 'Chuyển thẳng cho đội vận hành', 'Cập nhật WBS'], 'Control quality xong thì đến validate scope.'],
     ['pr2', 'Khách hàng từ chối nghiệm thu vì thiếu một chức năng có ghi trong scope statement. Nên làm gì?', ['Ghi nhận lý do và lập yêu cầu sửa lỗi', 'Giải thích rằng chức năng đó không quan trọng', 'Đề nghị khách ký trước, bổ sung sau', 'Đưa tranh chấp ra tòa'], 'Sản phẩm chưa đạt thì ghi nhận lý do và xử lý bằng yêu cầu thay đổi loại sửa lỗi.'],
-    ['pr2', 'User story nào tốt nhất theo INVEST?', ['Là khách hàng, tôi muốn lưu địa chỉ để lần sau đặt hàng nhanh hơn', 'Là hệ thống, tôi muốn có cơ sở dữ liệu mạnh, ổn định và dễ mở rộng', 'Xây dựng toàn bộ phần thanh toán, giao hàng và hậu mãi cho khách', 'Là khách hàng, tôi muốn mọi thứ trong ứng dụng đều chạy thật nhanh'], 'Có người dùng, có lợi ích, đủ nhỏ và kiểm thử được. Câu ba quá lớn, câu bốn không kiểm thử được.'],
+    ['pr2', 'User story nào tốt nhất theo INVEST?', ['Là khách hàng, tôi muốn lưu địa chỉ để lần sau đặt hàng nhanh hơn', 'Là hệ thống, tôi muốn có cơ sở dữ liệu mạnh, ổn định và dễ mở rộng', 'Xây dựng toàn bộ phần thanh toán, giao hàng và hậu mãi cho khách', 'Là khách hàng, tôi muốn mọi thứ trong ứng dụng đều chạy thật nhanh'], 'Có người dùng, có lợi ích, đủ nhỏ và kiểm thử được. Gộp cả thanh toán, giao hàng, hậu mãi là quá lớn; “chạy thật nhanh” không kiểm thử được.'],
     ['pr2', 'Phạm vi dự án phình dần vì nhiều yêu cầu nhỏ được nhận miệng. Hiện tượng này gọi là gì và nên làm gì?', ['Scope creep; đưa mọi yêu cầu qua quy trình thay đổi', 'Gold plating; yêu cầu nhóm làm nhanh hơn', 'Rolling wave; tiếp tục vì đó là điều bình thường', 'Fast tracking; làm song song các yêu cầu'], 'Gold plating là nhóm tự thêm. Ở đây khách yêu cầu mà không qua kiểm soát.'],
     ['pr2', 'Một epic quá lớn để làm trong một vòng lặp. Nên làm gì?', ['Chia thành các user story nhỏ mà vẫn có giá trị', 'Kéo dài vòng lặp cho đủ thời gian', 'Giao cho hai nhóm làm cùng một lúc', 'Chia theo giao diện, xử lý, cơ sở dữ liệu'], 'Chia theo lát mỏng có giá trị với người dùng. Chia theo tầng kỹ thuật thì chưa phần nào dùng được.']
   ]
@@ -76,7 +76,7 @@ L('pmp-31', {
     ['ul', ['<b>NPV đã tính cả yếu tố thời gian</b>, nên không cần xét thêm số năm khi so NPV.', '<b>Opportunity cost</b>: giá trị của phương án tốt nhất bị bỏ qua.', '<b>Sunk cost</b>: tiền đã chi, không đưa vào quyết định tiếp tục hay dừng.']],
     ['p', '<b>Benefits management plan</b> ghi lợi ích nào, đo ra sao, khi nào có, ai chịu trách nhiệm. Nhiều lợi ích chỉ xuất hiện <b>sau khi</b> dự án đóng, nên cần có người theo dõi tiếp.'],
     ['terms', [
-      ['NPV', 'giá trị hiện tại ròng', 'Quy mọi dòng tiền về hiện tại rồi trừ chi phí.'],
+      ['NPV', 'giá trị hiện tại ròng', 'Tổng giá trị hiện tại của tiền thu về trừ giá trị hiện tại của chi phí.'],
       ['opportunity cost', 'chi phí cơ hội', 'Lợi ích của phương án bị bỏ.'],
       ['sunk cost', 'chi phí chìm', 'Đã chi, không lấy lại được.'],
       ['benefit owner', 'người sở hữu lợi ích', 'Theo dõi lợi ích, cả sau khi dự án đóng.']]]
@@ -148,8 +148,8 @@ L('pmp-34', {
   ],
   q: [
     ['pr8', 'Theo sơ đồ trong bài (A3, B5, D4, E2; nhánh C6), dự án cần ít nhất bao nhiêu ngày?', ['14', '20', '11', '12'], 'Đường dài nhất A–B–D–E: 3 + 5 + 4 + 2 = 14. Số 20 là cộng tất cả, sai vì B, D làm song song với C.'],
-    ['pr8', 'Hoạt động C bị trễ 4 ngày. Dự án trễ bao nhiêu ngày?', ['1 ngày', '4 ngày', '3 ngày', 'Không trễ'], 'C có float 3 ngày. Trễ 4 thì vượt 1 ngày: đường A–C–E thành 15.'],
-    ['pr8', 'Hoạt động B rút từ 5 xuống còn 2 ngày. Điều gì xảy ra?', ['Dự án còn 11 ngày và có hai đường găng', 'Dự án còn 11 ngày, chỉ có một đường găng', 'Dự án vẫn dài 14 ngày', 'Dự án còn 8 ngày'], 'A–B–D–E = 11 và A–C–E = 11. Có hai đường găng nên rủi ro trễ cao hơn.'],
+    ['pr8', 'Hai đường trong sơ đồ: A(3)–B(5)–D(4)–E(2) và A(3)–C(6)–E(2). Hoạt động C bị trễ 4 ngày. Dự án trễ bao nhiêu ngày?', ['1 ngày', '4 ngày', '3 ngày', 'Không trễ'], 'C có float 3 ngày. Trễ 4 thì vượt 1 ngày: đường A–C–E thành 15.'],
+    ['pr8', 'Hai đường trong sơ đồ: A(3)–B(5)–D(4)–E(2) và A(3)–C(6)–E(2). Hoạt động B rút từ 5 xuống còn 2 ngày. Điều gì xảy ra?', ['Dự án còn 11 ngày và có hai đường găng', 'Dự án còn 11 ngày, chỉ có một đường găng', 'Dự án vẫn dài 14 ngày', 'Dự án còn 8 ngày'], 'A–B–D–E = 11 và A–C–E = 11. Có hai đường găng nên rủi ro trễ cao hơn.'],
     ['pr8', 'Hai hoạt động cùng trễ hai ngày: một nằm trên đường găng, một có float 5 ngày. Ưu tiên xử lý cái nào?', ['Hoạt động trên đường găng', 'Hoạt động có float 5 ngày', 'Cả hai như nhau', 'Không cần xử lý cái nào'], 'Chỉ hoạt động găng đẩy lùi ngày kết thúc. Hoạt động kia vẫn còn 3 ngày float.'],
     ['pr8', 'Một dự án có thể có nhiều hơn một đường găng.', 'Đ', 'Khi hai đường cùng dài nhất. Càng nhiều đường găng, càng khó giữ tiến độ.']
   ]
@@ -185,7 +185,7 @@ L('pmp-36', {
   q: [
     ['pr8', 'O = 5, M = 8, P = 17. Ước lượng PERT là bao nhiêu?', ['9', '10', '8', '11'], '(5 + 32 + 17) ÷ 6 = 54 ÷ 6 = 9. Tam giác: 30 ÷ 3 = 10.'],
     ['pr8', 'Đường đi: Bắt đầu – A(4) – B(6) – Kết thúc và Bắt đầu – C(7) – D(5) – Kết thúc. Float của A là bao nhiêu?', ['2', '0', '4', '12'], 'C–D dài 12, là đường găng. A–B dài 10, nên A có float 2.'],
-    ['pr2', 'Nhà thầu phụ hỏi việc dọn vệ sinh công trình có thuộc phần của họ không. Nên xem tài liệu nào?', ['WBS dictionary', 'Risk register', 'Project charter', 'Lessons learned register'], 'WBS dictionary mô tả chi tiết từng gói: nội dung, tiêu chí nghiệm thu, người phụ trách.'],
+    ['pr2', 'Một tổ thi công nội bộ hỏi việc dọn vệ sinh công trình có thuộc gói công việc của họ không. Nên xem tài liệu nào?', ['WBS dictionary', 'Risk register', 'Project charter', 'Lessons learned register'], 'WBS dictionary mô tả chi tiết từng gói: nội dung, tiêu chí nghiệm thu, người phụ trách.'],
     ['pr3', 'Nhà tài trợ hỏi vì sao nên tiếp tục dự án khi thị trường đã thay đổi. Nên dựa vào đâu để trả lời?', ['Business case và lợi ích dự kiến đã cập nhật', 'Số tiền đã chi cho tới thời điểm này', 'Công sức của nhóm trong sáu tháng qua', 'Phần trăm công việc đã hoàn thành'], 'Quyết định tiếp tục dựa trên giá trị phía trước. Tiền và công sức đã bỏ ra là chi phí chìm.'],
     ['pr1', 'Trong dự án hybrid, ai cũng có công cụ riêng nên không ai thấy toàn cảnh. Cách giải quyết tốt nhất?', ['Thống nhất một kế hoạch tổng hợp nối các phần', 'Bắt tất cả dùng biểu đồ Gantt chi tiết', 'Tách thành hai dự án hoàn toàn độc lập', 'Để mỗi nhóm tự báo cáo với nhà tài trợ'], 'Kế hoạch tích hợp cho thấy phụ thuộc giữa phần predictive và phần agile.'],
     ['pr2', 'Trong review vòng lặp, khách hàng không chấp nhận một user story. Điều gì xảy ra với nó?', ['Trở lại backlog, làm rõ và sắp lại thứ tự', 'Vẫn tính là xong vì nhóm đã làm đủ', 'Bị xóa vĩnh viễn khỏi sản phẩm', 'Chuyển cho nhóm khác làm lại'], 'Product owner xem lại thứ tự; tiêu chí chấp nhận cần rõ hơn.'],

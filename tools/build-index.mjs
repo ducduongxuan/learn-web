@@ -51,10 +51,12 @@ function question(id, i, a, g, tr) {
 }
 
 function lesson(id, o, f) {
-  const m = id.match(/^([a-z0-9]+)-(\d\d)(?:-(\d))?$/), T = m && TRACKS[m[1]];
+  const mk = id.match(/^([a-z0-9]+)-t\d$/), m = mk || id.match(/^([a-z0-9]+)-(\d\d)(?:-(\d))?$/), T = m && TRACKS[m[1]];
   if (!T) return errs.push(`${id}: mã bài không hợp lệ`);
   if (les[id]) errs.push(`${id}: bị khai báo hai lần`);
-  const no = T.weekly ? (+m[2] - 1) * 7 + +m[3] : +m[2]; if (!(no >= 1 && no <= T.count)) errs.push(`${id}: nằm ngoài ${T.count} bài của lộ trình`);
+  if (mk && !(T.mocks || []).some(x => x.id === id)) errs.push(`${id}: đề thi thử chưa khai báo trong tracks.js`);
+  if (mk && (o.mode !== 'test' || !o.lim || o.pick)) errs.push(`${id}: đề thi thử phải có mode test, lim và không có pick`);
+  const no = mk ? 1 : T.weekly ? (+m[2] - 1) * 7 + +m[3] : +m[2]; if (!(no >= 1 && no <= T.count)) errs.push(`${id}: nằm ngoài ${T.count} bài của lộ trình`);
   if (!o.t) errs.push(`${id}: thiếu tiêu đề`); if (!Array.isArray(o.g) || !o.g.length) errs.push(`${id}: thiếu mục tiêu`);
   const mode = o.mode || 'lesson'; if (!['lesson', 'test', 'review'].includes(mode)) errs.push(`${id}: mode lạ`);
   let cards = 0;
@@ -88,6 +90,25 @@ for (const tr of Object.keys(TRACKS)) for (const file of readdirSync(join(data, 
   try { vm.runInNewContext(src, { L: (id, o) => lesson(id, o, f) }, { filename: f }); } catch (e) { errs.push(`${f}: ${e.message}`); }
 }
 
+/* Đề thi thử, kho từ, từ điển */
+const decks = {}, inDeck = {};
+for (const tr of Object.keys(TRACKS)) {
+  let p = join(data, 'mock', tr + '.js');
+  if (existsSync(p)) { const src = readFileSync(p, 'utf8'); hash.update(src); try { vm.runInNewContext(src, { L: (id, o) => lesson(id, o, 'mock/' + tr) }, { filename: 'mock/' + tr }); } catch (e) { errs.push(`mock/${tr}: ${e.message}`); } }
+  for (const m of TRACKS[tr].mocks || []) if (!les[m.id]) errs.push(`${m.id}: có trong tracks.js nhưng chưa có đề`);
+  p = join(data, 'kho', tr + '.js'); if (!existsSync(p)) continue;
+  const src = readFileSync(p, 'utf8'); hash.update(src);
+  vm.runInNewContext(src, { K: (id, a) => {
+    decks[id] = a.length; const seen = new Set();
+    a.forEach((r, i) => { const hv = id === 'n1' ? 3 : -1; if (r.length !== 6 || r.some((z, j) => j !== hv && !z)) errs.push(`kho ${id} #${i}: "${r[0]}" thiếu cột`); if (seen.has(r[0])) errs.push(`kho ${id} #${i}: "${r[0]}" trùng`); seen.add(r[0]); if (id === 'n1' && seenWord.has(r[0])) errs.push(`kho ${id} #${i}: "${r[0]}" đã có ở bài ${seenWord.get(r[0])}`); });
+  } }, { filename: 'kho/' + tr });
+}
+for (const f of ['ja', 'en']) {
+  const p = join(data, 'dict', f + '.js'); if (!existsSync(p)) { errs.push(`thiếu data/dict/${f}.js`); continue; }
+  const src = readFileSync(p, 'utf8'); hash.update(src);
+  vm.runInNewContext(src, { W: (lang, o) => { const w = new Set(); o.e.split('\n').forEach(l => { const c = l.split('|'); if (c.length < 4 || !c[0] || !c[2]) errs.push(`dict ${lang}: dòng "${l}" thiếu cột`); w.add(c[0]); }); if (o.s) o.s.split('\n').forEach(l => { const [a, b] = l.split('|'); if (!a || !w.has(b)) errs.push(`dict ${lang}: dạng "${a}" trỏ tới từ không có "${b}"`); }); inDeck[lang] = w.size; } }, { filename: 'dict/' + f });
+}
+
 /* Phần giảng thêm: s = ý chính, x = giảng kỹ, v = bản dịch từng nhóm câu */
 const more = {}, groups = {};
 for (const tr of Object.keys(TRACKS)) for (const file of readdirSync(join(data, tr)).filter(x => x.endsWith('.js')).sort()) {
@@ -107,7 +128,7 @@ for (const tr of Object.keys(TRACKS)) for (const file of readdirSync(join(data, 
   } }, { filename: 'more/' + f }); } catch (e) { errs.push(`more/${f}: ${e.message}`); }
 }
 {
-  const no = Object.keys(les).filter(id => !more[id]), nx = Object.keys(les).filter(id => (les[id].mode || 'lesson') === 'lesson' && more[id] && !more[id].x);
+  const no = Object.keys(les).filter(id => !more[id] && !/-t\d$/.test(id)), nx = Object.keys(les).filter(id => more[id] && (les[id].mode || 'lesson') === 'lesson' && !more[id].x);
   if (no.length) console.log(`Chưa có phần giảng thêm: ${no.length} bài (${no.slice(0, 5).join(', ')}…)`);
   if (nx.length) console.log(`Bài học chưa có mục Giảng kỹ: ${nx.join(', ')}`);
 }
@@ -121,10 +142,10 @@ for (const T of Object.values(TRACKS)) {
 warns.forEach(w => console.log('Lưu ý  ' + w));
 if (missing.length) console.log(`Chưa soạn ${missing.length} bài: ${missing.slice(0, 6).join(', ')}${missing.length > 6 ? '…' : ''}`);
 if (process.argv.includes('--stats')) for (const T of Object.values(TRACKS)) {
-  const ls = Object.entries(les).filter(([id]) => id.startsWith(T.id + '-')), c = {}; ls.forEach(([, l]) => l.q.forEach(t => { c[t] = (c[t] || 0) + 1; }));
+  const ls = Object.entries(les).filter(([id]) => id.startsWith(T.id + '-') && !/-t\d$/.test(id)), c = {}; ls.forEach(([, l]) => l.q.forEach(t => { c[t] = (c[t] || 0) + 1; }));
   console.log(`${T.name}: ${ls.length}/${T.count} bài, ${Object.values(c).reduce((a, b) => a + b, 0)} câu, ${ls.reduce((a, [, l]) => a + (l.c || 0), 0)} thẻ | ${Object.entries(c).map(([k, v]) => `${k} ${v}`).join(', ')}`);
 }
 if (errs.length) { errs.forEach(e => console.error('LỖI    ' + e)); console.error(`${errs.length} lỗi, chưa ghi data/index.js`); process.exit(1); }
 const sorted = Object.fromEntries(Object.entries(les).sort(([a], [b]) => a.localeCompare(b)));
-writeFileSync(join(data, 'index.js'), `/* Tạo tự động bởi tools/build-index.mjs, không sửa tay. */\nwindow.INDEX = ${JSON.stringify({ v: hash.digest('hex').slice(0, 8), les: sorted })};\n`);
-console.log(`Xong: ${Object.keys(les).length} bài, ${seenQ.size} câu hỏi, ${seenWord.size} từ, ${seenGram.size} mẫu ngữ pháp.`);
+writeFileSync(join(data, 'index.js'), `/* Tạo tự động bởi tools/build-index.mjs, không sửa tay. */\nwindow.INDEX = ${JSON.stringify({ v: hash.digest('hex').slice(0, 8), decks, les: sorted })};\n`);
+console.log(`Xong: ${Object.keys(les).length} bài, ${seenQ.size} câu hỏi, ${seenWord.size} từ, ${seenGram.size} mẫu ngữ pháp. Kho từ: ${Object.entries(decks).map(([k, v]) => `${k} ${v}`).join(', ') || 'chưa có'}. Từ điển: ${Object.entries(inDeck).map(([k, v]) => `${k} ${v}`).join(', ')}.`);

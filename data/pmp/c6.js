@@ -6,7 +6,7 @@ L('pmp-48', {
     ['table', ['Coi trọng hơn', 'So với'], [['Con người và tương tác', 'Quy trình và công cụ'], ['Phần mềm chạy được', 'Tài liệu đầy đủ'], ['Cộng tác với khách hàng', 'Đàm phán hợp đồng'], ['Phản ứng với thay đổi', 'Bám theo kế hoạch']]],
     ['p', 'Vế phải <b>vẫn có giá trị</b>, chỉ là vế trái được coi trọng hơn. Đáp án "agile không cần tài liệu / kế hoạch" luôn sai.'],
     ['table', ['Khung', 'Đặc trưng', 'Hợp với'], [['Scrum', 'Vòng lặp cố định, 3 trách nhiệm', 'Phát triển sản phẩm'], ['Kanban', 'Dòng chảy liên tục, giới hạn WIP', 'Hỗ trợ, vận hành, việc đến bất ngờ'], ['XP', 'Lập trình cặp, viết kiểm thử trước, tích hợp liên tục', 'Cần chất lượng kỹ thuật cao']]],
-    ['tip', 'Định luật Little: <b>thời gian chờ trung bình = số việc đang làm ÷ số việc xong mỗi tuần</b>. Bớt làm dở dang thì xong nhanh hơn.'],
+    ['tip', 'Định luật Little: <b>thời gian trung bình để xong một việc = số việc đang làm ÷ số việc xong trong một đơn vị thời gian</b>. Bớt làm dở dang thì xong nhanh hơn.'],
     ['terms', [
       ['WIP limit', 'giới hạn việc đang làm', 'Đầy rồi thì phải làm xong mới được kéo thêm.'],
       ['pull system', 'hệ thống kéo', 'Người làm tự kéo việc khi có chỗ trống.'],
@@ -106,7 +106,7 @@ L('pmp-53', {
   g: ['Đọc case một lần có ghi chú, không đọc lại toàn bộ cho từng câu', 'Tách dữ kiện cần thiết khỏi chi tiết gây nhiễu'],
   k: [
     ['ol', ['Lướt câu hỏi trước nếu giao diện cho phép.', 'Đọc case, ghi ra: <b>cách tiếp cận, mốc, con số, vấn đề đang mở</b>.', 'Mỗi câu chỉ cần 1–2 dữ kiện. Đừng để chi tiết khác kéo đi.']],
-    ['p', 'Theo ECO, phần case nằm ở đầu bài thi, trước giờ nghỉ 5 phút đầu tiên. Sau khi nghỉ thì không quay lại sửa được.']
+    ['p', 'Theo ECO, phần case nằm ở đầu bài thi, trước giờ nghỉ 10 phút đầu tiên. Sau khi nghỉ thì không quay lại sửa được.']
   ],
   q: [
     { h: 'Tình huống', p: `Chuỗi phòng khám An Tâm xây hệ thống đặt lịch cho 12 cơ sở. Dự án làm theo hybrid: phần mềm theo vòng lặp hai tuần, còn máy chủ và mạng theo kế hoạch cố định đã chốt baseline. Ngày khai trương dịch vụ là 01/09 và đã được quảng cáo. Hôm nay là 09/06.

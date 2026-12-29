@@ -67,7 +67,7 @@ F:Anh cứ đi trước. Tôi sẽ nhờ hãng xếp sang chuyến kế tiếp �
 M:Được. Tôi sẽ báo khách là chị đang trên đường. Có vé mới thì nhắn tôi nhé.`],
   x: [
     [`Lọc bảng từng bước`, `Linda cần chuyến kế tiếp đi Chicago. Bảng có 318 (Chicago 1:20), 442 (Boston), 507 (Chicago 2:30), 611 (Miami). Bỏ Boston và Miami. 318 là chuyến cô sắp lỡ. Còn 507. Chỉ cần nghe được “next flight to Chicago”.`],
-    [`Một lời hỏi thăm hé lộ thông tin`, `Becker hỏi chỗ in tài liệu vì sáng mai có buổi thuyết trình. Câu hỏi “What will the man do tomorrow?” lấy từ lý do này. Lý do thường đứng ngay sau yêu cầu.`]
+    [`Một lời hỏi thăm hé lộ thông tin`, `Becker hỏi chỗ in tài liệu vì sáng mai có buổi thuyết trình. Trong đề thật, câu kiểu “What will the man do tomorrow?” thường lấy từ lý do như vậy. Lý do thường đứng ngay sau yêu cầu.`]
   ]
 });
 M('toeic-43', {

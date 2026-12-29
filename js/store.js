@@ -19,13 +19,13 @@
 
   /* ---------- Lưu trữ ---------- */
   const KEY = 'dungtuyen:v1';
-  const blank = () => ({ v: 1, ans: {}, les: {}, cards: {}, day: {}, todo: {}, cfg: { theme: 'auto', tr: {}, rate: 1, toeic: 730 } });
+  const blank = () => ({ v: 1, ans: {}, les: {}, cards: {}, day: {}, todo: {}, saved: {}, cfg: { theme: 'auto', tr: {}, rate: 1, toeic: 730 } });
   let S = blank(), memoryOnly = false;
 
   function clean(o) {
     const b = blank();
     if (!o || typeof o !== 'object' || o.v !== 1) return null;
-    for (const k of ['ans', 'les', 'cards', 'day', 'todo']) if (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k])) b[k] = o[k];
+    for (const k of ['ans', 'les', 'cards', 'day', 'todo', 'saved']) if (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k])) b[k] = o[k];
     if (o.cfg && typeof o.cfg === 'object') Object.assign(b.cfg, o.cfg);
     if (!b.cfg.tr || typeof b.cfg.tr !== 'object') b.cfg.tr = {};
     return b;
@@ -57,6 +57,12 @@
       ORDER[T.id].push(LES[id]);
     }
   }
+  /* Đề thi thử: nằm ngoài lịch, không trộn vào phần ôn tập (để lần làm đầu luôn là câu mới) */
+  const MOCKS = {};
+  for (const T of Object.values(TRACKS)) MOCKS[T.id] = (T.mocks || []).map((m, i) => {
+    const meta = window.INDEX && INDEX.les[m.id];
+    return (LES[m.id] = { id: m.id, tr: T.id, i: T.count, no: 'T' + (i + 1), mock: m, t: meta ? meta.t : 'Đang soạn', g: meta ? meta.g : '', m: (meta && meta.m) || 60, f: meta && meta.f, q: meta ? meta.q : [], c: 0, mode: 'test', ready: !!meta, x: false });
+  });
   const tagOf = qid => { const p = qid.lastIndexOf('.'), l = LES[qid.slice(0, p)]; return l && l.q[+qid.slice(p + 1)]; };
 
   /* ---------- Lịch ---------- */
@@ -79,7 +85,7 @@
     }
     return (schedCache[tid] = out);
   }
-  const dateOf = id => schedule(LES[id].tr)[id];
+  const dateOf = id => LES[id].mock ? LES[id].mock.d : schedule(LES[id].tr)[id];
   const examOf = tid => (S.cfg.tr[tid] && S.cfg.tr[tid].exam) || TRACKS[tid].exam;
   const on = d => Object.keys(TRACKS).flatMap(t => ORDER[t].filter(l => schedule(t)[l.id] === d));
 
@@ -110,7 +116,7 @@
 
   /* ---------- Ghi câu trả lời ---------- */
   function record(qid, ok, tag) {
-    const t = today(), a = S.ans[qid] || (S.ans[qid] = { n: 0, k: 0 });
+    const t = today(), a = S.ans[qid] || (S.ans[qid] = { n: 0, k: 0, f: ok ? 1 : 0 });   // f: kết quả lần trả lời đầu tiên
     a.n++; if (ok) a.k++; a.t = t; a.l = ok ? 1 : 0;
     if (!ok) { a.w = 1; a.s = 0; a.d = add(t, 1); }
     else if (a.w) { a.s = (a.s || 0) + 1; if (a.s >= 3) { delete a.w; delete a.d; delete a.s; } else a.d = add(t, a.s === 1 ? 3 : 7); }
@@ -129,6 +135,17 @@
     return { n, k, p: n ? Math.round(k / n * 100) : 0, enough: n >= 5 };
   }
   const recent = tags => acc(tags, add(today(), -45));
+  /* Điều kiện qua chặng: chỉ lấy câu của đúng chặng đó, tính lần trả lời đầu tiên (làm lại đến khi thuộc không tính).
+     g: { tags, min } hoặc { mock: mã đề, min } */
+  function gate(tid, phase, g) {
+    if (g.mock) { const h = S.les[g.mock] && S.les[g.mock].h, a = h && h[0]; return a && a[2] ? { n: a[2], k: a[1], p: Math.round(a[1] / a[2] * 100), enough: true } : { n: 0, k: 0, p: 0, enough: false }; }
+    let n = 0, k = 0;
+    for (const l of ORDER[tid]) if (TRACKS[tid].chapters[l.ch].p === phase) l.q.forEach((tag, i) => {
+      const a = g.tags.includes(tag) && S.ans[`${l.id}.${i}`]; if (!a) return;
+      n++; k += a.f != null ? a.f : a.n ? a.k / a.n : 0;                  // dữ liệu cũ chưa ghi lần đầu thì lấy tỷ lệ
+    });
+    return { n, k, p: n ? Math.round(k / n * 100) : 0, enough: n >= 5 };
+  }
 
   /* ---------- Chọn câu để ôn ---------- */
   function rng(seed) { let h = 2166136261; for (const c of seed) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return (h >>> 0) / 4294967296; }; }
@@ -169,9 +186,26 @@
   /* ---------- Thẻ nhớ ---------- */
   const BOX = [1, 3, 7, 14, 30, 60];
   function addCards(id) { const t = add(today(), 1); for (let i = 0; i < LES[id].c; i++) { const k = `${id}#${i}`; if (!S.cards[k]) S.cards[k] = { b: 0, d: t }; } }
-  const dueCards = tid => Object.keys(S.cards).filter(k => { const l = LES[k.split('#')[0]]; return l && l.ready && +k.split('#')[1] < l.c && S.cards[k].d <= today() && (!tid || l.tr === tid); })
+  /* Mã thẻ: "n1-01-1#0" thẻ của bài · "kho-n1#12" từ trong kho từ · "tu#ja:言葉" từ người học tự lưu */
+  function cardTrack(k) {
+    const i = k.indexOf('#'), a = k.slice(0, i), b = k.slice(i + 1);
+    if (a === 'tu') return S.saved[b] ? (b.startsWith('ja:') ? 'n1' : 'en') : null;
+    if (a.startsWith('kho-')) { const d = INDEX.decks && INDEX.decks[a.slice(4)]; return d && +b < d ? a.slice(4) : null; }
+    const l = LES[a]; return l && l.ready && +b < l.c ? l.tr : null;
+  }
+  const dueCards = tid => Object.keys(S.cards).filter(k => { const t = cardTrack(k); return t && S.cards[k].d <= today() && (!tid || t === tid); })
     .sort((a, b) => S.cards[a].d.localeCompare(S.cards[b].d) || a.localeCompare(b));
   function rateCard(k, ok) { const c = S.cards[k]; if (!c) return; c.b = ok ? Math.min(c.b + 1, BOX.length - 1) : 0; c.d = add(today(), ok ? BOX[c.b] : 1); save(); }
+
+  /* Kho từ: học lần lượt theo thứ tự, mỗi từ một thẻ */
+  const deckSize = t => (INDEX.decks && INDEX.decks[t]) || 0;
+  const deckSeen = t => { let n = 0; while (n < deckSize(t) && S.cards[`kho-${t}#${n}`]) n++; return n; };
+  const deckToday = t => Object.keys(S.cards).filter(k => k.startsWith(`kho-${t}#`) && S.cards[k].n === today()).length;   // số từ mới đã nhận hôm nay
+  function deckAdd(t, i, known) { const k = `kho-${t}#${i}`; if (S.cards[k]) return; S.cards[k] = known ? { b: 4, d: add(today(), BOX[4]), n: today() } : { b: 0, d: add(today(), 1), n: today() }; save(); }
+
+  /* Từ tự lưu khi tra: key "ja:言葉" hoặc "en:word", v: { w, y, m, h } */
+  function saveWord(key, v) { S.saved[key] = Object.assign({ t: today() }, v); if (!S.cards['tu#' + key]) S.cards['tu#' + key] = { b: 0, d: add(today(), 1) }; save(); }
+  function dropWord(key) { delete S.saved[key]; delete S.cards['tu#' + key]; save(); }
 
   /* ---------- Sao lưu ---------- */
   const exportText = () => JSON.stringify(S);
@@ -183,5 +217,6 @@
   function wipe() { const cfg = S.cfg; S = blank(); S.cfg.theme = cfg.theme; schedCache = {}; save(); }
 
   window.ST = { get s() { return S; }, get memoryOnly() { return memoryOnly; }, save, LES, ORDER, tagOf, schedule, dateOf, examOf, on, replan, resetPlan,
-    status, isDone, overdue, nextOf, record, acc, recent, pick, wrongList, addCards, dueCards, rateCard, exportText, importText, wipe, rng };
+    status, isDone, overdue, nextOf, record, acc, recent, pick, wrongList, addCards, dueCards, rateCard, exportText, importText, wipe, rng,
+    MOCKS, gate, cardTrack, deckSize, deckSeen, deckToday, deckAdd, saveWord, dropWord };
 })();

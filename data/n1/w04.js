@@ -10,12 +10,12 @@ L('n1-04-1', {
       ['戸惑う', 'とまどう', 'lúng túng, bỡ ngỡ', 'hộ hoặc', '急な変更に戸惑う。', 'Lúng túng vì thay đổi đột ngột.'],
       ['嘆く', 'なげく', 'than thở, than trách', 'thán', '不運を嘆く。', 'Than thở vận rủi.'],
       ['安堵', 'あんど', 'nhẹ nhõm', 'an đổ', '安堵の表情を浮かべる。', 'Lộ vẻ nhẹ nhõm.'],
-      ['執着', 'しゅうちゃく', 'bám víu, chấp nhặt', 'chấp trước', '地位に執着する。', 'Bám víu địa vị.'],
+      ['執着', 'しゅうちゃく', 'bám víu, cố chấp, không buông được', 'chấp trước', '地位に執着する。', 'Bám víu địa vị.'],
       ['切ない', 'せつない', 'da diết, quặn lòng', 'thiết', '切ない別れの場面だ。', 'Đó là cảnh chia tay quặn lòng.']]],
     ['table', ['Cụm hay gặp', 'Nghĩa'], [['憤り・不安を<b>覚える</b>', 'cảm thấy phẫn nộ, bất an'], ['安堵の表情を<b>浮かべる</b>', 'lộ vẻ nhẹ nhõm'], ['未練が<b>ある／残る</b>', 'còn luyến tiếc'], ['〜に<b>執着する</b>', 'bám víu vào']]]
   ],
   q: [
-    ['kanji', '彼は金銭にまったく<u>執着</u>しない。', ['しゅうちゃく', 'しつちゃく', 'しっちゃく', 'しゅちゃく'], '執着 đọc là しゅうちゃく. 執 đọc シュウ trong 執着, 執念, nhưng đọc シツ trong 執筆, 執行.'],
+    ['kanji', '彼は金銭にまったく<u>執着</u>しない。', ['しゅうちゃく', 'しつちゃく', 'しゅうじゃく', 'しゅちゃく'], '執着 đọc là しゅうちゃく (từ điển còn ghi cách đọc cũ しっちゃく, nay ít dùng). 執 đọc シュウ trong 執着, 執念, nhưng đọc シツ trong 執筆, 執行.'],
     ['kanji', '無責任な対応に<u>憤り</u>を覚えた。', ['いきどおり', 'いかり', 'とどこおり', 'あせり'], '憤り đọc là いきどおり. いかり viết là 怒り, nghĩa gần nên dễ chọn nhầm. とどこおり là 滞り.'],
     ['context', '転校したばかりの頃は、前の学校との違いに（　　）ことが多かった。', ['戸惑う', '嘆く', '怠る', '担う'], '違いに戸惑う: bỡ ngỡ trước sự khác biệt. 嘆く đi với を.'],
     ['context', '行方不明だった少年が無事に見つかり、家族は（　　）の表情を浮かべた。', ['安堵', '動揺', '未練', '執着'], 'Tìm thấy an toàn nên nhẹ nhõm: 安堵の表情.'],
@@ -31,7 +31,7 @@ L('n1-04-2', {
     ['gram', [
       ['〜を禁じ得ない', 'không kìm được (cảm xúc)', 'N（感情）＋ を禁じ得ない', 'Danh từ cảm xúc: 涙, 怒り, 同情, 驚き. Văn viết.', '遺族の話に、同情を禁じ得ない。', 'Nghe chuyện gia đình nạn nhân, không khỏi xót thương.'],
       ['〜てやまない', 'luôn luôn, hết lòng (mong, tin, kính trọng)', 'Vて ＋ やまない', 'Động từ cảm xúc kéo dài: 願う, 祈る, 信じる, 愛する, 尊敬する.', '皆さんの成功を願ってやみません。', 'Tôi luôn mong mọi người thành công.'],
-      ['〜極まりない／〜極まる', 'hết sức, cực kỳ (tiêu cực)', 'な A ＋ 極まりない', 'Hai dạng nghĩa như nhau: 失礼極まる＝失礼極まりない.', '失礼極まりない態度だ。', 'Thái độ hết sức vô lễ.'],
+      ['〜極まりない／〜極まる', 'hết sức, cực kỳ (thường tiêu cực)', 'な A ＋ 極まりない', 'Hai dạng nghĩa như nhau: 失礼極まる＝失礼極まりない.', '失礼極まりない態度だ。', 'Thái độ hết sức vô lễ.'],
       ['〜の至り', 'vô cùng', 'N ＋ の至り', 'Cụm cố định trang trọng: 光栄の至り, 感激の至り, 若気の至り.', 'お招きいただき、光栄の至りです。', 'Được mời, tôi vô cùng vinh dự.']]],
     ['trap', 'Đừng để chữ ない đánh lừa: 極まりない và 禁じ得ない đều <b>nhấn mạnh</b>, không phải phủ định.']
   ],

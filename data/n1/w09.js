@@ -97,7 +97,7 @@ L('n1-09-5', {
       ['厳正', 'げんせい', 'nghiêm minh', 'nghiêm chính', '厳正な審査を行う。', 'Xét duyệt nghiêm minh.']]],
     ['gram', [
       ['〜いかんで／いかんでは', 'tùy vào', 'N（の）＋ いかんで', 'Kết quả thay đổi theo N.', '成績いかんでは、進級できないこともある。', 'Tùy thành tích, có khi không được lên lớp.'],
-      ['〜いかんによらず', 'bất kể', 'N の ＋ いかんによらず', 'Kết quả không đổi. Cũng nói いかんにかかわらず.', '理由のいかんによらず、返金はできません。', 'Bất kể lý do gì, chúng tôi không hoàn tiền.']]]
+      ['〜いかんによらず', 'bất kể', 'N（の） ＋ いかんによらず', 'Kết quả không đổi. Cũng nói いかんにかかわらず.', '理由のいかんによらず、返金はできません。', 'Bất kể lý do gì, chúng tôi không hoàn tiền.']]]
   ],
   q: [
     ['kanji', '経営者として、責任を<u>免れる</u>ことはできない。', ['まぬがれる', 'のがれる', 'こぼれる', 'はなれる'], '免れる đọc là まぬがれる (cũng có まぬかれる). のがれる là 逃れる, nghĩa gần nhưng chữ khác.'],

@@ -20,7 +20,7 @@ L('n1-24-2', {
   t: 'Ngữ pháp: cảm xúc, bắt buộc, đánh giá',
   g: ['Xếp mẫu cuối câu vào đúng nhóm nghĩa', 'Đúng 7/8 câu'],
   k: [['table', ['Nhóm', 'Mẫu'], [
-    ['Cảm xúc mạnh', 'を禁じ得ない, といったらない, 極まりない (xấu), の至り (trang trọng), てやまない (mong, tin)'],
+    ['Cảm xúc mạnh', 'を禁じ得ない, といったらない, 極まりない (thường xấu), の至り (trang trọng), てやまない (mong, tin)'],
     ['Buộc phải', 'を余儀なくされる (hoàn cảnh ép), ずにはすまない (đạo lý), ずにはおかない (tất gây ra)'],
     ['Không cần', 'までもない (khỏi phải), にはあたらない (không đáng), までのことだ (thì chỉ việc)'],
     ['Đáng, không đáng', 'に足る, てしかるべきだ; に堪えない, まじき'], ['Chê', '始末だ, きらいがある, が関の山だ, ときたら'],

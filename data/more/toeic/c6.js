@@ -68,6 +68,6 @@ M('toeic-71', {
   x: [[`Nếu điểm thấp hơn lần trước`, `Một bài 32 câu dao động vài câu là bình thường, vì đề chọn lại câu bạn từng sai nên khó hơn. Đừng đổi cách làm bài vào phút cuối. Giữ đúng chiến thuật đã luyện và ngủ đủ.`]]
 });
 M('toeic-72', {
-  s: [`Chuẩn bị giấy tờ, bút chì, đồng hồ kim từ tối nay.`, `Part 3–4 đọc trước câu hỏi; Part 5 tối đa 10 phút.`, `Năm phút cuối: tô kín mọi câu.`],
+  s: [`Chuẩn bị giấy tờ từ tối nay; xem nơi thi có cho mang bút chì và đồng hồ không.`, `Part 3–4 đọc trước câu hỏi; Part 5 tối đa 10 phút.`, `Năm phút cuối: tô kín mọi câu.`],
   x: [[`Kịch bản hai giờ thi`, `45 phút nghe: chỉ nghĩ tới câu hiện tại. 10 phút Part 5, 8 phút Part 6. Nhìn đồng hồ: còn khoảng 57 phút cho Part 7. Làm bài ngắn trước, bài ba sau. Khi còn 5 phút, dừng đọc và tô hết. Nếu lỡ kế hoạch vài phút thì đi tiếp, đừng quay lại.`]]
 });

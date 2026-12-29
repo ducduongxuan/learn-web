@@ -149,7 +149,7 @@ L('scrum-07', {
   k: [
     ['p', 'Scrum Master chịu trách nhiệm <b>thiết lập Scrum</b> như Scrum Guide mô tả và chịu trách nhiệm về <b>hiệu quả của Scrum Team</b>. Bản 2020 gọi họ là "true leaders who serve".'],
     ['table', ['Phục vụ', 'Bằng cách'], [
-      ['Scrum Team', 'Huấn luyện tự quản, giúp tập trung vào Increment đạt DoD, loại bỏ trở ngại, giữ các sự kiện diễn ra tích cực và đúng timebox'],
+      ['Scrum Team', 'Huấn luyện tự quản, giúp tập trung vào Increment đạt DoD, làm cho trở ngại được loại bỏ, giữ các sự kiện diễn ra tích cực và đúng timebox'],
       ['Product Owner', 'Tìm kỹ thuật quản lý Product Backlog, giúp nhóm hiểu hạng mục, hỗ trợ cộng tác với các bên liên quan'],
       ['Tổ chức', 'Dẫn dắt, đào tạo áp dụng Scrum, gỡ rào cản giữa các bên liên quan và Scrum Team']]],
     ['cmp', ['Scrum Master nên', ['Đặt câu hỏi để nhóm tự tìm lời giải', 'Dạy vì sao, không chỉ dạy luật', 'Gỡ trở ngại nhóm không tự gỡ được']], ['Scrum Master không', ['Giao việc, theo dõi giờ công', 'Báo cáo tiến độ thay nhóm', 'Quyết định thay Product Owner hay Developers']]],
@@ -171,7 +171,7 @@ L('scrum-07', {
 L('scrum-08', {
   t: 'Kiểm tra 1: nền tảng và Scrum Team', mode: 'test', lim: 12, pick: 6,
   g: ['Đạt từ 85% trước khi sang phần sự kiện', 'Quen nhịp 45–60 giây một câu'],
-  k: [['tip', 'Câu nhiều đáp án của PSM I ghi rõ số đáp án phải chọn. Chọn thiếu hoặc thừa đều không có điểm.']],
+  k: [['tip', 'Câu nhiều đáp án thường ghi rõ số đáp án phải chọn, nhưng cũng có câu chỉ ghi “choose all that apply”. Hãy coi như chọn thiếu hoặc thừa là mất điểm cả câu.']],
   q: [
     ['sth', 'Phát biểu nào đúng về Scrum?', ['Scrum cố ý chưa đầy đủ, chỉ nêu phần cần để áp dụng lý thuyết Scrum', 'Scrum hướng dẫn chi tiết từng kỹ thuật ước lượng', 'Scrum thay thế mọi quy trình khác trong tổ chức', 'Scrum chỉ dùng được khi yêu cầu đã rõ'], 'Scrum Guide: khung "purposefully incomplete". Nhiều quy trình, kỹ thuật khác có thể dùng bên trong khung.'],
     ['stm', 'Ai trong Scrum Team chịu trách nhiệm tạo ra Increment có giá trị mỗi Sprint?', ['Toàn bộ Scrum Team', 'Chỉ Developers', 'Chỉ Product Owner', 'Scrum Master'], 'Bản 2020: "The entire Scrum Team is accountable for creating a valuable, useful Increment every Sprint."'],

@@ -109,7 +109,7 @@ L('toeic-04', {
 
 L('toeic-05', {
   t: 'Part 1: tả ảnh',
-  g: ['Phân biệt trạng thái có sẵn và việc đang được làm', 'Thuộc 10 cụm tả vị trí hay gặp'],
+  g: ['Phân biệt trạng thái có sẵn và việc đang được làm', 'Thuộc 8 từ và cụm tả ảnh hay gặp'],
   k: [
     ['table', ['Mẫu câu', 'Khi nào đúng'], [
       ['is / are + V-ing', 'Người trong ảnh đang làm việc đó'],
@@ -142,7 +142,7 @@ L('toeic-06', {
   g: ['Tìm đúng chủ ngữ thật của câu dài', 'Biết khi nào phải dùng bị động'],
   k: [
     ['table', ['Chủ ngữ', 'Động từ'], [
-      ['Each / Every / One of the + danh từ số nhiều', 'số ít'], ['The number of + danh từ số nhiều', 'số ít'], ['A number of + danh từ số nhiều', 'số nhiều'],
+      ['Each / Every + danh từ số ít', 'số ít'], ['Each of the / One of the + danh từ số nhiều', 'số ít'], ['The number of + danh từ số nhiều', 'số ít'], ['A number of + danh từ số nhiều', 'số nhiều'],
       ['A (of / with / along with B)', 'chia theo A'], ['Either A or B / Neither A nor B', 'chia theo B']]],
     ['p', 'Mẹo tìm bị động: sau chỗ trống <b>không có tân ngữ</b> hoặc có <b>by…</b> thì thường là bị động.'],
     ['trap', 'Các động từ <b>không có bị động</b>: happen, occur, arrive, remain, consist of, take place. “was occurred” luôn sai.']
@@ -185,7 +185,7 @@ L('toeic-07', {
 
 L('toeic-08', {
   t: 'Part 5: giới từ',
-  g: ['Phân biệt by / until, for / during / since', 'Thuộc 12 cụm giới từ hay ra thi'],
+  g: ['Phân biệt by / until, for / during', 'Thuộc 8 cụm giới từ hay ra thi'],
   k: [
     ['table', ['Cặp dễ nhầm', 'Khác nhau'], [
       ['by / until', 'by: hạn chót làm xong · until: kéo dài liên tục tới lúc đó'],

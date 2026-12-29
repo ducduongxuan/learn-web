@@ -18,6 +18,10 @@ Web tĩnh (HTML/CSS/JS thuần) chạy trên **GitHub Pages**.
 - **Bài học**: mục tiêu → kiến thức → Giảng kỹ → Ý chính cần nhớ → câu hỏi có giải thích → ôn lại kiến thức cũ.
 - Bài đọc, bài nghe và đề: **bản dịch tiếng Việt** hiện khi trả lời xong các câu của đoạn đó; Giảng kỹ và Ý chính hiện khi làm xong bài, để không lộ đáp án.
 - **Sổ tay tóm tắt** (`#/so-tay`): ý chính của mọi bài, gom theo tuần hoặc chủ đề.
+- **Tra từ**: chạm vào từ tiếng Nhật hoặc tiếng Anh trong bài để xem cách đọc, nghĩa, âm Hán Việt; hoặc bấm nút *Tra từ* (phím `/`) rồi gõ
+  từ Nhật, Anh hay nghĩa Việt. Bấm *Lưu vào thẻ nhớ* để ôn lại. Khi đang làm đề bấm giờ thì tạm khóa.
+- **Kho từ** (`#/kho/n1`, `#/kho/toeic`): từ vựng ngoài bài học, trang tự chia số từ mỗi ngày để xong trước ngày thi hai tuần.
+- **Đề thi thử** ở trang lộ trình: 6 đề toàn câu mới (N1 69 câu, PMP 2×60, Scrum 2×80, TOEIC Reading 100). Điều kiện qua chặng tính theo lần làm đầu tiên.
 - **Đề tuần** (Thứ Bảy) và các bài N1 bấm giờ từ tháng 5: đồng hồ chạy khi bấm *Bắt đầu*, đáp án chỉ hiện sau khi nộp. **Ôn tuần** (Chủ nhật) chọn câu theo lỗi của bạn.
 - Bài chỉ được tính là xong khi đã trả lời hết câu hỏi. Dạng nào chưa đủ 5 câu thì ghi "chưa đủ dữ liệu".
 - Câu sai quay lại sau 1, 3, 7 ngày; đúng ba lần liền mới ra khỏi sổ.
@@ -84,12 +88,19 @@ M('n1-01-3', {
 });                                                      // bài nghe: giữ nhãn F: M: F2:… đúng lượt như bản gốc
 ```
 
+Đề thi thử nằm trong `data/mock/<tuyến>.js`, mã `<tuyến>-t1`, `-t2`…, phải khai báo trong `mocks` của `data/tracks.js`.
+Câu “choose all that apply” viết `{ m: 3, all: 1 }`: trang không cho biết phải chọn mấy đáp án.
+
+Kho từ `data/kho/<n1|toeic>.js` và từ điển `data/dict/<ja|en>.js`: mỗi dòng một từ, thứ tự cột ghi ở đầu file.
+Thẻ của kho từ lưu theo vị trí dòng, nên chỉ thêm ở cuối, không xóa và không đổi thứ tự. Từ điển thì sửa tự do.
+
 Mã dạng câu (`kanji`, `sth`, `pr6`…) khai báo trong `data/tracks.js`. Không đổi thứ tự câu trong bài đã đăng, vì tiến độ
 của người học gắn với số thứ tự câu; thêm câu mới thì viết vào cuối.
 
 ## Nguồn và giới hạn
 
 Câu hỏi tự soạn theo cấu trúc đề đã công bố, **không phải đề thi thật** và không đại diện cho tổ chức thi nào.
+Từ điển và kho từ N1 do Gemini soạn, đã đối chiếu cách đọc bằng máy và rà tay các chỗ lệch; nghĩa vẫn có thể có chỗ chưa chuẩn.
 Nguồn đối chiếu ghi ở cuối mỗi trang lộ trình. Lịch thi và lệ phí có thể đổi, hãy xem lại trang chính thức trước khi đăng ký.
 
 ## Cấu trúc
@@ -100,10 +111,14 @@ css/style.css          giao diện sáng/tối, ưu tiên điện thoại
 js/store.js            ngày tháng, lưu tiến độ, lịch học, chọn câu ôn, thẻ nhớ
 js/speech.js           đọc tiếng Nhật, tiếng Anh
 js/quiz.js             vẽ kiến thức, vẽ và chấm câu hỏi
+js/lookup.js           tra từ
 js/app.js              các trang
 data/tracks.js         4 lộ trình: mục tiêu, chặng, mốc việc, cấu trúc đề, nguồn
 data/<tuyến>/*.js      nội dung bài
 data/more/<tuyến>/*.js ý chính, giảng kỹ, bản dịch
+data/mock/*.js         đề thi thử
+data/kho/*.js          kho từ ngoài bài học
+data/dict/*.js         từ điển tra nhanh
 data/index.js          chỉ mục, tạo tự động
 tools/build-index.mjs  kiểm tra nội dung và tạo chỉ mục
 ```

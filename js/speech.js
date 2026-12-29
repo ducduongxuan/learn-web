@@ -6,8 +6,8 @@ window.SAY = (function () {
   const refresh = () => { voices = synth ? synth.getVoices() : []; dispatchEvent(new Event('voices')); };
   if (synth) { refresh(); synth.addEventListener && synth.addEventListener('voiceschanged', refresh); }
 
-  const FEMALE = /nanami|haruka|ayumi|sayaka|kyoko|o-ren|mizuki|aoi|mayu|shiori|zira|jenny|aria|samantha|michelle|ava|emma|susan|karen|moira|tessa|female|google 日本語|google us english/i;
-  const MALE = /keita|ichiro|otoya|hattori|daichi|naoki|masaru|david|mark|guy|daniel|alex|fred|ryan|andrew|brian|christopher|eric|roger|male/i;
+  const FEMALE = /nanami|haruka|ayumi|sayaka|kyoko|o-ren|mizuki|aoi|mayu|shiori|zira|jenny|aria|samantha|michelle|ava|emma|susan|karen|moira|tessa|libby|sonia|maisie|hazel|natasha|clara|catherine|linda|heather|female|google 日本語|google us english/i;
+  const MALE = /keita|ichiro|otoya|hattori|daichi|naoki|masaru|david|mark|guy|daniel|alex|fred|ryan|andrew|brian|christopher|eric|roger|thomas|george|william|liam|james|richard|sean|male/i;
   const isMale = v => MALE.test(v.name) && !/female/i.test(v.name);
 
   const list = lang => voices.filter(v => v.lang.replace('_', '-').toLowerCase().startsWith(lang.slice(0, 2).toLowerCase()))

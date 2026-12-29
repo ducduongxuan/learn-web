@@ -11,7 +11,7 @@ M('n1-21-2', {
   x: [[`Đổi về dạng đầy đủ trước khi chọn`, `Câu hội thoại trong đề ngữ pháp trông lạ chỉ vì âm bị rút. Đổi lại là thấy mẫu quen: 言っ<b>とく</b> → 言っておく, 食べ<b>ちゃった</b> → 食べてしまった. Riêng もっと勉強する<b>んだった</b> dễ hiểu nhầm là kể chuyện quá khứ, thật ra là hối tiếc vì đã không học.`]]
 });
 M('n1-21-3', {
-  s: [`Đọc câu hỏi trước, chỉ tra đúng dòng.`, `Tính tiền: giá gốc → phụ thu 300 yên cuối tuần → hệ số 1,5 cho người ngoài.`, `Bài đọc: im lặng lịch sự khiến người nói thấy cô độc.`],
+  s: [`Đọc câu hỏi trước, chỉ tra đúng dòng.`, `Tính tiền: giá gốc → tăng 50% nếu người đại diện không sống và không làm trong thành phố → cộng 300 yên nếu là cuối tuần.`, `Bài đọc: im lặng lịch sự khiến người nói thấy cô độc.`],
   v: [`<b>Hội trường thành phố: cho thuê phòng.</b> Giá theo thứ tự sáng 9–12 giờ, chiều 13–17 giờ, tối 18–21 giờ.
 Phòng họp 1 (12 người): 900, 1.200, 1.500 yên. Phòng họp 2 (30 người): 1.800, 2.400, 3.000 yên. Phòng kiểu Nhật (20 người): 1.200, 1.600, 2.000 yên. Phòng nhạc (25 người): 2.000, 2.600, 3.200 yên.
 • Đây là giá khi người đại diện sống hoặc làm việc trong thành phố. Các trường hợp khác tăng thêm 50%.
@@ -20,7 +20,7 @@ Phòng họp 1 (12 người): 900, 1.200, 1.500 yên. Phòng họp 2 (30 ngườ
 • Hủy miễn phí tới 7 ngày trước ngày dùng. Sau đó thu toàn bộ.
 • Chỉ phòng kiểu Nhật được ăn uống. Các phòng khác chỉ được uống.
 • Chỉ dùng nhạc cụ trong phòng nhạc.`, `Khi nói chuyện điện thoại với bà, tôi đệm lời to hơn mọi khi. Vì không thấy mặt nhau, nếu chỉ im lặng nghe thì tôi sẽ làm bà lo “nó có nghe thấy không”. Hôm trước, trong một cuộc họp qua màn hình, tôi nhận ra giọng người phát biểu cứ nhỏ dần. Mọi người tham gia đều tắt mic để không lọt tạp âm và nghe rất nghiêm túc. Sự im lặng tưởng là phép lịch sự đã bỏ mặc người nói một mình.`],
-  x: [[`Từng bước với một ví dụ`, `Nhóm có người đại diện sống ở thành phố khác, thuê phòng họp 2 vào chiều thứ Bảy. Giá gốc 2.400, cuối tuần thêm 300, người ngoài thành phố thêm 50%. Quên một bước là rơi vào một đáp án sai có sẵn. Ghi cả ba con số ra giấy, đừng nhẩm. Thứ tự cộng trước hay nhân trước phải theo đúng câu chữ của đề.`]]
+  x: [[`Từng bước với một ví dụ`, `Nhóm có người đại diện không sống cũng không làm việc trong thành phố, thuê phòng họp 2 vào chiều thứ Bảy. Giá gốc 2.400, tăng 50% thành 3.600, cuối tuần cộng 300 là 3.900 yên. Quên một bước là rơi vào một đáp án sai có sẵn. Ghi cả ba con số ra giấy, đừng nhẩm. Ở đây 五割増し áp cho bảng giá, còn 300 yên là khoản cố định cộng sau, nên nhân trước cộng sau. Đề khác có thể khác, hãy theo đúng câu chữ.`]]
 });
 M('n1-21-4', {
   s: [`Việc trước hết của người nam: gọi cho ba khách chưa trả lời.`, `それより làm việc mới nhảy lên đầu; 映写機は、その後で bị đẩy lùi.`, `Lý do bơi: ở đó không ai biết công việc của cô, thấy nhẹ nhõm.`],

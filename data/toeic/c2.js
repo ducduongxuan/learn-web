@@ -55,7 +55,7 @@ L('toeic-15', {
   g: ['Chọn who, which, whose, where trong 15 giây', 'Nhận ra mệnh đề rút gọn'],
   k: [
     ['table', ['Từ', 'Thay cho', 'Phía sau'], [
-      ['who / that', 'người', 'động từ'], ['whom', 'người', 'chủ ngữ + động từ, hoặc sau giới từ'], ['which / that', 'vật', 'động từ hoặc S + V'],
+      ['who / that', 'người', 'động từ (văn nói còn dùng trước S + V)'], ['whom', 'người', 'chủ ngữ + động từ, hoặc sau giới từ'], ['which / that', 'vật', 'động từ hoặc S + V'],
       ['whose', 'sở hữu', '<b>danh từ</b>'], ['where / when', 'nơi / lúc', 'câu đủ ý'], ['what', 'điều mà', 'không có danh từ đứng trước']]],
     ['trap', 'Sau <b>dấu phẩy</b> hoặc <b>giới từ</b> không dùng “that”.'],
     ['p', 'Rút gọn: “anyone <b>who is interested</b> in” → “anyone <b>interested</b> in”; “people <b>who live</b> here” → “people <b>living</b> here”.']
@@ -162,7 +162,7 @@ F: Of course. The machine is right there.`,
       q: [
         ['p3', 'What is the purpose of the man’s trip?', ['To attend a meeting', 'To visit his family', 'To see a doctor', 'To look for a hotel'], '“My meeting starts at eleven.”'],
         ['p3', 'Look at the graphic. Which train will the man take?', ['101', '205', '117', '209'], 'Chuyến sớm hơn 9:00, tới 9:55, trước cuộc họp khoảng một tiếng.'],
-        ['p3', 'How will the man pay?', ['By credit card', 'In cash', 'By check', 'With a voucher'], '“Can I pay by card?”']
+        ['p3', 'How will the man pay?', ['By card', 'In cash', 'By check', 'With a voucher'], '“Can I pay by card?”']
       ] }
   ]
 });
@@ -287,7 +287,7 @@ L('toeic-23', {
   g: ['Chọn đúng -ing (gây ra) hay -ed (chịu, cảm thấy)', 'Nhận ra phân từ mở đầu câu'],
   k: [
     ['cmp', ['V-ing: chủ động, gây ra', ['a <b>growing</b> company', 'The results are <b>surprising</b>.', 'visitors <b>entering</b> the plant']], ['V-ed: bị động, cảm thấy', ['the <b>attached</b> file', 'We were <b>surprised</b>.', 'a building <b>located</b> downtown']]],
-    ['table', ['Cụm cố định', 'Nghĩa'], [['as requested / as scheduled', 'như yêu cầu / như lịch'], ['When using…, Before leaving…', 'chủ ngữ hiểu ngầm, dùng V-ing'], ['Located in…, Founded in 1990…', 'mở đầu câu bằng V-ed']]],
+    ['table', ['Cụm cố định', 'Nghĩa'], [['as requested / as scheduled', 'như yêu cầu / như lịch'], ['When using…, Before leaving…', 'chủ ngữ hiểu ngầm, nghĩa chủ động dùng V-ing; bị động dùng V3 (When asked…)'], ['Located in…, Founded in 1990…', 'mở đầu câu bằng V-ed']]],
     ['tip', 'Hỏi: danh từ đó <b>làm</b> hay <b>bị</b>? Khách <i>cảm thấy</i> không hài lòng → <b>dissatisfied</b> customers.']
   ],
   q: [
@@ -296,9 +296,9 @@ L('toeic-23', {
     ['p5form', '______ in the city center, the hotel is popular with tourists.', ['Located', 'Locating', 'Location', 'Locate'], 'Khách sạn được đặt ở trung tâm.'],
     ['p5form', 'Please review the ______ document and sign page 3.', ['attached', 'attaching', 'attachment', 'attach'], 'Tài liệu được đính kèm.'],
     ['p5form', 'Visitors ______ the factory must wear safety glasses.', ['entering', 'entered', 'enter', 'entrance'], 'Khách đi vào (chủ động): rút gọn từ “who enter”.'],
-    ['p5form', 'When ______ a complaint, stay calm and listen first.', ['handling', 'handled', 'handle', 'handles'], '“When + V-ing” khi hai vế cùng chủ ngữ.'],
+    ['p5form', 'When ______ a complaint, stay calm and listen first.', ['handling', 'handled', 'handle', 'handles'], '“When + V-ing” khi hai vế cùng chủ ngữ và nghĩa chủ động (bạn xử lý khiếu nại).'],
     ['p5form', 'We have a ______ number of online customers.', ['growing', 'grown', 'grow', 'growth'], '“A growing number of”: số lượng ngày càng tăng.'],
-    ['p5form', 'The seminar was so ______ that many people asked for the slides.', ['informative', 'informed', 'information', 'inform'], 'Buổi hội thảo nhiều thông tin: “informative”. “Informed” dùng cho người.']
+    ['p5form', 'The seminar was so ______ that many people asked for the slides.', ['informative', 'informed', 'information', 'inform'], 'Buổi hội thảo nhiều thông tin: “informative”. “Informed” là “nắm đủ thông tin”: an informed customer, an informed decision.']
   ]
 });
 

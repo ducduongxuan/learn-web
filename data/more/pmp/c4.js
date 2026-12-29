@@ -26,7 +26,7 @@ M('pmp-30', {
 M('pmp-31', {
   s: [`NPV, IRR, BCR càng lớn càng tốt; thời gian hoàn vốn càng ngắn càng tốt.`, `NPV đã tính thời gian, không xét thêm số năm.`, `Sunk cost không được đưa vào quyết định đi tiếp hay dừng.`, `Lợi ích thường tới sau khi đóng dự án nên phải có người theo dõi.`],
   x: [
-    [`Vì sao tiền tương lai phải quy về hiện tại?`, `100 triệu hôm nay gửi ngân hàng sẽ hơn 100 triệu sau ba năm. Vì vậy 100 triệu nhận sau ba năm có giá trị hôm nay thấp hơn. NPV quy mọi khoản về hôm nay rồi trừ chi phí. NPV dương nghĩa là dự án tạo thêm giá trị.`],
+    [`Vì sao tiền tương lai phải quy về hiện tại?`, `100 triệu hôm nay gửi ngân hàng sẽ hơn 100 triệu sau ba năm. Vì vậy 100 triệu nhận sau ba năm có giá trị hôm nay thấp hơn. NPV quy cả tiền thu lẫn tiền chi về hôm nay rồi lấy thu trừ chi. NPV dương nghĩa là dự án tạo thêm giá trị.`],
     [`Sunk cost và vé xem phim`, `Bạn mua vé 100 nghìn, xem nửa tiếng thấy quá dở. Ở lại hay về, 100 nghìn cũng đã mất. Câu hỏi đúng là một tiếng rưỡi tới dùng vào đâu có ích hơn. Dự án đã tiêu 3 tỷ cũng vậy: chỉ so chi phí <b>còn phải bỏ ra</b> với lợi ích sẽ nhận.`],
     [`Opportunity cost`, `Chọn dự án A có NPV 500 thay vì B có NPV 300 thì chi phí cơ hội là 300, tức giá trị của thứ bị bỏ. Đáp án gài thường là hiệu số 200.`]
   ]

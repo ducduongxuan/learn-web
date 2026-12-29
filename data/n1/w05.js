@@ -31,8 +31,8 @@ L('n1-05-2', {
     ['gram', [
       ['〜とはいえ', 'tuy nói là… nhưng', '普通形 / N ＋ とはいえ', 'Thừa nhận sự thật rồi nêu thực tế khác.', '春とはいえ、朝晩はまだ寒い。', 'Tuy là mùa xuân nhưng sáng tối vẫn lạnh.'],
       ['〜といえども', 'dù là… cũng', 'N / 普通形 ＋ といえども', 'Hay đi với ví dụ cực đoan (専門家, 子供) hoặc いかなる. Trang trọng.', '専門家といえども、間違えることはある。', 'Dù là chuyên gia cũng có lúc sai.'],
-      ['〜ながらも', 'tuy… nhưng vẫn', 'Vます / Aい / N ＋ ながらも', 'Hai trạng thái trái nhau cùng tồn tại.', '迷いながらも、一歩を踏み出した。', 'Tuy phân vân nhưng vẫn bước tới.'],
-      ['〜と思いきや', 'tưởng là… ai ngờ', '普通形 ＋ と思いきや', 'Kết quả trái hẳn dự đoán. Vế sau đã xảy ra.', 'もう終わったと思いきや、まだ半分も残っていた。', 'Tưởng xong rồi, ai ngờ còn hơn nửa.']]],
+      ['〜ながらも', 'tuy… nhưng vẫn', 'Vます / いA / なA（bỏ な） / N ＋ ながらも', 'Hai trạng thái trái nhau cùng tồn tại.', '迷いながらも、一歩を踏み出した。', 'Tuy phân vân nhưng vẫn bước tới.'],
+      ['〜と思いきや', 'tưởng là… ai ngờ', '普通形 ＋ と思いきや', 'Kết quả trái hẳn dự đoán. Vế sau đã xảy ra.', 'もう終わったと思いきや、まだ半分も残っていた。', 'Tưởng xong rồi, ai ngờ vẫn còn tận một nửa.']]],
     ['tip', 'Nhìn chữ đứng trước chỗ trống. 感じ（　）thì chỉ ながらも nối được. 感じる（　）thì mới xét tiếp ba mẫu kia.']
   ],
   q: [
@@ -91,7 +91,7 @@ L('n1-05-5', {
       ['強いる', 'しいる', 'ép buộc', 'cường', '社員に残業を強いる。', 'Ép nhân viên làm thêm giờ.'],
       ['疎か', 'おろそか', 'chểnh mảng, qua loa', 'sơ', '勉強を疎かにする。', 'Chểnh mảng việc học.']]],
     ['gram', [
-      ['〜ものを', 'giá mà… vậy mà', 'V / A 普通形 ＋ ものを', 'Trách hoặc tiếc vì điều tốt đã không được làm. Hay đi với 〜ば.', '一言相談してくれれば、手伝ったものを。', 'Giá mà nói với tôi một tiếng thì tôi đã giúp.'],
+      ['〜ものを', 'giá mà… vậy mà', 'V / いA 普通形、なA（な／だった） ＋ ものを', 'Trách hoặc tiếc vì điều tốt đã không được làm. Hay đi với 〜ば.', '一言相談してくれれば、手伝ったものを。', 'Giá mà nói với tôi một tiếng thì tôi đã giúp.'],
       ['〜たところで', 'dù có… cũng (vô ích)', 'Vた ＋ ところで', 'Vế sau phủ định hoặc đánh giá thấp. Hay đi với いくら, 今さら.', '今から急いだところで、間に合わない。', 'Giờ có vội cũng không kịp.']]]
   ],
   q: [
