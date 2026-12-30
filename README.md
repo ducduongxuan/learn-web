@@ -21,7 +21,7 @@ Web tĩnh (HTML/CSS/JS thuần) chạy trên **GitHub Pages**.
 - **Tra từ**: chạm vào từ tiếng Nhật hoặc tiếng Anh trong bài để xem cách đọc, nghĩa, âm Hán Việt; hoặc bấm nút *Tra từ* (phím `/`) rồi gõ
   từ Nhật, Anh hay nghĩa Việt. Bấm *Lưu vào thẻ nhớ* để ôn lại. Khi đang làm đề bấm giờ thì tạm khóa.
 - **Kho từ** (`#/kho/n1`, `#/kho/toeic`): từ vựng ngoài bài học, trang tự chia số từ mỗi ngày để xong trước ngày thi hai tuần.
-- **Đề thi thử** ở trang lộ trình: 6 đề toàn câu mới (N1 69 câu, PMP 2×60, Scrum 2×80, TOEIC Reading 100). Điều kiện qua chặng tính theo lần làm đầu tiên.
+- **Đề thi thử** ở trang lộ trình: 9 đề toàn câu mới (N1 4×69 câu, PMP 2×60, Scrum 2×80, TOEIC Reading 100). Điều kiện qua chặng tính theo lần làm đầu tiên.
 - **Được thi chưa?** ở trang lộ trình: các điều kiện vào phòng thi, có ô ghi điểm đề làm bên ngoài. Bên cạnh là bảng phần nào đã đủ, phần nào phải học thêm
   (`cover` và `ready` trong `data/tracks.js`).
 - **Đề tuần** (Thứ Bảy) và các bài N1 bấm giờ từ tháng 5: đồng hồ chạy khi bấm *Bắt đầu*, đáp án chỉ hiện sau khi nộp. **Ôn tuần** (Chủ nhật) chọn câu theo lỗi của bạn.
@@ -90,7 +90,7 @@ M('n1-01-3', {
 });                                                      // bài nghe: giữ nhãn F: M: F2:… đúng lượt như bản gốc
 ```
 
-Đề thi thử nằm trong `data/mock/<tuyến>.js`, mã `<tuyến>-t1`, `-t2`…, phải khai báo trong `mocks` của `data/tracks.js`.
+Đề thi thử nằm trong `data/mock/<tuyến>.js`, mã `<tuyến>-t1`, `-t2`…, phải khai báo trong `mocks` của `data/tracks.js`. Mục `plan` (hiện chỉ N1) là thứ tự giải đề, trộn mã đề và mã việc cần làm; đề chính thức chỉ dẫn link tới jlpt.jp, không chép lại nội dung.
 Câu “choose all that apply” viết `{ m: 3, all: 1 }`: trang không cho biết phải chọn mấy đáp án.
 
 Kho từ `data/kho/<n1|toeic>.js` và từ điển `data/dict/<ja|en>.js`: mỗi dòng một từ, thứ tự cột ghi ở đầu file.

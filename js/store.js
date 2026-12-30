@@ -87,7 +87,7 @@
   }
   const dateOf = id => LES[id].mock ? LES[id].mock.d : schedule(LES[id].tr)[id];
   const examOf = tid => (S.cfg.tr[tid] && S.cfg.tr[tid].exam) || TRACKS[tid].exam;
-  const on = d => Object.keys(TRACKS).flatMap(t => ORDER[t].filter(l => schedule(t)[l.id] === d));
+  const on = d => Object.keys(TRACKS).flatMap(t => [...ORDER[t].filter(l => schedule(t)[l.id] === d), ...MOCKS[t].filter(l => l.ready && l.mock.d === d)]);
 
   /* Chia lại lịch: chỉ chia các bài chưa làm xong, giữ nguyên bài đã xong. */
   function replan(tid, from, exam, days) {

@@ -50,9 +50,11 @@
   }
 
   const todos = () => TIDS.flatMap(t => TRACKS[t].todos.map(x => ({ ...x, tr: t })));
+  const mockTodos = () => TIDS.flatMap(t => ST.MOCKS[t].filter(l => l.ready && !ST.isDone(l.id)).map(l => ({ id: l.id, d: l.mock.d, tr: t, mock: l })));
   const todoItem = (x, showTr) => {
+    if (x.mock) return `<li class="todo mk"><b class="${x.d < D.today() ? 'late' : ''}">${TRACKS[x.tr].name} · ${x.d < D.today() ? 'Quá hạn' : 'Ngày'} ${D.dm(x.d)}</b><a href="${href(x.mock)}">${x.mock.t}</a> <span class="muted">${x.mock.m} phút</span></li>`;
     const on = !!ST.s.todo[x.id], late = !on && x.d < D.today();
-    return `<li class="todo ${on ? 'on' : ''}"><label><input type="checkbox" data-todo="${x.id}" ${on ? 'checked' : ''}><span><b class="${late ? 'late' : ''}">${showTr ? TRACKS[x.tr].name + ' · ' : ''}${late ? 'Quá hạn ' : 'Trước '}${D.dm(x.d)}</b>${x.x}${x.u ? ` <a href="${x.u}" ${x.u[0] === '#' ? '' : 'target="_blank" rel="noopener"'}>${x.ul}</a>` : ''}</span></label></li>`;
+    return `<li class="todo ${on ? 'on' : ''}"><label><input type="checkbox" data-todo="${x.id}" ${on ? 'checked' : ''}><span><b class="${late ? 'late' : ''}">${showTr ? TRACKS[x.tr].name + ' · ' : ''}${late ? 'Quá hạn ' : 'Trước '}${D.dm(x.d)}</b>${x.x}${x.ls ? `<span class="files">${x.ls.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join('')}</span>` : ''}${x.u ? ` <a href="${x.u}" ${x.u[0] === '#' ? '' : 'target="_blank" rel="noopener"'}>${x.ul}</a>` : ''}</span></label></li>`;
   };
 
   /* ---------- Hôm nay ---------- */
@@ -67,7 +69,7 @@
       const nx = TIDS.flatMap(id => ORDER[id].filter(l => ST.dateOf(l.id) > t).slice(0, 1)).sort((a, b) => ST.dateOf(a.id).localeCompare(ST.dateOf(b.id)))[0];
       top = `<div class="card start"><h2>Hôm nay không có bài mới</h2><p>${nx ? `Bài kế tiếp là ${TRACKS[nx.tr].name}, ${D.name(ST.dateOf(nx.id))} ${D.dm(ST.dateOf(nx.id))}.` : 'Bạn đã đi hết lịch học.'} Ngày trống hợp để ôn thẻ nhớ và sửa câu sai.</p><p class="acts"><a class="btn" href="#/on-tap">Mở phần ôn tập</a></p></div>`;
     } else top = L.map(ticket).join('');
-    const soon = todos().filter(x => !ST.s.todo[x.id] && x.d <= D.add(before ? start : t, 21)).sort((a, b) => a.d.localeCompare(b.d)).slice(0, 4);
+    const soon = [...mockTodos().filter(x => x.d <= D.add(t, 7)), ...todos().filter(x => !ST.s.todo[x.id] && x.d <= D.add(before ? start : t, 21)).sort((a, b) => a.d.localeCompare(b.d))].slice(0, 4);
     const weak = weakest(3), kho = ['n1', 'toeic'].map(k => [k, khoPace(k)]).filter(([k, p]) => p.left && p.today < p.day && t >= p.from);
 
     main.innerHTML = `
@@ -99,7 +101,7 @@
 
   /* ---------- Lộ trình ---------- */
   function tracks() {
-    main.innerHTML = `<header class="ph"><h1>Bốn lộ trình</h1><p>Mỗi ngày nhiều nhất hai bài, khoảng 30–35 phút. Scrum xong thì TOEIC vào thay chỗ; PMP thi trước N1 ba tuần.</p></header>${routeMap()}
+    main.innerHTML = `<header class="ph"><h1>Bốn lộ trình</h1><p>Mỗi ngày nhiều nhất hai bài, khoảng 30–35 phút, trừ những ngày có đề thi thử. Scrum xong thì TOEIC vào thay chỗ; PMP thi trước N1 ba tuần.</p></header>${routeMap()}
       <div class="tl">${TIDS.map(id => { const T = TRACKS[id], n = doneCount(id), ex = ST.examOf(id); return `<article class="card tcard" style="--c:${T.color}"><header>${badge(id, null, 'big')}<div><h2>${T.goal}</h2><p>${T.target}</p></div></header><ol class="ph3">${T.phases.map(p => `<li><b>${p.n}</b><small>${D.dm(p.from)} – ${D.dm(p.to)}</small></li>`).join('')}</ol><footer><span>Thi ${D.dmy(ex)}, ${left(ex)} · ${n}/${T.count} bài</span><a class="btn" href="#/lo-trinh/${id}">Xem chi tiết</a></footer></article>`; }).join('')}</div>
       <section class="card"><h2>Lịch trong tuần</h2><div class="scroll"><table class="wk"><thead><tr><th scope="col">Giai đoạn</th>${['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map(x => `<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>
       ${[['28/12 – 21/3', ['NS', 'NP', 'NS', 'NP', 'NS', 'NP', 'N']], ['22/3 – 11/6', ['NP', 'NT', 'NP', 'NT', 'NP', 'N', 'N']], ['12/6 – 30/6', ['N', 'N', 'N', 'N', 'N', 'N', 'N']], ['5/7 – 25/9', ['T', 'T', '', 'T', '', 'T', '']]].map(([n, ds]) => `<tr><th scope="row">${n}</th>${ds.map(s => `<td>${[...s].map(c => { const id = TIDS.find(t => TRACKS[t].code === c); return `<span class="chip" style="--c:${TRACKS[id].color}" title="${TRACKS[id].name}">${c}</span>`; }).join('') || '<span class="muted">nghỉ</span>'}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="muted">N: JLPT N1 · P: PMP · S: Scrum · T: TOEIC. Có thể đổi ngày học của PMP, Scrum, TOEIC trong <a href="#/cai-dat">Cài đặt</a>.</p></section>`;
@@ -117,6 +119,29 @@
     const box = $('#ready'), C = TRACKS[id].ready.c, redraw = () => { box.outerHTML = readyBox(id); wireReady(id); };
     box.querySelectorAll('.rf').forEach(f => f.onsubmit = e => { e.preventDefault(); const c = C[+f.dataset.i], v = Math.round(+f.d.value); if (f.d.value === '' || !(v >= 0 && v <= c.max)) return; (Array.isArray(ST.s.ngoai[c.id]) ? ST.s.ngoai[c.id] : (ST.s.ngoai[c.id] = [])).push([D.today(), v]); ST.save(); redraw(); toast('Đã lưu điểm.'); });
     box.querySelectorAll('[data-undo]').forEach(b => b.onclick = () => { ST.s.ngoai[b.dataset.undo].pop(); ST.save(); redraw(); });
+  }
+  /* ---------- Lịch giải đề và quy đổi điểm ---------- */
+  const PAPERS = [['Đề chính thức 2012', 45, 24, 36], ['Đề chính thức 2018', 45, 25, 37], ['Đề khác', 45, 25, 30]], PARTS = ['Từ vựng, ngữ pháp', 'Đọc hiểu', 'Nghe hiểu'];
+  function planBox(id) {
+    const T = TRACKS[id], td = Object.fromEntries(T.todos.map(x => [x.id, x]));
+    const isDone = k => td[k] ? !!ST.s.todo[k] : ST.isDone(k), n = T.plan.filter(isDone).length;
+    return `<section class="plan" id="plan" style="--c:${T.color}"><div class="sh"><h2>Lịch giải đề</h2><p>Đã làm ${n}/${T.plan.length} đề. Chữa xong đề này mới làm đề sau.</p></div>
+      <ol class="papers">${T.plan.map(k => td[k] ? `<ul class="todos">${todoItem({ ...td[k], tr: id })}</ul>` : `<ul class="lrows">${row(LES[k])}</ul>`).map(h => `<li>${h}</li>`).join('')}</ol>
+      <p class="muted">Đề, lời thoại và đáp án chính thức mở thẳng từ jlpt.jp. Băng nghe thì chưa tải được khi kiểm tra ngày 30/12/2026, vì <a href="https://www.jlpt.jp/samples/sampleindex.html" target="_blank" rel="noopener">trang đề mẫu</a> đang bảo trì. Nếu tới ngày làm vẫn chưa có băng, cứ làm phần đọc viết trước, phần nghe làm sau.</p>
+      <div class="cols"><section class="card"><h3>Mỗi đề đi qua bốn bước</h3><ol class="steps"><li><b>Làm trọn, có bấm giờ.</b> Không tra từ, không dừng giữa chừng.</li><li><b>Chữa trong hai ngày sau.</b> Ghi lý do cho từng câu sai: thiếu từ, hiểu sai câu, mắc bẫy, hay hết giờ. Câu đoán mà đúng cũng tính là sai.</li><li><b>Vá hai dạng yếu nhất</b> cho đến đề kế tiếp, bằng phần Luyện theo dạng câu. Lưu từ mới vào thẻ nhớ.</li><li><b>Làm lại câu sai</b> đến khi hết sổ, rồi mới mở đề mới.</li></ol></section>
+      <section class="card"><h3>Quy đổi ra thang 180</h3><form class="conv" id="conv"><label>Đề <select name="p">${PAPERS.map((p, i) => `<option value="${i}">${p[0]}</option>`).join('')}</select></label>${PARTS.map((n, i) => `<div class="cv"><span>${n}</span><input name="k${i}" type="number" inputmode="numeric" min="0" max="99" required aria-label="${n}: số câu đúng"><i>/</i><input name="n${i}" type="number" inputmode="numeric" min="1" max="99" value="${PAPERS[0][i + 1]}" required aria-label="${n}: tổng số câu"></div>`).join('')}<button class="btn" type="submit">Tính và lưu điểm</button></form><p id="cvout" role="status"></p><p class="muted">Nhập số câu đúng. Đây là ước tính theo tỷ lệ câu đúng; điểm thật được quy đổi theo độ khó nên có thể lệch.</p></section></div></section>`;
+  }
+  function wirePlan(id) {
+    const f = $('#conv'); if (!f) return;
+    f.p.onchange = () => [0, 1, 2].forEach(i => { f['n' + i].value = PAPERS[+f.p.value][i + 1]; });
+    f.onsubmit = e => {
+      e.preventDefault(); const k = [0, 1, 2].map(i => [+f['k' + i].value, +f['n' + i].value]), out = $('#cvout');
+      if (k.some(([a, b]) => a > b)) { out.textContent = 'Số câu đúng không thể lớn hơn tổng số câu.'; return; }
+      const s = k.map(([a, b]) => Math.round(a / b * 60)), sum = s.reduce((a, b) => a + b, 0), lo = Math.min(...s);
+      [['n1-tong', sum], ['n1-thap', lo]].forEach(([c, v]) => (Array.isArray(ST.s.ngoai[c]) ? ST.s.ngoai[c] : (ST.s.ngoai[c] = [])).push([D.today(), v])); ST.save();
+      out.innerHTML = `<b>Ước tính ${sum}/180</b> (${PARTS.map((n, i) => `${n.toLowerCase()} ${s[i]}`).join(', ')}). ${lo < 19 ? 'Có phần dưới 19 điểm: với kết quả này là trượt dù tổng cao, nên ưu tiên phần đó trước. ' : ''}${sum < 70 ? 'Nên nhắm kỳ 12/2027, còn kỳ 7/2027 để lấy kinh nghiệm.' : sum < 100 ? 'Chưa đủ điểm đỗ, vẫn còn cơ hội cho kỳ 7/2027 nếu mỗi đề sau đều tăng.' : sum < 125 ? 'Đã trong vùng đỗ nhưng chưa có điểm dư.' : 'Có điểm dư, giữ nhịp này.'} Đã lưu vào mục Được thi chưa.`;
+      $('#ready').outerHTML = readyBox(id); wireReady(id);
+    };
   }
   function gateLine(tid, phase, g) {
     const a = ST.gate(tid, phase, g);
@@ -136,17 +161,18 @@
       <header class="thead" style="--c:${T.color}">${badge(id, null, 'big')}<div><h1>${T.goal}</h1><p>${T.target}</p></div></header>
       <div class="tsum" style="--c:${T.color}"><div><small>Ngày thi</small><b>${D.dmy(ex)}</b><span>${left(ex)}</span></div><div><small>Đã làm xong</small><b>${n}/${T.count} bài</b><span class="meter" role="img" aria-label="${n} trên ${T.count} bài"><i style="width:${n / T.count * 100}%"></i></span></div>${nx ? `<div class="grow"><small>Bài tiếp theo</small><b>${nx.t}</b><a class="btn" href="${href(nx)}">${cta(nx)}</a></div>` : ''}</div>
       <p class="muted">${ex === T.exam ? T.examNote : 'Ngày thi do bạn tự đặt trong Cài đặt.'}</p>
+      ${T.plan ? planBox(id) : ''}
       ${T.odds ? `<section class="card odds"><h2>Học theo lộ trình này thì đỗ được không?</h2><p>${T.odds.p}</p><div class="scroll"><table><thead><tr><th scope="col">Bạn đang ở mức</th><th scope="col">Chỉ học trên trang</th><th scope="col">Làm đủ cả phần bên dưới</th></tr></thead><tbody>${T.odds.r.map(([a, b, c]) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`).join('')}</tbody></table></div><h3>Việc quyết định kết quả</h3><ul class="dots">${T.odds.d.map(x => `<li>${x}</li>`).join('')}</ul><p class="muted">Các tỷ lệ là ước lượng khi rà soát khóa học ngày 30/12/2026, không phải thống kê từ người học thật. Không khóa học nào bảo đảm đỗ 100%.</p></section>` : ''}
       ${coverBox(T)}
       ${readyBox(id)}
       ${T.rhythm ? `<section><h2>Nhịp trong tuần</h2><ol class="rhythm" style="--c:${T.color}">${T.rhythm.map(([d, x]) => `<li><small>${d}</small><b>${x}</b></li>`).join('')}</ol></section>` : ''}
       <section><h2>Các chặng và điều kiện qua chặng</h2><div class="phs">${T.phases.map((p, i) => `<article class="card phc" style="--c:${T.color}"><p class="ph-d">Chặng ${i + 1} · ${D.dm(p.from)} – ${D.dm(p.to)}</p><h3>${p.n}</h3><p>${p.goal}</p><ul class="gates">${p.gates.map(g => gateLine(id, i, g)).join('')}</ul></article>`).join('')}</div><p class="muted">Tỷ lệ chỉ tính câu của đúng chặng đó, ở lần trả lời đầu tiên. Làm lại đến khi thuộc không làm tăng con số này.</p></section>
-      ${mockBox(id)}
+      ${T.plan ? '' : mockBox(id)}
       <section><h2>Bài học theo ${T.weekly ? 'tuần' : 'chủ đề'}</h2><p class="acts"><a class="btn ghost" href="#/so-tay/${id}">Đọc sổ tay tóm tắt ý chính</a></p><div class="line" style="--c:${T.color}">${chs.map(x => `<details class="chap ${x.dn === x.ls.length ? 'full' : ''}" ${x === cur ? 'open' : ''}><summary><i class="dot"></i><span><b>${T.weekly ? `Tuần ${x.ci + 1}: ` : ''}${x.c.t}</b><small>${D.dm(x.a)} – ${D.dm(x.b)} · ${x.dn}/${x.ls.length} bài${x.now ? ' · đang ở đây' : ''}</small></span></summary><ul class="lrows">${x.ls.map(row).join('')}</ul></details>`).join('')}<p class="endst"><i class="dot sq"></i><b>Thi ${D.dmy(ex)}</b></p></div></section>
-      <div class="cols"><section class="card"><h2>Việc cần làm ngoài bài học</h2><ul class="todos">${T.todos.map(x => todoItem({ ...x, tr: id })).join('')}</ul></section>
+      <div class="cols"><section class="card"><h2>Việc cần làm ngoài bài học</h2><ul class="todos">${T.todos.filter(x => !(T.plan || []).includes(x.id)).map(x => todoItem({ ...x, tr: id })).join('')}</ul></section>
       <section class="card"><h2>Kỳ thi gồm những gì</h2><dl class="facts">${T.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></section></div>
       <section class="src"><h2>Nguồn và lưu ý</h2><p>${T.note}</p><ul>${T.sources.map(([a, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${a}</a></li>`).join('')}</ul></section>`;
-    wireReady(id);
+    wireReady(id); wirePlan(id);
   }
 
   /* ---------- Đề thi thử ---------- */
@@ -397,7 +423,8 @@
   function mockReport(l, C, E, byTag) {
     const g = {}; Object.entries(byTag).forEach(([t, [n, k]]) => { const x = g[TAGS[t].g] || (g[TAGS[t].g] = [0, 0]); x[0] += n; x[1] += k; });
     const p = Math.round(E.k / E.n * 100), min = l.mock.min, used = Math.round((E.ms || 0) / 60), over = C.lim && used > C.lim;
-    return `<p><b>${p >= min ? `Đạt ${p}%, qua mức cần có là ${min}%.` : `Đạt ${p}%, còn thiếu ${min - p} điểm phần trăm so với mức cần có là ${min}%.`}</b> Thời gian làm: ${used} phút${C.lim ? ` trên ${C.lim} phút${over ? ', quá giờ nên kết quả này cao hơn sức thật' : ''}` : ''}.</p><ul class="bars" style="--c:${TRACKS[l.tr].color}">${Object.entries(g).map(([n, [a, k]]) => `<li><span>${n} (${k}/${a})</span>${bar({ n: a, k, p: Math.round(k / a * 100), enough: true })}</li>`).join('')}</ul>`;
+    const weak = Object.entries(byTag).filter(([, [n, k]]) => k / n < 0.6).sort((a, b) => a[1][1] / a[1][0] - b[1][1] / b[1][0]).slice(0, 3);
+    return `<p><b>${p >= min ? `Đạt ${p}%, qua mức cần có là ${min}%.` : `Đạt ${p}%, còn thiếu ${min - p} điểm phần trăm so với mức cần có là ${min}%.`}</b> Thời gian làm: ${used} phút${C.lim ? ` trên ${C.lim} phút${over ? ', quá giờ nên kết quả này cao hơn sức thật' : ''}` : ''}.</p><ul class="bars" style="--c:${TRACKS[l.tr].color}">${Object.entries(g).map(([n, [a, k]]) => `<li><span>${n} (${k}/${a})</span>${bar({ n: a, k, p: Math.round(k / a * 100), enough: true })}</li>`).join('')}</ul>${weak.length ? `<p>Vá trước đề sau: ${weak.map(([t, [n, k]]) => `<a href="#/luyen/${t}">${TAGS[t].n}</a> (${k}/${n})`).join(', ')}.</p>` : ''}`;
   }
   function weekReport(l) {
     if (l.tr !== 'n1') return '';

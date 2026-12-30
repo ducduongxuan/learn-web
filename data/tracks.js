@@ -92,19 +92,20 @@ window.TRACKS = {
     ],
     phases: [
       { n: 'Xây nền và nhận diện dạng đề', from: '2026-12-28', to: '2027-05-02',
-        goal: 'Học các từ và 108 mẫu ngữ pháp N1 trong bài, gặp đủ 18 dạng câu hỏi, và đi song song kho từ N1 mỗi ngày.',
-        gates: [ { x: 'Từ vựng và ngữ pháp đúng từ 70%', tags: ['kanji','context','para','usage','form','star','cloze'], min: 70 },
+        goal: 'Cứ ba đến năm tuần giải một đề, chữa kỹ rồi vá dạng yếu. Bài học và kho từ mỗi ngày bù phần từ và ngữ pháp còn thiếu.',
+        gates: [ { x: 'Đề 2 đúng từ 55%', mock: 'n1-t2', min: 55 }, { x: 'Đề 3 đúng từ 60%', mock: 'n1-t3', min: 60 },
+                 { x: 'Từ vựng và ngữ pháp đúng từ 70%', tags: ['kanji','context','para','usage','form','star','cloze'], min: 70 },
                  { x: 'Đọc hiểu đúng từ 60%', tags: ['rshort','rmid','rlong','rinteg','rclaim','rinfo'], min: 60 },
                  { x: 'Nghe hiểu đúng từ 60%', tags: ['ltask','lpoint','lgist','quick','linteg'], min: 60 } ] },
       { n: 'Luyện đề và tốc độ', from: '2027-05-03', to: '2027-05-30',
-        goal: 'Làm bài có bấm giờ: 30 giây một câu từ vựng, 45 giây một câu ngữ pháp, 5–6 phút một đoạn đọc vừa.',
-        gates: [ { x: 'Từ vựng và ngữ pháp đúng từ 75%', tags: ['kanji','context','para','usage','form','star','cloze'], min: 75 },
+        goal: 'Hai đề trong một tháng. Giữ nhịp 30 giây một câu từ vựng, 45 giây một câu ngữ pháp, 5–6 phút một đoạn đọc vừa.',
+        gates: [ { x: 'Đề 4 đúng từ 70%', mock: 'n1-t4', min: 70 },
+                 { x: 'Từ vựng và ngữ pháp đúng từ 75%', tags: ['kanji','context','para','usage','form','star','cloze'], min: 75 },
                  { x: 'Đọc hiểu đúng từ 65%', tags: ['rshort','rmid','rlong','rinteg','rclaim','rinfo'], min: 65 },
                  { x: 'Nghe hiểu đúng từ 65%', tags: ['ltask','lpoint','lgist','quick','linteg'], min: 65 } ] },
       { n: 'Tổng ôn và thi thử', from: '2027-05-31', to: '2027-06-30',
-        goal: 'Khép các lỗi còn lặp lại, thi thử mỗi cuối tuần, giữ nhịp đến ngày thi.',
-        gates: [ { x: 'Đề thi thử N1 (110 phút) đúng từ 65%', mock: 'n1-t1', min: 65 },
-                 { x: 'Từ vựng và ngữ pháp đúng từ 80%', tags: ['kanji','context','para','usage','form','star','cloze'], min: 80 },
+        goal: 'Khép các lỗi còn lặp lại, làm đề chính thức 2018 đúng khung giờ thi, giữ nhịp đến ngày thi.',
+        gates: [ { x: 'Từ vựng và ngữ pháp đúng từ 80%', tags: ['kanji','context','para','usage','form','star','cloze'], min: 80 },
                  { x: 'Đọc hiểu đúng từ 70%', tags: ['rshort','rmid','rlong','rinteg','rclaim','rinfo'], min: 70 },
                  { x: 'Nghe hiểu đúng từ 70%', tags: ['ltask','lpoint','lgist','quick','linteg'], min: 70 } ] }
     ],
@@ -126,30 +127,33 @@ window.TRACKS = {
       ["Từ vựng và kanji","them","266 từ trong bài và 1.405 từ trong kho.","học hết kho, 9 từ mỗi ngày, và lưu từ mới gặp khi đọc bài bên ngoài."],
       ["Đọc hiểu","them","khoảng 120 câu, phần lớn là đoạn ngắn.","20 phút mỗi ngày với bài dài từ 800 chữ: xã luận, tùy bút, sách luyện đọc N1."],
       ["Nghe hiểu","ngoai","chỉ có giọng máy.","20–30 phút mỗi ngày với băng thật: file nghe đề mẫu, tin tức, podcast. Nghe một lượt, đọc lời, rồi nghe lại."],
-      ["Thi thử trọn đề","ngoai","một đề, không có phần nghe.","ít nhất bốn đề đầy đủ có nghe: tháng 1, tháng 3, tháng 5 và tháng 6."]
+      ["Giải đề","them","bốn đề từ vựng, ngữ pháp, đọc hiểu, tổng cộng 276 câu.","bốn đề đầy đủ có nghe: hai đề chính thức miễn phí và hai đề trong một cuốn sách luyện đề có băng."]
     ],
     ready: { p: "Lấy điểm dư vì đề luyện chỉ cho điểm ước tính, còn điểm thật được quy đổi theo độ khó. Ngưỡng 125 là kinh nghiệm an toàn, không phải con số của ban tổ chức.",
       late: "Kỳ tháng 7/2027 cứ thi để biết sức mình, rồi thi lại tháng 12/2027. Hai lượt thi là phần dự phòng, vì N1 không cho dời ngày. Riêng kỳ 7/2027, trừ khi bạn đã rất vững, không nên kỳ vọng tới 98%.",
       c: [
         {id:"n1-tong",x:"Hai đề đầy đủ gần nhất đều từ 125/180",max:180,min:125,n:2},
         {id:"n1-thap",x:"Phần thấp nhất ở hai đề đó đều từ 30/60",max:60,min:30,n:2},
-        {mock:"n1-t1",min:70,x:"Đề thi thử trên trang từ 70%"},
+        {mock:"n1-t4",min:70,x:"Đề 4 trên trang từ 70%"},
         {deck:"n1",min:95,x:"Học xong ít nhất 95% kho từ N1"}
       ] },
-    mocks: [{ id: 'n1-t1', d: '2027-05-23', min: 65 }],
+    mocks: [{ id: 'n1-t1', d: '2027-02-14', min: 50 }, { id: 'n1-t2', d: '2027-03-14', min: 55 }, { id: 'n1-t3', d: '2027-04-11', min: 60 }, { id: 'n1-t4', d: '2027-05-23', min: 70 }],
+    /* Thứ tự giải đề: mã đề trong mocks hoặc mã việc trong todos */
+    plan: ['n1-de0', 'n1-t1', 'n1-t2', 'n1-t3', 'n1-gua', 'n1-t4', 'n1-de1', 'n1-de2'],
     odds: {
       p: 'Chưa chắc. Bài học trên trang chỉ khoảng 46 giờ, trong khi N1 đòi vốn từ và sức đọc lớn hơn nhiều. Mức xuất phát của bạn quyết định phần lớn.',
       r: [['Vừa đủ N2 hoặc N2 chưa chắc', '5–15%', 'Nên nhắm tháng 12/2027'], ['N2 vững', '20–35%', 'Khoảng 50%, cần thêm 45–60 phút mỗi ngày'], ['N2 điểm cao, dùng tiếng Nhật hằng ngày', '60–75%', 'Trên 75%']],
-      d: ['<b>Trong tuần 1–2, làm một đề mẫu chính thức</b> để biết mình ở dòng nào của bảng. Dưới 70/180 thì đổi mục tiêu sang kỳ tháng 12/2027.', '<b>Kho từ N1 mỗi ngày.</b> Đây là phần bù lớn nhất cho số từ ít trong bài.', '<b>Đọc văn bản dài thật</b> 15–20 phút mỗi ngày: xã luận, tùy bút, không chỉ đoạn ngắn trên trang.', '<b>Nghe người thật</b> 15–20 phút mỗi ngày. Giọng trên trang là giọng máy, đều và rõ hơn băng thi.', '<b>Ba đề trọn vẹn có bấm giờ</b> trước ngày thi, gồm cả phần nghe.']
+      d: ['<b>Trước 10/1, làm đề chính thức 2012</b> để biết mình ở dòng nào của bảng. Đỗ N2 đã lâu thì phần từ vựng và nghe thường tụt trước. Dưới 70/180 thì đổi mục tiêu sang kỳ tháng 12/2027.', '<b>Kho từ N1 mỗi ngày.</b> Đây là phần bù lớn nhất cho số từ ít trong bài.', '<b>Đọc văn bản dài thật</b> 15–20 phút mỗi ngày: xã luận, tùy bút, không chỉ đoạn ngắn trên trang.', '<b>Nghe người thật</b> 15–20 phút mỗi ngày. Giọng trên trang là giọng máy, đều và rõ hơn băng thi.', '<b>Đi hết tám đề trong lịch giải đề</b>, và chữa xong đề này mới làm đề sau.']
     },
     todos: [
-      { id: 'n1-de0', d: '2027-01-10', x: 'Làm một đề mẫu chính thức để biết điểm xuất phát, ghi lại điểm từng phần', u: 'https://www.jlpt.jp/samples/sampleindex.html', ul: 'Đề mẫu trên jlpt.jp' },
+      { id: 'n1-de0', d: '2027-01-10', x: 'Đề chính thức 2012, làm trọn cả phần nghe, để biết điểm xuất phát', ls: [['Từ vựng','https://www.jlpt.jp/samples/sample2012/pdf/N1V.pdf'],['Ngữ pháp','https://www.jlpt.jp/samples/sample2012/pdf/N1G.pdf'],['Đọc','https://www.jlpt.jp/samples/sample2012/pdf/N1R.pdf'],['Nghe','https://www.jlpt.jp/samples/sample2012/pdf/N1L.pdf'],['Lời thoại nghe','https://www.jlpt.jp/samples/sample2012/pdf/N1script.pdf'],['Phiếu trả lời','https://www.jlpt.jp/samples/sample2012/pdf/N1sheet.pdf'],['Đáp án','https://www.jlpt.jp/samples/sample2012/pdf/N1answer.pdf']] },
       { id: 'n1-kho', d: '2027-01-04', x: 'Bắt đầu kho từ N1: số từ mới mỗi ngày do trang tự chia', u: '#/kho/n1', ul: 'Mở kho từ' },
       { id: 'n1-lich', d: '2027-02-15', x: 'Kiểm tra lịch thi và hạn đăng ký JLPT kỳ 1/2027. Thi ở Việt Nam thì xem thông báo của điểm thi nơi bạn đăng ký, hạn thường khác Nhật', u: 'https://info.jees-jlpt.jp/', ul: 'Trang đăng ký tại Nhật' },
       { id: 'n1-dk', d: '2027-03-17', x: 'Đăng ký thi ngay khi mở đơn (năm 2026 tại Nhật nhận từ 17/3 đến 7/4, có kỳ hết chỗ sớm)' },
-      { id: 'n1-gua', d: '2027-05-02', x: 'Điểm quyết định: làm một đề đầy đủ. Dưới 85/180 thì vẫn thi để lấy kinh nghiệm, nhưng đặt mục tiêu đỗ vào tháng 12/2027' },
-      { id: 'n1-de1', d: '2027-05-30', x: 'Làm trọn một đề đầy đủ có bấm giờ (110 phút + phần nghe)', u: 'https://www.jlpt.jp/samples/sampleindex.html', ul: 'Đề mẫu trên jlpt.jp' },
-      { id: 'n1-de2', d: '2027-06-20', x: 'Làm trọn đề mẫu thứ hai vào đúng khung giờ thi thật' }
+      { id: 'n1-gua', d: '2027-05-02', x: 'Đề đầy đủ thứ nhất trong sách luyện đề có băng. Đây là điểm quyết định: dưới 85/180 thì vẫn thi để lấy kinh nghiệm, nhưng đặt mục tiêu đỗ vào tháng 12/2027' },
+      { id: 'n1-de1', d: '2027-05-30', x: 'Đề đầy đủ thứ hai trong sách luyện đề, có bấm giờ (110 phút + phần nghe)' },
+      { id: 'n1-de2', d: '2027-06-20', x: 'Đề chính thức 2018, làm đúng khung giờ thi thật. Đừng mở đề này trước ngày làm', ls: [['Từ vựng','https://www.jlpt.jp/samples/sample2018/pdf/N1V.pdf'],['Ngữ pháp','https://www.jlpt.jp/samples/sample2018/pdf/N1G.pdf'],['Đọc','https://www.jlpt.jp/samples/sample2018/pdf/N1R.pdf'],['Nghe','https://www.jlpt.jp/samples/sample2018/pdf/N1L.pdf'],['Lời thoại nghe','https://www.jlpt.jp/samples/sample2018/pdf/N1script.pdf'],['Phiếu trả lời','https://www.jlpt.jp/samples/sample2018/pdf/N1sheet.pdf'],['Đáp án','https://www.jlpt.jp/samples/sample2018/pdf/N1answer.pdf']] },
+      { id: 'n1-sach', d: '2027-04-18', x: 'Mua một cuốn sách luyện đề N1 có băng nghe, gồm ít nhất hai đề đầy đủ' }
     ],
     sources: [
       ['Thay đổi thời gian và số câu nghe N1 từ kỳ 12/2022 (jlpt.jp)', 'https://www.jlpt.jp/topics/202208051659676565.html'],
@@ -163,7 +167,7 @@ window.TRACKS = {
   pmp: {
     id: 'pmp', code: 'P', name: 'PMP', color: 'var(--pmp)', mins: 20, lang: 'en-US',
     goal: 'Đỗ PMP tháng 6/2027',
-    target: 'Ba đề trọn 180 câu đều từ 80% rồi mới vào phòng thi.',
+    target: 'Phải có đủ kinh nghiệm dẫn dắt dự án mới được đăng ký. Chưa có thì mốc tháng 6/2027 không dùng được cho PMP.',
     exam: '2027-06-12', examNote: 'Ngày đề xuất. Đặt trước kỳ N1 ba tuần để hai kỳ thi không dồn vào nhau. Bạn tự chọn lịch khi đăng ký.',
     seg: [['2026-12-29', '2027-03-20', [2, 4, 6]], ['2027-03-22', '2027-06-11', [1, 3, 5]]], count: 72,
     facts: [
@@ -173,6 +177,8 @@ window.TRACKS = {
       ['Cách tiếp cận', 'Khoảng 40% predictive, 60% agile và hybrid, trải đều cả ba miền.'],
       ['Dạng câu', 'Một đáp án, nhiều đáp án, câu theo tình huống dài (case), câu đọc biểu đồ. Thi tại trung tâm còn có kéo thả, bấm điểm, danh sách thả xuống.'],
       ['Điều kiện dự thi', '35 giờ đào tạo quản lý dự án, và kinh nghiệm dẫn dắt dự án trong 10 năm gần nhất: 36 tháng nếu có bằng đại học, 48 tháng với cao đẳng, 60 tháng với tốt nghiệp THPT. Các tháng trùng nhau chỉ tính một lần. Có CAPM còn hiệu lực thì được miễn 35 giờ.'],
+      ['Nếu chưa có kinh nghiệm', 'CAPM, cũng của PMI, không đòi kinh nghiệm: chỉ cần tốt nghiệp THPT và 23 giờ học quản lý dự án. Đề 150 câu trong 3 giờ: nền tảng 36%, predictive 17%, agile 20%, phân tích nghiệp vụ 27%. Trang này chưa có bài về phân tích nghiệp vụ.'],
+      ['Kinh nghiệm được tính thế nào', 'PMI tính việc dẫn dắt dự án, không đòi chức danh quản lý dự án. Nếu bạn từng chịu trách nhiệm chính một dự án hay một phần việc của nhóm, hãy ghi lại và đối chiếu với hướng dẫn nộp hồ sơ của PMI.'],
       ['Số lần thi', 'Tối đa ba lần trong một năm kể từ khi hồ sơ được duyệt, mỗi lần thi lại phải đóng phí.'],
       ['Ngôn ngữ', 'Tôi chưa tìm thấy tiếng Việt trong danh sách ngôn ngữ của đề. Hãy chuẩn bị thi tiếng Anh, hoặc tiếng Nhật nếu bạn đọc nhanh hơn.']
     ],
@@ -213,16 +219,17 @@ window.TRACKS = {
         {id:"pmp-full",x:"Ba đề trọn 180 câu gần nhất đều từ 80%",max:100,min:80,n:3},
         {mock:"pmp-t1",min:75,x:"Đề số 1 trên trang từ 75%"},
         {mock:"pmp-t2",min:80,x:"Đề số 2 trên trang từ 80%"},
+        {todo:"pmp-dk",x:"Đủ số tháng kinh nghiệm dẫn dắt dự án (đánh dấu ở phần việc cần làm)"},
         {todo:"pmp-35x",x:"Xong khóa 35 giờ (đánh dấu ở phần việc cần làm)"}
       ] },
     mocks: [{ id: 'pmp-t1', d: '2027-05-08', min: 70 }, { id: 'pmp-t2', d: '2027-05-23', min: 75 }],
     odds: {
       p: 'Chỉ học trên trang thì chưa đủ, và chưa có 35 giờ đào tạo thì cũng chưa được thi. Làm đủ phần bên dưới thì khả năng tốt.',
-      r: [['Chưa từng dẫn dắt dự án', '15–30%', 'Nên thi CAPM trước'], ['Có kinh nghiệm, tiếng Anh đọc chậm', '40–55%', 'Khoảng 65–75%'], ['Có kinh nghiệm, đọc tiếng Anh tốt', '70–80%', 'Trên 85%']],
+      r: [['Chưa từng dẫn dắt dự án', 'Chưa được đăng ký', 'Chưa được đăng ký. Có thể thi CAPM trước'], ['Có kinh nghiệm, tiếng Anh đọc chậm', '40–55%', 'Khoảng 65–75%'], ['Có kinh nghiệm, đọc tiếng Anh tốt', '70–80%', 'Trên 85%']],
       d: ['<b>Khóa 35 giờ</b> có bài đánh giá cuối khóa. Đây là điều kiện bắt buộc.', '<b>Ngân hàng câu hỏi tiếng Anh theo đề mới (từ tháng 7/2026)</b>, làm ít nhất 800–1.000 câu tình huống.', '<b>Ba đề trọn 180 câu trong 240 phút.</b> Hai đề trên trang chỉ dài bằng một phần ba.', '<b>Đọc tiếng Anh từ tháng 1</b>, đừng đợi tới tháng 5. Khi chưa hiểu từ nào, bấm vào từ đó để tra.', '<b>Hồ sơ kinh nghiệm</b> chuẩn bị sớm, vì có thể bị chọn kiểm tra.']
     },
     todos: [
-      { id: 'pmp-dk', d: '2027-01-08', x: 'Đối chiếu điều kiện dự thi: liệt kê dự án, vai trò, số tháng (không tính trùng). Nếu chưa đủ, cân nhắc CAPM trước' },
+      { id: 'pmp-dk', d: '2027-01-08', x: 'Đủ kinh nghiệm dẫn dắt dự án: liệt kê dự án, vai trò, số tháng không tính trùng. Chỉ đánh dấu khi đã đủ 36, 48 hoặc 60 tháng theo bằng cấp' },
       { id: 'pmp-35', d: '2027-01-31', x: 'Đăng ký khóa 35 giờ có bài đánh giá cuối khóa. Sách và đề luyện, kể cả trang này, không được PMI tính vào 35 giờ' },
       { id: 'pmp-35x', d: '2027-03-27', x: 'Hoàn thành khóa 35 giờ, lưu chứng nhận' },
       { id: 'pmp-hs', d: '2027-04-03', x: 'Nộp hồ sơ dự thi trên pmi.org (chừa thời gian phòng khi bị chọn kiểm tra hồ sơ)', u: 'https://www.pmi.org/certifications/project-management-pmp', ul: 'Trang PMP của PMI' },
@@ -234,7 +241,8 @@ window.TRACKS = {
     sources: [
       ['Trang giới thiệu đề PMP mới (pmi.org)', 'https://www.pmi.org/certifications/project-management-pmp/new-exam'],
       ['Đề cương ECO 2026 (pmi.org, PDF)', 'https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf'],
-      ['Trang chứng chỉ PMP: điều kiện và cách đăng ký (pmi.org)', 'https://www.pmi.org/certifications/project-management-pmp']
+      ['Trang chứng chỉ PMP: điều kiện và cách đăng ký (pmi.org)', 'https://www.pmi.org/certifications/project-management-pmp'],
+      ['Trang chứng chỉ CAPM (pmi.org)', 'https://www.pmi.org/certifications/certified-associate-capm']
     ],
     note: 'Câu hỏi tự soạn theo 26 nhiệm vụ của ECO 2026, không phải câu hỏi của PMI. Bài học trên trang giúp giữ nhịp và ôn trọng tâm; để đỗ bạn vẫn cần khóa 35 giờ và ba đề thi thử trọn 240 phút. PMP và PMBOK là nhãn hiệu của PMI.'
   },
