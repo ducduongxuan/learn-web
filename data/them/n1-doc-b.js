@@ -31,7 +31,7 @@ L('n1-x08', {
 なぜだろう、と長く考えていた。負けた側が不満を持つのは分かる。だが、あの重苦しさは、結果への不満だけでは説明がつかない。後になって、反対していた一人からこんな話を聞いた。「切るのは仕方ないと思っていたんです。ただ、だれにも、なぜ残したいのかと聞かれなかった」。
 そのとき、私はようやく気づいた。私たちは、一時間話し合ったつもりで、実は、互いの結論を並べていただけだったのだ。切りたい、残したい。その奥にある、膝の悪い人の落ち葉への恐れも、亡くなった夫と植えた木だという事情も、だれの耳にも届いていなかった。多数決は、その沈黙の上に、数字を一つ置いただけである。
 多数決が悪いと言いたいのではない。全員が納得するまで話し合えという主張は、美しいが、しばしば、声の大きい人や時間に余裕のある人に有利に働く。どこかで決めなければならない以上、数を数えることは、今のところ、最もましな方法の一つだろう。ただ、それは、議論の代わりになるものではなく、議論を終える方法にすぎない。何を数えているのかを知らないまま数えれば、出てくるのは、意見の分布ではなく、単なる人数である。
-私が思うに、よい決定とは、全員が賛成した決定のことではない。反対した人が、「自分の理由は、確かに聞かれた」と言える決定のことである。そういう決定であれば、負けた側も、その結果を自分たちの決定として引き受けることができる。そうでなければ、たとえ一票差であろうと百票差であろうと、決まったのは結果だけで、その場にいた人々の関係は、決まらないまま残される。
+私が思うに、よい決定とは、全員が賛成した決定のことではない。反対した人が、「自分の理由は、確かに聞かれた」と言える決定のことである。そういう決定であれば、負けた側も、その結果を自分たちの決定として引き受けることができる。そうでなければ、たとえ一票差であろうと百票差であろうと、決まったのは結果だけで、その場にいた人々の間には、わだかまりが残る。
 切られた木の跡には、今は小さなベンチが置かれているという。座っている人がいるかどうか、私は知らない。`,
     q: [
       ['rclaim', '中庭に出てくる人が減ったことについて、筆者はどのように考えたか。', ['負けた側の不満だけではなく、互いの事情を聞かなかったことに原因がある。', '木陰がなくなり、中庭で過ごすのが快適ではなくなったことが原因である。', '多数決の手続きに間違いがあり、住民が不信感を持ったことが原因である。', '切ることに賛成した人が、落ち葉の掃除をしなくなったことが原因である。'], '結果への不満だけでは説明がつかない → 互いの結論を並べていただけだった. 手続きに問題は何もない loại phương án ba.'],
@@ -44,7 +44,7 @@ L('n1-x08', {
 Tôi đã nghĩ rất lâu, vì sao vậy? Bên thua bất mãn thì tôi hiểu. Nhưng sự nặng nề đó không thể chỉ giải thích bằng bất mãn về kết quả. Mãi sau tôi nghe một người từng phản đối nói: "Tôi nghĩ chặt cũng đành thôi. Chỉ là chẳng ai hỏi tôi vì sao muốn giữ".
 Lúc đó tôi mới nhận ra. Chúng tôi tưởng đã bàn một tiếng, thật ra chỉ bày kết luận của nhau ra. Muốn chặt, muốn giữ. Còn điều nằm sau đó, nỗi sợ lá rụng của người đau đầu gối, hay chuyện đó là cây trồng cùng người chồng đã mất, không lọt vào tai ai. Biểu quyết chỉ đặt lên sự im lặng ấy một con số.
 Tôi không muốn nói biểu quyết đa số là xấu. Chủ trương bàn tới khi tất cả đồng thuận thì đẹp, nhưng thường có lợi cho người to tiếng hoặc có nhiều thời gian. Đã phải quyết ở một lúc nào đó thì đếm số, cho đến nay, hẳn là một trong những cách đỡ tệ nhất. Chỉ là nó không thay cho thảo luận, mà chỉ là cách kết thúc thảo luận. Nếu đếm mà không biết mình đang đếm gì, thứ hiện ra không phải phân bố ý kiến mà chỉ là số người.
-Theo tôi, quyết định tốt không phải quyết định mà tất cả tán thành. Đó là quyết định mà người phản đối có thể nói "lý do của tôi đã thật sự được nghe". Với quyết định như thế, bên thua cũng có thể nhận kết quả ấy như quyết định của chính mình. Không thì dù chênh một phiếu hay một trăm phiếu, cái được quyết chỉ là kết quả, còn quan hệ giữa những người có mặt vẫn bị bỏ ngỏ.
+Theo tôi, quyết định tốt không phải quyết định mà tất cả tán thành. Đó là quyết định mà người phản đối có thể nói "lý do của tôi đã thật sự được nghe". Với quyết định như thế, bên thua cũng có thể nhận kết quả ấy như quyết định của chính mình. Không thì dù chênh một phiếu hay một trăm phiếu, cái được quyết chỉ là kết quả, còn giữa những người có mặt vẫn đọng lại sự ấm ức.
 Nghe nói chỗ cái cây bị chặt nay đặt một băng ghế nhỏ. Có ai ngồi đó không, tôi không biết.`,
     w: [['片が付く', 'かたがつく', 'xong chuyện, được giải quyết'], ['後腐れ', 'あとぐされ', 'dây dưa về sau'], ['木陰', 'こかげ', 'bóng cây'], ['居心地', 'いごこち', 'cảm giác khi ở một nơi'], ['重苦しい', 'おもくるしい', 'nặng nề'], ['説明がつく', 'せつめいがつく', 'giải thích được'], ['まし', 'まし', 'đỡ tệ hơn'], ['分布', 'ぶんぷ', 'phân bố'], ['引き受ける', 'ひきうける', 'nhận lấy']]
   }]
