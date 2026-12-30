@@ -320,3 +320,7 @@ label.btn:focus-within { outline: 3px solid var(--pmp); outline-offset: 2px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 @media print { .top, .foot, .subbar, .player, .spk, .acts, #dict { display: none; } body { background: #fff; } }
+
+/* Phần nào đã đủ, được thi chưa */
+.cover li { padding: 12px 0; border-top: 1px solid var(--line); } .cover ul { margin-top: 10px; } .cover li > p:first-child { display: flex; gap: 8px 12px; align-items: center; justify-content: space-between; } .tagc { flex: none; font-size: .85rem; font-weight: 600; padding: 2px 10px; border-radius: 99px; border: 1px solid currentColor; color: var(--mut); } .cover .ok .tagc { color: var(--ok); } .cover .ngoai .tagc { color: var(--no); }
+.ready .verdict { font-size: 1.08rem; margin: 6px 0; } .ready .verdict.yes { color: var(--ok); } .ready h3 { margin: 18px 0 6px; } .ready .gate { flex-wrap: wrap; } .rf { flex: 1 0 100%; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } .rf label { font-size: .9rem; color: var(--mut); } .rf input { width: 110px; min-height: 44px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: inherit; } .rf .btn { min-height: 44px; padding: 6px 14px; } .rl { flex: 1 0 100%; font-size: .9rem; } .lnk { border: 0; background: none; padding: 8px 4px; color: inherit; text-decoration: underline; font-size: inherit; }

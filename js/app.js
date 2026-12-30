@@ -86,7 +86,7 @@
   }
   function goalCard(id) {
     const T = TRACKS[id], n = doneCount(id), ex = ST.examOf(id);
-    return `<a class="goal" href="#/lo-trinh/${id}" style="--c:${T.color}">${badge(id)}<h3>${T.goal}</h3><p>${D.dmy(ex)}, ${left(ex)}</p><span class="meter" role="img" aria-label="Đã xong ${n} trên ${T.count} bài"><i style="width:${n / T.count * 100}%"></i></span><small>${n}/${T.count} bài</small></a>`;
+    return `<a class="goal" href="#/lo-trinh/${id}" style="--c:${T.color}">${badge(id)}<h3>${T.goal}</h3><p>${D.dmy(ex)}, ${left(ex)}</p><span class="meter" role="img" aria-label="Đã xong ${n} trên ${T.count} bài"><i style="width:${n / T.count * 100}%"></i></span><small>${n}/${T.count} bài · ${ST.ready(id).filter(x => x.ok).length}/${T.ready.c.length} điều kiện thi</small></a>`;
   }
   function weakest(k) {
     return Object.keys(TAGS).map(tag => ({ tag, ...ST.recent([tag]) })).filter(x => x.enough && x.p < 70).sort((a, b) => a.p - b.p).slice(0, k);
@@ -103,6 +103,20 @@
       <div class="tl">${TIDS.map(id => { const T = TRACKS[id], n = doneCount(id), ex = ST.examOf(id); return `<article class="card tcard" style="--c:${T.color}"><header>${badge(id, null, 'big')}<div><h2>${T.goal}</h2><p>${T.target}</p></div></header><ol class="ph3">${T.phases.map(p => `<li><b>${p.n}</b><small>${D.dm(p.from)} – ${D.dm(p.to)}</small></li>`).join('')}</ol><footer><span>Thi ${D.dmy(ex)}, ${left(ex)} · ${n}/${T.count} bài</span><a class="btn" href="#/lo-trinh/${id}">Xem chi tiết</a></footer></article>`; }).join('')}</div>
       <section class="card"><h2>Lịch trong tuần</h2><div class="scroll"><table class="wk"><thead><tr><th scope="col">Giai đoạn</th>${['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map(x => `<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>
       ${[['28/12 – 21/3', ['NS', 'NP', 'NS', 'NP', 'NS', 'NP', 'N']], ['22/3 – 11/6', ['NP', 'NT', 'NP', 'NT', 'NP', 'N', 'N']], ['12/6 – 30/6', ['N', 'N', 'N', 'N', 'N', 'N', 'N']], ['5/7 – 25/9', ['T', 'T', '', 'T', '', 'T', '']]].map(([n, ds]) => `<tr><th scope="row">${n}</th>${ds.map(s => `<td>${[...s].map(c => { const id = TIDS.find(t => TRACKS[t].code === c); return `<span class="chip" style="--c:${TRACKS[id].color}" title="${TRACKS[id].name}">${c}</span>`; }).join('') || '<span class="muted">nghỉ</span>'}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="muted">N: JLPT N1 · P: PMP · S: Scrum · T: TOEIC. Có thể đổi ngày học của PMP, Scrum, TOEIC trong <a href="#/cai-dat">Cài đặt</a>.</p></section>`;
+  }
+  /* ---------- Phần nào đã đủ, được thi chưa ---------- */
+  const COV = { ok: 'Đủ', them: 'Cần thêm', ngoai: 'Phải học ngoài' };
+  function coverBox(T) {
+    return `<section class="card cover"><h2>Phần nào đã đủ, phần nào phải học thêm</h2><ul>${T.cover.map(([n, k, a, b]) => `<li class="${k}"><p><b>${n}</b><span class="tagc">${COV[k]}</span></p><p class="muted">Trên trang: ${a}</p><p>${k === 'ok' ? '' : '<b>Làm thêm:</b> '}${b}</p></li>`).join('')}</ul></section>`;
+  }
+  function readyBox(id) {
+    const T = TRACKS[id], R = ST.ready(id), k = R.filter(x => x.ok).length, all = k === R.length;
+    return `<section class="card ready" id="ready" style="--c:${T.color}"><h2>Được thi chưa?</h2><p class="verdict ${all ? 'yes' : ''}"><b>${all ? 'Đủ điều kiện, giữ lịch thi.' : `Chưa nên thi: đạt ${k}/${R.length} điều kiện.`}</b></p><p>${T.ready.p}</p><ul class="gates">${R.map((x, i) => `<li class="gate ${x.ok ? 'pass' : 'wait'}"><span>${x.c.over ? x.c.x.replace('#', x.need) : x.c.x}</span><small>${x.ok ? 'đạt, ' : ''}${x.now}</small>${x.c.id ? `<form class="rf" data-i="${i}"><label for="rf${i}">Ghi điểm</label><input id="rf${i}" name="d" type="number" inputmode="numeric" min="0" max="${x.c.max}" step="1" required placeholder="0–${x.c.max}"><button class="btn ghost" type="submit">Lưu</button></form>${x.all.length ? `<p class="rl muted">${x.all.slice(-5).map(([d, v]) => `${D.dm(d)}: ${v}`).join(' · ')} <button type="button" class="lnk" data-undo="${x.c.id}">Xóa lần cuối</button></p>` : ''}` : ''}</li>`).join('')}</ul><h3>Tới ngày mà chưa đạt thì sao?</h3><p>${T.ready.late}</p></section>`;
+  }
+  function wireReady(id) {
+    const box = $('#ready'), C = TRACKS[id].ready.c, redraw = () => { box.outerHTML = readyBox(id); wireReady(id); };
+    box.querySelectorAll('.rf').forEach(f => f.onsubmit = e => { e.preventDefault(); const c = C[+f.dataset.i], v = Math.round(+f.d.value); if (f.d.value === '' || !(v >= 0 && v <= c.max)) return; (Array.isArray(ST.s.ngoai[c.id]) ? ST.s.ngoai[c.id] : (ST.s.ngoai[c.id] = [])).push([D.today(), v]); ST.save(); redraw(); toast('Đã lưu điểm.'); });
+    box.querySelectorAll('[data-undo]').forEach(b => b.onclick = () => { ST.s.ngoai[b.dataset.undo].pop(); ST.save(); redraw(); });
   }
   function gateLine(tid, phase, g) {
     const a = ST.gate(tid, phase, g);
@@ -123,6 +137,8 @@
       <div class="tsum" style="--c:${T.color}"><div><small>Ngày thi</small><b>${D.dmy(ex)}</b><span>${left(ex)}</span></div><div><small>Đã làm xong</small><b>${n}/${T.count} bài</b><span class="meter" role="img" aria-label="${n} trên ${T.count} bài"><i style="width:${n / T.count * 100}%"></i></span></div>${nx ? `<div class="grow"><small>Bài tiếp theo</small><b>${nx.t}</b><a class="btn" href="${href(nx)}">${cta(nx)}</a></div>` : ''}</div>
       <p class="muted">${ex === T.exam ? T.examNote : 'Ngày thi do bạn tự đặt trong Cài đặt.'}</p>
       ${T.odds ? `<section class="card odds"><h2>Học theo lộ trình này thì đỗ được không?</h2><p>${T.odds.p}</p><div class="scroll"><table><thead><tr><th scope="col">Bạn đang ở mức</th><th scope="col">Chỉ học trên trang</th><th scope="col">Làm đủ cả phần bên dưới</th></tr></thead><tbody>${T.odds.r.map(([a, b, c]) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`).join('')}</tbody></table></div><h3>Việc quyết định kết quả</h3><ul class="dots">${T.odds.d.map(x => `<li>${x}</li>`).join('')}</ul><p class="muted">Các tỷ lệ là ước lượng khi rà soát khóa học ngày 30/12/2026, không phải thống kê từ người học thật. Không khóa học nào bảo đảm đỗ 100%.</p></section>` : ''}
+      ${coverBox(T)}
+      ${readyBox(id)}
       ${T.rhythm ? `<section><h2>Nhịp trong tuần</h2><ol class="rhythm" style="--c:${T.color}">${T.rhythm.map(([d, x]) => `<li><small>${d}</small><b>${x}</b></li>`).join('')}</ol></section>` : ''}
       <section><h2>Các chặng và điều kiện qua chặng</h2><div class="phs">${T.phases.map((p, i) => `<article class="card phc" style="--c:${T.color}"><p class="ph-d">Chặng ${i + 1} · ${D.dm(p.from)} – ${D.dm(p.to)}</p><h3>${p.n}</h3><p>${p.goal}</p><ul class="gates">${p.gates.map(g => gateLine(id, i, g)).join('')}</ul></article>`).join('')}</div><p class="muted">Tỷ lệ chỉ tính câu của đúng chặng đó, ở lần trả lời đầu tiên. Làm lại đến khi thuộc không làm tăng con số này.</p></section>
       ${mockBox(id)}
@@ -130,6 +146,7 @@
       <div class="cols"><section class="card"><h2>Việc cần làm ngoài bài học</h2><ul class="todos">${T.todos.map(x => todoItem({ ...x, tr: id })).join('')}</ul></section>
       <section class="card"><h2>Kỳ thi gồm những gì</h2><dl class="facts">${T.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></section></div>
       <section class="src"><h2>Nguồn và lưu ý</h2><p>${T.note}</p><ul>${T.sources.map(([a, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${a}</a></li>`).join('')}</ul></section>`;
+    wireReady(id);
   }
 
   /* ---------- Đề thi thử ---------- */
@@ -406,7 +423,7 @@
     if (h && !first) { h.tabIndex = -1; h.focus({ preventScroll: true }); } first = false;
   }
   function theme() { const t = ST.s.cfg.theme; if (t === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t; }
-  document.addEventListener('change', e => { const x = e.target.dataset && e.target.dataset.todo; if (!x) return; if (e.target.checked) ST.s.todo[x] = D.today(); else delete ST.s.todo[x]; ST.save(); e.target.closest('.todo').classList.toggle('on', e.target.checked); });
+  document.addEventListener('change', e => { const x = e.target.dataset && e.target.dataset.todo; if (!x) return; if (e.target.checked) ST.s.todo[x] = D.today(); else delete ST.s.todo[x]; ST.save(); { const rb = $('#ready'); if (rb) { const tr = location.hash.split('/')[2]; if (TRACKS[tr]) { rb.outerHTML = readyBox(tr); wireReady(tr); } } } e.target.closest('.todo').classList.toggle('on', e.target.checked); });
   addEventListener('hashchange', route);
   let seen = D.today(); document.addEventListener('visibilitychange', () => { if (!document.hidden && seen !== D.today()) { seen = D.today(); if (!location.hash.startsWith('#/bai')) route(); } });
   theme(); applyGoal(); route();

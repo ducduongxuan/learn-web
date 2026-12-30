@@ -135,6 +135,8 @@ for (const tr of Object.keys(TRACKS)) for (const file of readdirSync(join(data, 
 
 const missing = [];
 for (const T of Object.values(TRACKS)) {
+  for (const c of T.ready.c) if (c.mock ? !les[c.mock] : c.deck ? !decks[c.deck] : c.todo ? !T.todos.some(x => x.id === c.todo) : !(c.id && c.max && c.n && (c.min || c.over))) errs.push(`${T.id}: điều kiện thi "${c.x}" không hợp lệ`);
+  if (T.cover.some(r => r.length !== 4 || !['ok', 'them', 'ngoai'].includes(r[1]))) errs.push(`${T.id}: bảng phần đã đủ sai cấu trúc`);
   const slots = T.chapters.reduce((a, c) => a + c.n, 0); if (slots !== T.count) errs.push(`${T.id}: các chương có ${slots} bài, khai báo ${T.count}`);
   if (T.seg) { let n = 0; for (const [a, b, ds] of T.seg) for (let d = new Date(a + 'T12:00Z'); d <= new Date(b + 'T12:00Z'); d.setUTCDate(d.getUTCDate() + 1)) if (ds.includes(d.getUTCDay() || 7)) n++; if (n !== T.count) errs.push(`${T.id}: lịch có ${n} ngày học, cần ${T.count}`); }
   for (let i = 0; i < T.count; i++) { const id = T.weekly ? `${T.id}-${pad(Math.floor(i / 7) + 1)}-${i % 7 + 1}` : `${T.id}-${pad(i + 1)}`; if (!les[id]) missing.push(id); }

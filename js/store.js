@@ -19,13 +19,13 @@
 
   /* ---------- Lưu trữ ---------- */
   const KEY = 'dungtuyen:v1';
-  const blank = () => ({ v: 1, ans: {}, les: {}, cards: {}, day: {}, todo: {}, saved: {}, cfg: { theme: 'auto', tr: {}, rate: 1, toeic: 730 } });
+  const blank = () => ({ v: 1, ans: {}, les: {}, cards: {}, day: {}, todo: {}, saved: {}, ngoai: {}, cfg: { theme: 'auto', tr: {}, rate: 1, toeic: 730 } });
   let S = blank(), memoryOnly = false;
 
   function clean(o) {
     const b = blank();
     if (!o || typeof o !== 'object' || o.v !== 1) return null;
-    for (const k of ['ans', 'les', 'cards', 'day', 'todo', 'saved']) if (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k])) b[k] = o[k];
+    for (const k of ['ans', 'les', 'cards', 'day', 'todo', 'saved', 'ngoai']) if (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k])) b[k] = o[k];
     if (o.cfg && typeof o.cfg === 'object') Object.assign(b.cfg, o.cfg);
     if (!b.cfg.tr || typeof b.cfg.tr !== 'object') b.cfg.tr = {};
     return b;
@@ -216,7 +216,19 @@
   }
   function wipe() { const cfg = S.cfg; S = blank(); S.cfg.theme = cfg.theme; schedCache = {}; save(); }
 
+  /* Được thi chưa: từng điều kiện vào phòng thi, tính từ đề trên trang và điểm tự ghi của đề bên ngoài */
+  function ready(tid) {
+    return TRACKS[tid].ready.c.map(c => {
+      if (c.mock) { const a = gate(tid, 0, c); return { c, ok: a.enough && a.p >= c.min, now: a.enough ? `lần đầu ${a.p}%` : 'chưa làm' }; }
+      if (c.deck) { const n = deckSize(c.deck), p = n ? Math.floor(deckSeen(c.deck) / n * 100) : 0; return { c, ok: p >= c.min, now: `hiện ${p}%` }; }
+      if (c.todo) { const on = !!S.todo[c.todo]; return { c, ok: on, now: on ? 'đã xong' : 'chưa đánh dấu xong' }; }
+      const all = (Array.isArray(S.ngoai[c.id]) ? S.ngoai[c.id] : []).filter(x => Array.isArray(x) && Number.isFinite(x[1])), last = all.slice(-c.n), need = c.over ? (S.cfg.toeic || 730) + c.over : c.min;
+      const avg = last.length ? Math.round(last.reduce((a, x) => a + x[1], 0) / last.length) : 0, met = last.length === c.n && (c.avg ? avg >= need : last.every(x => x[1] >= need));
+      return { c, all, need, ok: met, now: !last.length ? `chưa ghi điểm (cần ${c.n} lần)` : last.length < c.n ? `mới có ${last.length}/${c.n} lần` : c.avg ? `trung bình ${avg}` : `gần nhất: ${last.map(x => x[1]).join(', ')}` };
+    });
+  }
+
   window.ST = { get s() { return S; }, get memoryOnly() { return memoryOnly; }, save, LES, ORDER, tagOf, schedule, dateOf, examOf, on, replan, resetPlan,
     status, isDone, overdue, nextOf, record, acc, recent, pick, wrongList, addCards, dueCards, rateCard, exportText, importText, wipe, rng,
-    MOCKS, gate, cardTrack, deckSize, deckSeen, deckToday, deckAdd, saveWord, dropWord };
+    MOCKS, ready, gate, cardTrack, deckSize, deckSeen, deckToday, deckAdd, saveWord, dropWord };
 })();

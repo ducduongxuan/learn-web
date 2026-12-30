@@ -22,6 +22,8 @@ Web tĩnh (HTML/CSS/JS thuần) chạy trên **GitHub Pages**.
   từ Nhật, Anh hay nghĩa Việt. Bấm *Lưu vào thẻ nhớ* để ôn lại. Khi đang làm đề bấm giờ thì tạm khóa.
 - **Kho từ** (`#/kho/n1`, `#/kho/toeic`): từ vựng ngoài bài học, trang tự chia số từ mỗi ngày để xong trước ngày thi hai tuần.
 - **Đề thi thử** ở trang lộ trình: 6 đề toàn câu mới (N1 69 câu, PMP 2×60, Scrum 2×80, TOEIC Reading 100). Điều kiện qua chặng tính theo lần làm đầu tiên.
+- **Được thi chưa?** ở trang lộ trình: các điều kiện vào phòng thi, có ô ghi điểm đề làm bên ngoài. Bên cạnh là bảng phần nào đã đủ, phần nào phải học thêm
+  (`cover` và `ready` trong `data/tracks.js`).
 - **Đề tuần** (Thứ Bảy) và các bài N1 bấm giờ từ tháng 5: đồng hồ chạy khi bấm *Bắt đầu*, đáp án chỉ hiện sau khi nộp. **Ôn tuần** (Chủ nhật) chọn câu theo lỗi của bạn.
 - Bài chỉ được tính là xong khi đã trả lời hết câu hỏi. Dạng nào chưa đủ 5 câu thì ghi "chưa đủ dữ liệu".
 - Câu sai quay lại sau 1, 3, 7 ngày; đúng ba lần liền mới ra khỏi sổ.
