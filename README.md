@@ -8,7 +8,7 @@ Web tĩnh (HTML/CSS/JS thuần) chạy trên **GitHub Pages**.
 |---|---|---|---|
 | N – JLPT N1 | Đỗ kỳ tháng 7/2027 | Mỗi ngày 15 phút, 28/12/2026 – 30/06/2027 | 185 |
 | P – PMP | Thi 12/06/2027 | T3, T5, T7 đến 20/3; sau đó T2, T4, T6 | 72 |
-| S – Scrum (PSM I) | Thi 21/03/2027 | T2, T4, T6 đến 12/2; sau đó thêm T7, xong ngày 12/3 | 36 |
+| S – Scrum (PSM I) | Thi 21/03/2027 | Mỗi thứ Hai một bộ 25 câu từ 4/1, xong ngày 5/3 | 10 bộ, 36 bài để tra |
 | T – TOEIC L&R | 730+, thi 26/09/2027 | T3, T5 từ 23/3; từ 5/7 học 4 buổi/tuần | 72 |
 
 ## Cách hoạt động
@@ -22,6 +22,8 @@ Web tĩnh (HTML/CSS/JS thuần) chạy trên **GitHub Pages**.
   từ Nhật, Anh hay nghĩa Việt. Bấm *Lưu vào thẻ nhớ* để ôn lại. Khi đang làm đề bấm giờ thì tạm khóa.
 - **Kho từ** (`#/kho/n1`, `#/kho/toeic`): từ vựng ngoài bài học, trang tự chia số từ mỗi ngày để xong trước ngày thi hai tuần.
 - **Đề thi thử** ở trang lộ trình: 9 đề toàn câu mới (N1 4×69 câu, PMP 2×60, Scrum 2×80, TOEIC Reading 100). Điều kiện qua chặng tính theo lần làm đầu tiên.
+- **Bộ luyện thêm** (`data/them`): câu mới, hiện đáp án ngay. N1 có 12 bài đọc dài và 8 bộ nghe dài, PMP 150 câu tiếng Anh khó, TOEIC 6 bài ba văn bản.
+  Scrum học hẳn theo 10 bộ câu hỏi (250 câu), bài giảng chỉ để tra khi làm sai.
 - **Được thi chưa?** ở trang lộ trình: các điều kiện vào phòng thi, có ô ghi điểm đề làm bên ngoài. Bên cạnh là bảng phần nào đã đủ, phần nào phải học thêm
   (`cover` và `ready` trong `data/tracks.js`).
 - **Đề tuần** (Thứ Bảy) và các bài N1 bấm giờ từ tháng 5: đồng hồ chạy khi bấm *Bắt đầu*, đáp án chỉ hiện sau khi nộp. **Ôn tuần** (Chủ nhật) chọn câu theo lỗi của bạn.
@@ -93,6 +95,9 @@ M('n1-01-3', {
 Đề thi thử nằm trong `data/mock/<tuyến>.js`, mã `<tuyến>-t1`, `-t2`…, phải khai báo trong `mocks` của `data/tracks.js`. Mục `plan` (hiện chỉ N1) là thứ tự giải đề, trộn mã đề và mã việc cần làm; đề chính thức chỉ dẫn link tới jlpt.jp, không chép lại nội dung.
 Câu “choose all that apply” viết `{ m: 3, all: 1 }`: trang không cho biết phải chọn mấy đáp án.
 
+Bộ luyện thêm nằm trong `data/them/<tuyến>*.js`, mã `<tuyến>-x01`, `-x02`…, khai báo trong `sets` của `data/tracks.js` kèm ngày `d` và nhóm `g`. Đoạn văn, bài nghe phải có
+bản dịch `v` viết ngay trong nhóm câu; `w: [['từ', 'cách đọc', 'nghĩa']]` là danh sách từ khó. Tuyến có `ref` (Scrum) thì lịch học chia theo `sets`, bài học không có ngày.
+
 Kho từ `data/kho/<n1|toeic>.js` và từ điển `data/dict/<ja|en>.js`: mỗi dòng một từ, thứ tự cột ghi ở đầu file.
 Thẻ của kho từ lưu theo vị trí dòng, nên chỉ thêm ở cuối, không xóa và không đổi thứ tự. Từ điển thì sửa tự do.
 
@@ -118,6 +123,7 @@ js/app.js              các trang
 data/tracks.js         4 lộ trình: mục tiêu, chặng, mốc việc, cấu trúc đề, nguồn
 data/<tuyến>/*.js      nội dung bài
 data/more/<tuyến>/*.js ý chính, giảng kỹ, bản dịch
+data/them/*.js         bộ luyện thêm
 data/mock/*.js         đề thi thử
 data/kho/*.js          kho từ ngoài bài học
 data/dict/*.js         từ điển tra nhanh

@@ -13,6 +13,7 @@
   const href = l => `#/bai/${l.id}`;
   const kindOf = l => {
     if (l.mock) return 'Đề thi thử';
+    if (l.set) return TRACKS[l.tr].ref ? 'Bộ câu hỏi' : 'Luyện thêm';
     if (l.tr !== 'n1') return l.mode === 'test' ? 'Kiểm tra' : l.mode === 'review' ? 'Ôn tập' : 'Bài học';
     return ['Từ vựng', 'Ngữ pháp', 'Đọc hiểu', 'Nghe hiểu', 'Từ vựng + ngữ pháp', 'Đề tổng hợp', 'Ôn tập tuần'][l.i % 7];
   };
@@ -24,14 +25,14 @@
     return { c: 'new', x: '' };
   };
   const cta = l => ({ done: 'Xem lại', doing: 'Làm tiếp', skip: 'Mở bài', new: 'Bắt đầu' }[ST.status(l.id).s]);
-  const doneCount = t => ORDER[t].filter(l => ST.isDone(l.id)).length;
+  const doneCount = t => ST.LINE[t].filter(l => ST.isDone(l.id)).length, total = t => ST.LINE[t].length, unit = t => TRACKS[t].ref ? 'bộ' : 'bài';
   const left = d => { const n = D.diff(D.today(), d); return n > 0 ? `còn ${n} ngày` : n === 0 ? 'hôm nay' : 'đã qua'; };
   const wait = '<p class="loading">Đang tải…</p>';
   const fail = e => `<div class="card empty"><h2>Chưa mở được</h2><p>${esc(e.message)}</p><button class="btn" type="button" onclick="location.reload()">Tải lại trang</button></div>`;
 
   const row = l => {
     const s = stLabel(l), d = ST.dateOf(l.id);
-    return `<li><a class="lrow" href="${href(l)}">${badge(l.tr, code(l), s.c)}<span class="lr-t"><b>${l.t}</b><small>${D.DOW[D.dow(d)]} ${D.dm(d)} · ${kindOf(l)}${s.x ? ` · ${s.x}` : ''}</small></span></a></li>`;
+    return `<li><a class="lrow" href="${href(l)}">${badge(l.tr, code(l), s.c)}<span class="lr-t"><b>${l.t}</b><small>${d ? `${D.DOW[D.dow(d)]} ${D.dm(d)} · ` : ''}${kindOf(l)}${s.x ? ` · ${s.x}` : ''}</small></span></a></li>`;
   };
   const ticket = l => `<article class="ticket" style="--c:${TRACKS[l.tr].color}">${badge(l.tr, code(l), 'big')}<div class="tk"><p class="tk-k">${TRACKS[l.tr].name} · ${kindOf(l)} · ${l.m} phút</p><h3>${l.t}</h3>${l.g ? `<p class="tk-g">${l.g}</p>` : ''}</div><div class="tk-a"><a class="btn" href="${href(l)}">${cta(l)}</a>${stLabel(l).x ? `<small>${stLabel(l).x}</small>` : ''}</div></article>`;
 
@@ -43,7 +44,7 @@
     const lanes = TIDS.map(id => {
       const T = TRACKS[id], sc = Object.values(ST.schedule(id)).filter(Boolean).sort(), s = sc[0], ex = ST.examOf(id), n = doneCount(id);
       const stops = T.phases.slice(1).map(p => `<i class="stop" style="left:${x(p.from)}%" title="${p.n}: từ ${D.dm(p.from)}"></i>`).join('');
-      const w = x(ex) - x(s), dn = w * n / T.count;
+      const w = x(ex) - x(s), dn = w * n / total(id);
       return `<a class="lane" href="#/lo-trinh/${id}" style="--c:${T.color}"><span class="ln-n">${badge(id)}<b>${T.name.replace(' (PSM I)', '')}</b></span><span class="rail"><span class="track" style="left:${x(s)}%;width:${w}%"></span><span class="run" style="left:${x(s)}%;width:${dn}%"></span><i class="stop first" style="left:${x(s)}%"></i>${stops}<span class="term" style="left:${x(ex)}%"><b>Thi ${D.dm(ex)}</b></span></span></a>`;
     }).join('');
     return `<div class="map"><div class="axis" aria-hidden="true">${months.map(([d, n]) => `<span style="left:${x(d)}%">${n}</span>`).join('')}</div><div class="lanes">${lanes}${inside ? `<div class="nowline" aria-hidden="true"><i style="left:${x(t)}%"><b>Hôm nay</b></i></div>` : ''}</div></div>`;
@@ -64,9 +65,9 @@
     const start = '2026-12-28', before = t < start;
     let top;
     if (before) {
-      top = `<div class="card start"><h2>Lịch học bắt đầu Thứ Hai 28/12/2026</h2><p>Ngày đầu có hai bài ngắn: từ vựng N1 và bài mở đầu Scrum, tổng khoảng 30 phút. Muốn vào nhịp sớm thì học trước cũng được, kết quả vẫn được ghi lại.</p><p class="acts"><a class="btn" href="#/bai/n1-01-1">Học trước bài đầu tiên</a><a class="btn ghost" href="#/lo-trinh">Xem 4 lộ trình</a></p></div>`;
+      top = `<div class="card start"><h2>Lịch học bắt đầu Thứ Hai 28/12/2026</h2><p>Ngày đầu có bài từ vựng N1, khoảng 15 phút. Muốn vào nhịp sớm thì học trước cũng được, kết quả vẫn được ghi lại.</p><p class="acts"><a class="btn" href="#/bai/n1-01-1">Học trước bài đầu tiên</a><a class="btn ghost" href="#/lo-trinh">Xem 4 lộ trình</a></p></div>`;
     } else if (!L.length) {
-      const nx = TIDS.flatMap(id => ORDER[id].filter(l => ST.dateOf(l.id) > t).slice(0, 1)).sort((a, b) => ST.dateOf(a.id).localeCompare(ST.dateOf(b.id)))[0];
+      const nx = TIDS.flatMap(id => ST.LINE[id].filter(l => ST.dateOf(l.id) > t).slice(0, 1)).sort((a, b) => ST.dateOf(a.id).localeCompare(ST.dateOf(b.id)))[0];
       top = `<div class="card start"><h2>Hôm nay không có bài mới</h2><p>${nx ? `Bài kế tiếp là ${TRACKS[nx.tr].name}, ${D.name(ST.dateOf(nx.id))} ${D.dm(ST.dateOf(nx.id))}.` : 'Bạn đã đi hết lịch học.'} Ngày trống hợp để ôn thẻ nhớ và sửa câu sai.</p><p class="acts"><a class="btn" href="#/on-tap">Mở phần ôn tập</a></p></div>`;
     } else top = L.map(ticket).join('');
     const soon = [...mockTodos().filter(x => x.d <= D.add(t, 7)), ...todos().filter(x => !ST.s.todo[x.id] && x.d <= D.add(before ? start : t, 21)).sort((a, b) => a.d.localeCompare(b.d))].slice(0, 4);
@@ -88,7 +89,7 @@
   }
   function goalCard(id) {
     const T = TRACKS[id], n = doneCount(id), ex = ST.examOf(id);
-    return `<a class="goal" href="#/lo-trinh/${id}" style="--c:${T.color}">${badge(id)}<h3>${T.goal}</h3><p>${D.dmy(ex)}, ${left(ex)}</p><span class="meter" role="img" aria-label="Đã xong ${n} trên ${T.count} bài"><i style="width:${n / T.count * 100}%"></i></span><small>${n}/${T.count} bài · ${ST.ready(id).filter(x => x.ok).length}/${T.ready.c.length} điều kiện thi</small></a>`;
+    return `<a class="goal" href="#/lo-trinh/${id}" style="--c:${T.color}">${badge(id)}<h3>${T.goal}</h3><p>${D.dmy(ex)}, ${left(ex)}</p><span class="meter" role="img" aria-label="Đã xong ${n} trên ${total(id)} ${unit(id)}"><i style="width:${n / total(id) * 100}%"></i></span><small>${n}/${total(id)} ${unit(id)} · ${ST.ready(id).filter(x => x.ok).length}/${T.ready.c.length} điều kiện thi</small></a>`;
   }
   function weakest(k) {
     return Object.keys(TAGS).map(tag => ({ tag, ...ST.recent([tag]) })).filter(x => x.enough && x.p < 70).sort((a, b) => a.p - b.p).slice(0, k);
@@ -101,10 +102,10 @@
 
   /* ---------- Lộ trình ---------- */
   function tracks() {
-    main.innerHTML = `<header class="ph"><h1>Bốn lộ trình</h1><p>Mỗi ngày nhiều nhất hai bài, khoảng 30–35 phút, trừ những ngày có đề thi thử. Scrum xong thì TOEIC vào thay chỗ; PMP thi trước N1 ba tuần.</p></header>${routeMap()}
-      <div class="tl">${TIDS.map(id => { const T = TRACKS[id], n = doneCount(id), ex = ST.examOf(id); return `<article class="card tcard" style="--c:${T.color}"><header>${badge(id, null, 'big')}<div><h2>${T.goal}</h2><p>${T.target}</p></div></header><ol class="ph3">${T.phases.map(p => `<li><b>${p.n}</b><small>${D.dm(p.from)} – ${D.dm(p.to)}</small></li>`).join('')}</ol><footer><span>Thi ${D.dmy(ex)}, ${left(ex)} · ${n}/${T.count} bài</span><a class="btn" href="#/lo-trinh/${id}">Xem chi tiết</a></footer></article>`; }).join('')}</div>
+    main.innerHTML = `<header class="ph"><h1>Bốn lộ trình</h1><p>N1 và PMP được ưu tiên: mỗi ngày thường có hai phần, khoảng 30–35 phút, trừ những ngày có đề thi thử. Scrum chỉ học một buổi mỗi tuần theo bộ câu hỏi; PMP thi trước N1 ba tuần.</p></header>${routeMap()}
+      <div class="tl">${TIDS.map(id => { const T = TRACKS[id], n = doneCount(id), ex = ST.examOf(id); return `<article class="card tcard" style="--c:${T.color}"><header>${badge(id, null, 'big')}<div><h2>${T.goal}</h2><p>${T.target}</p></div></header><ol class="ph3">${T.phases.map(p => `<li><b>${p.n}</b><small>${D.dm(p.from)} – ${D.dm(p.to)}</small></li>`).join('')}</ol><footer><span>Thi ${D.dmy(ex)}, ${left(ex)} · ${n}/${total(id)} ${unit(id)}</span><a class="btn" href="#/lo-trinh/${id}">Xem chi tiết</a></footer></article>`; }).join('')}</div>
       <section class="card"><h2>Lịch trong tuần</h2><div class="scroll"><table class="wk"><thead><tr><th scope="col">Giai đoạn</th>${['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map(x => `<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>
-      ${[['28/12 – 21/3', ['NS', 'NP', 'NS', 'NP', 'NS', 'NP', 'N']], ['22/3 – 11/6', ['NP', 'NT', 'NP', 'NT', 'NP', 'N', 'N']], ['12/6 – 30/6', ['N', 'N', 'N', 'N', 'N', 'N', 'N']], ['5/7 – 25/9', ['T', 'T', '', 'T', '', 'T', '']]].map(([n, ds]) => `<tr><th scope="row">${n}</th>${ds.map(s => `<td>${[...s].map(c => { const id = TIDS.find(t => TRACKS[t].code === c); return `<span class="chip" style="--c:${TRACKS[id].color}" title="${TRACKS[id].name}">${c}</span>`; }).join('') || '<span class="muted">nghỉ</span>'}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="muted">N: JLPT N1 · P: PMP · S: Scrum · T: TOEIC. Có thể đổi ngày học của PMP, Scrum, TOEIC trong <a href="#/cai-dat">Cài đặt</a>.</p></section>`;
+      ${[['28/12 – 21/3', ['NS', 'NP', 'NN', 'NP', 'NP', 'NP', 'NN']], ['22/3 – 11/6', ['NP', 'NT', 'NP', 'NT', 'NP', 'NP', 'NN']], ['12/6 – 30/6', ['N', 'N', 'N', 'N', 'N', 'N', 'N']], ['5/7 – 25/9', ['T', 'T', 'T', 'T', '', 'T', '']]].map(([n, ds]) => `<tr><th scope="row">${n}</th>${ds.map(s => `<td>${[...s].map(c => { const id = TIDS.find(t => TRACKS[t].code === c); return `<span class="chip" style="--c:${TRACKS[id].color}" title="${TRACKS[id].name}">${c}</span>`; }).join('') || '<span class="muted">nghỉ</span>'}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="muted">N: JLPT N1 · P: PMP · S: Scrum · T: TOEIC. Hai chữ N là ngày có thêm bài đọc dài hoặc bài nghe dài. Phần luyện thêm không phải tuần nào cũng có, xem ngày cụ thể trong <a href="#/lich">Lịch</a>. Có thể đổi ngày học của PMP, Scrum, TOEIC trong <a href="#/cai-dat">Cài đặt</a>.</p></section>`;
   }
   /* ---------- Phần nào đã đủ, được thi chưa ---------- */
   const COV = { ok: 'Đủ', them: 'Cần thêm', ngoai: 'Phải học ngoài' };
@@ -154,25 +155,34 @@
     let k = 0;
     const chs = T.chapters.map((c, ci) => {
       const ls = ORDER[id].slice(k, k += c.n), a = ST.dateOf(ls[0].id), b = ST.dateOf(ls[ls.length - 1].id), dn = ls.filter(l => ST.isDone(l.id)).length;
-      return { c, ci, ls, a, b, dn, now: t >= a && t <= b };
+      return { c, ci, ls, a, b, dn, now: !!a && t >= a && t <= b };
     });
     const cur = chs.find(x => x.now) || chs.find(x => x.dn < x.ls.length) || chs[0];
     main.innerHTML = `<nav class="crumb"><a href="#/lo-trinh">Lộ trình</a></nav>
       <header class="thead" style="--c:${T.color}">${badge(id, null, 'big')}<div><h1>${T.goal}</h1><p>${T.target}</p></div></header>
-      <div class="tsum" style="--c:${T.color}"><div><small>Ngày thi</small><b>${D.dmy(ex)}</b><span>${left(ex)}</span></div><div><small>Đã làm xong</small><b>${n}/${T.count} bài</b><span class="meter" role="img" aria-label="${n} trên ${T.count} bài"><i style="width:${n / T.count * 100}%"></i></span></div>${nx ? `<div class="grow"><small>Bài tiếp theo</small><b>${nx.t}</b><a class="btn" href="${href(nx)}">${cta(nx)}</a></div>` : ''}</div>
+      <div class="tsum" style="--c:${T.color}"><div><small>Ngày thi</small><b>${D.dmy(ex)}</b><span>${left(ex)}</span></div><div><small>Đã làm xong</small><b>${n}/${total(id)} ${unit(id)}</b><span class="meter" role="img" aria-label="${n} trên ${total(id)} ${unit(id)}"><i style="width:${n / total(id) * 100}%"></i></span></div>${nx ? `<div class="grow"><small>Bài tiếp theo</small><b>${nx.t}</b><a class="btn" href="${href(nx)}">${cta(nx)}</a></div>` : ''}</div>
       <p class="muted">${ex === T.exam ? T.examNote : 'Ngày thi do bạn tự đặt trong Cài đặt.'}</p>
+      ${T.ref ? setBox(id) : ''}
       ${T.plan ? planBox(id) : ''}
       ${T.odds ? `<section class="card odds"><h2>Học theo lộ trình này thì đỗ được không?</h2><p>${T.odds.p}</p><div class="scroll"><table><thead><tr><th scope="col">Bạn đang ở mức</th><th scope="col">Chỉ học trên trang</th><th scope="col">Làm đủ cả phần bên dưới</th></tr></thead><tbody>${T.odds.r.map(([a, b, c]) => `<tr><th scope="row">${a}</th><td>${b}</td><td>${c}</td></tr>`).join('')}</tbody></table></div><h3>Việc quyết định kết quả</h3><ul class="dots">${T.odds.d.map(x => `<li>${x}</li>`).join('')}</ul><p class="muted">Các mức này là nhận định riêng khi rà soát khóa học ngày 30/12/2026, không phải thống kê từ người học thật. Không khóa học nào bảo đảm chắc chắn đỗ.</p></section>` : ''}
       ${coverBox(T)}
       ${readyBox(id)}
       ${T.rhythm ? `<section><h2>Nhịp trong tuần</h2><ol class="rhythm" style="--c:${T.color}">${T.rhythm.map(([d, x]) => `<li><small>${d}</small><b>${x}</b></li>`).join('')}</ol></section>` : ''}
       <section><h2>Các chặng và điều kiện qua chặng</h2><div class="phs">${T.phases.map((p, i) => `<article class="card phc" style="--c:${T.color}"><p class="ph-d">Chặng ${i + 1} · ${D.dm(p.from)} – ${D.dm(p.to)}</p><h3>${p.n}</h3><p>${p.goal}</p><ul class="gates">${p.gates.map(g => gateLine(id, i, g)).join('')}</ul></article>`).join('')}</div><p class="muted">Tỷ lệ chỉ tính câu của đúng chặng đó, ở lần trả lời đầu tiên. Làm lại đến khi thuộc không làm tăng con số này.</p></section>
+      ${T.ref ? '' : setBox(id)}
       ${T.plan ? '' : mockBox(id)}
-      <section><h2>Bài học theo ${T.weekly ? 'tuần' : 'chủ đề'}</h2><p class="acts"><a class="btn ghost" href="#/so-tay/${id}">Đọc sổ tay tóm tắt ý chính</a></p><div class="line" style="--c:${T.color}">${chs.map(x => `<details class="chap ${x.dn === x.ls.length ? 'full' : ''}" ${x === cur ? 'open' : ''}><summary><i class="dot"></i><span><b>${T.weekly ? `Tuần ${x.ci + 1}: ` : ''}${x.c.t}</b><small>${D.dm(x.a)} – ${D.dm(x.b)} · ${x.dn}/${x.ls.length} bài${x.now ? ' · đang ở đây' : ''}</small></span></summary><ul class="lrows">${x.ls.map(row).join('')}</ul></details>`).join('')}<p class="endst"><i class="dot sq"></i><b>Thi ${D.dmy(ex)}</b></p></div></section>
+      <section><h2>${T.ref ? 'Bài giảng để tra khi làm sai' : `Bài học theo ${T.weekly ? 'tuần' : 'chủ đề'}`}</h2>${T.ref ? `<p class="muted">${T.ref}</p>` : ''}<p class="acts"><a class="btn ghost" href="#/so-tay/${id}">Đọc sổ tay tóm tắt ý chính</a></p><div class="line" style="--c:${T.color}">${chs.map(x => `<details class="chap ${x.dn === x.ls.length ? 'full' : ''}" ${x === cur ? 'open' : ''}><summary><i class="dot"></i><span><b>${T.weekly ? `Tuần ${x.ci + 1}: ` : ''}${x.c.t}</b><small>${x.a ? `${D.dm(x.a)} – ${D.dm(x.b)} · ` : ''}${x.dn}/${x.ls.length} bài${x.now ? ' · đang ở đây' : ''}</small></span></summary><ul class="lrows">${x.ls.map(row).join('')}</ul></details>`).join('')}<p class="endst"><i class="dot sq"></i><b>Thi ${D.dmy(ex)}</b></p></div></section>
       <div class="cols"><section class="card"><h2>Việc cần làm ngoài bài học</h2><ul class="todos">${T.todos.filter(x => !(T.plan || []).includes(x.id)).map(x => todoItem({ ...x, tr: id })).join('')}</ul></section>
       <section class="card"><h2>Kỳ thi gồm những gì</h2><dl class="facts">${T.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></section></div>
       <section class="src"><h2>Nguồn và lưu ý</h2><p>${T.note}</p><ul>${T.sources.map(([a, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${a}</a></li>`).join('')}</ul></section>`;
     wireReady(id); wirePlan(id);
+  }
+
+  /* ---------- Bộ luyện thêm ---------- */
+  function setBox(id) {
+    const T = TRACKS[id], ls = ST.SETS[id].filter(l => l.ready); if (!ls.length) return '';
+    const n = ls.reduce((a, l) => a + l.q.length, 0), gs = [...new Set(ls.map(l => l.set.g || ''))];
+    return `<section id="sets"><div class="sh"><h2>${T.setsName} (${n} câu)</h2><p>${T.setsNote}</p></div>${gs.map(g => `${g ? `<h3>${g}</h3>` : ''}<ul class="lrows">${ls.filter(l => (l.set.g || '') === g).map(row).join('')}</ul>`).join('')}</section>`;
   }
 
   /* ---------- Đề thi thử ---------- */
@@ -217,7 +227,7 @@
     main.innerHTML = wait;
     await Promise.all([...new Set(ORDER[id].map(l => l.f))].map(f => QZ.load(ORDER[id].find(l => l.f === f).id)));
     if (location.hash !== `#/so-tay/${id}`) return;
-    let k = 0, nx = ST.nextOf(id);
+    let k = 0, nx = ORDER[id].find(l => !ST.isDone(l.id));
     main.innerHTML = `<nav class="crumb"><a href="#/so-tay">Sổ tay</a><a href="#/lo-trinh/${id}">${T.name}</a></nav><header class="ph"><h1>Sổ tay ${T.name}</h1><p>Bấm vào tên bài để mở phần giảng kỹ và câu hỏi.</p></header>
       <div class="digest" style="--c:${T.color}">${T.chapters.map((c, ci) => { const ls = ORDER[id].slice(k, k += c.n), on = nx ? ls.includes(nx) : !ci; return `<details class="card" ${on ? 'open' : ''}><summary>${T.weekly ? `Tuần ${ci + 1}: ` : ''}${c.t}</summary>${ls.map(l => { const s = QZ.more(l.id).s; return s ? `<section><h3><a href="${href(l)}">${l.t}</a></h3><ul>${s.map(x => `<li>${x}</li>`).join('')}</ul></section>` : ''; }).join('')}</details>`; }).join('')}</div>`;
   }
@@ -250,7 +260,7 @@
   /* ---------- Ôn tập ---------- */
   function review() {
     const due = ST.dueCards(), total = Object.keys(ST.s.cards).length, wrong = ST.wrongList(), now = wrong.filter(q => ST.s.ans[q].d <= D.today());
-    const has = id => Object.keys(TAGS).filter(t => TAGS[t].t === id && ORDER[id].some(l => l.q.includes(t) && (ST.isDone(l.id) || ST.dateOf(l.id) <= D.today())));
+    const has = id => Object.keys(TAGS).filter(t => TAGS[t].t === id && (ORDER[id].some(l => l.q.includes(t) && (ST.isDone(l.id) || (ST.dateOf(l.id) || '9') <= D.today())) || ST.SETS[id].some(l => l.q.includes(t) && ST.isDone(l.id))));
     main.innerHTML = `<header class="ph"><h1>Ôn tập</h1><p>Câu sai quay lại sau 1, 3 rồi 7 ngày. Đúng ba lần liền thì ra khỏi sổ.</p><p class="acts"><a class="btn ghost" href="#/so-tay">Mở sổ tay tóm tắt</a></p></header>
       <div class="cols"><section class="card"><h2>Thẻ nhớ</h2><p>${total ? `${due.length} thẻ đến hạn trong tổng số ${total} thẻ.` : 'Làm xong một bài có từ mới, thẻ của bài đó sẽ vào đây từ hôm sau.'}</p>${due.length ? '<a class="btn" href="#/the">Ôn thẻ</a>' : ''}</section>
       <section class="card"><h2>Sổ câu sai</h2><p>${wrong.length ? `${wrong.length} câu trong sổ, ${now.length} câu đến hạn làm lại.` : 'Chưa có câu sai nào được ghi.'}</p>${wrong.length ? '<a class="btn" href="#/luyen/sai">Làm lại câu sai</a>' : ''}</section></div>
@@ -308,7 +318,7 @@
     main.innerHTML = `<header class="ph"><h1>Tiến độ</h1><p>Chỉ tính từ câu bạn đã trả lời. Dạng nào dưới 5 câu thì chưa kết luận.</p></header>
       <div class="tiles"><div class="card"><small>7 ngày qua</small><b>${w1.n} câu</b><span>${w1.n ? `đúng ${w1.p}%` : 'chưa làm câu nào'}</span></div><div class="card"><small>7 ngày trước đó</small><b>${w0.n} câu</b><span>${w0.n ? `đúng ${w0.p}%` : 'không có dữ liệu'}</span></div><div class="card"><small>Từ đầu đến nay</small><b>${tot.n} câu</b><span>${days} ngày có học</span></div></div>
       ${TIDS.map(id => { const T = TRACKS[id], n = doneCount(id), gs = [...new Set(all.filter(x => TAGS[x].t === id).map(x => TAGS[x].g))];
-        return `<section class="card prog" style="--c:${T.color}"><header>${badge(id)}<h2>${T.name}</h2><span>${n}/${T.count} bài</span></header>${gs.map(g => { const ts = all.filter(x => TAGS[x].t === id && TAGS[x].g === g), a = ST.recent(ts); return `<details><summary><span>${g}</span>${bar(a)}</summary><ul class="bars">${ts.map(x => `<li><span title="${TAGS[x].d}">${TAGS[x].n}</span>${bar(ST.recent([x]))}</li>`).join('')}</ul></details>`; }).join('')}</section>`; }).join('')}
+        return `<section class="card prog" style="--c:${T.color}"><header>${badge(id)}<h2>${T.name}</h2><span>${n}/${total(id)} ${unit(id)}</span></header>${gs.map(g => { const ts = all.filter(x => TAGS[x].t === id && TAGS[x].g === g), a = ST.recent(ts); return `<details><summary><span>${g}</span>${bar(a)}</summary><ul class="bars">${ts.map(x => `<li><span title="${TAGS[x].d}">${TAGS[x].n}</span>${bar(ST.recent([x]))}</li>`).join('')}</ul></details>`; }).join('')}</section>`; }).join('')}
       <section class="card"><h2>Sao lưu</h2><p>Tiến độ chỉ lưu trong trình duyệt của máy này. Muốn học tiếp ở máy khác, tải file ở đây rồi nhập ở máy kia trong Cài đặt.</p><p class="acts"><button class="btn" type="button" id="exp">Tải file sao lưu</button><a class="btn ghost" href="#/cai-dat">Mở Cài đặt</a></p></section>`;
     $('#exp').onclick = saveFile;
   }
@@ -353,14 +363,14 @@
   /* ---------- Bài học ---------- */
   async function lesson(id) {
     const l = LES[id]; if (!l) return notFound();
-    const T = TRACKS[l.tr], d = ST.dateOf(id), prev = l.mock ? null : ORDER[l.tr][l.i - 1], next = l.mock ? null : ORDER[l.tr][l.i + 1];
-    const sign = `<header class="sign" style="--c:${T.color}">${badge(l.tr, code(l), 'big')}<h1>${l.t}</h1><p>${T.name} · ${kindOf(l)} · ${D.name(d)} ${D.dm(d)} · khoảng ${l.m} phút</p><nav aria-label="Bài liền kề" ${l.mock ? 'class="bare"' : ''}>${prev ? `<a href="${href(prev)}"><span>←</span><small>${prev.t}</small></a>` : '<span></span>'}${next ? `<a href="${href(next)}"><small>${next.t}</small><span>→</span></a>` : '<span></span>'}</nav></header>`;
+    const T = TRACKS[l.tr], d = ST.dateOf(id), mates = l.mock ? [] : l.set ? ST.SETS[l.tr] : ORDER[l.tr], prev = mates[l.i - 1], next = mates[l.i + 1];
+    const sign = `<header class="sign" style="--c:${T.color}">${badge(l.tr, code(l), 'big')}<h1>${l.t}</h1><p>${T.name} · ${kindOf(l)}${d ? ` · ${D.name(d)} ${D.dm(d)}` : ''} · khoảng ${l.m} phút</p><nav aria-label="Bài liền kề" ${l.mock ? 'class="bare"' : ''}>${prev ? `<a href="${href(prev)}"><span>←</span><small>${prev.t}</small></a>` : '<span></span>'}${next ? `<a href="${href(next)}"><small>${next.t}</small><span>→</span></a>` : '<span></span>'}</nav></header>`;
     main.innerHTML = `<nav class="crumb"><a href="#/lo-trinh">Lộ trình</a><a href="#/lo-trinh/${l.tr}">${T.name}</a></nav>${sign}<div id="body">${wait}</div>`;
     let C; try { C = await QZ.load(id); } catch (e) { $('#body').innerHTML = l.ready ? fail(e) : '<p class="card muted">Nội dung bài này đang được soạn.</p>'; return; }
     if (location.hash !== `#/bai/${id}`) return;
 
     const E = ST.s.les[id] || (ST.s.les[id] = {}); E.a = E.a || {};
-    const test = l.mode === 'test', own = QZ.build(id, C), rvN = C.rv != null ? C.rv : l.mode === 'lesson' ? (l.tr === 'n1' ? 3 : 2) : 0;
+    const test = l.mode === 'test', own = QZ.build(id, C), rvN = l.set ? 0 : C.rv != null ? C.rv : l.mode === 'lesson' ? (l.tr === 'n1' ? 3 : 2) : 0;
     if (!E.rv || (!E.f && !Object.keys(E.a).length)) {           // chọn câu ôn một lần rồi giữ nguyên
       E.rv = l.mode === 'lesson' ? ST.pick({ tr: l.tr, n: rvN, before: l.i, seen: true, seed: id })
         : ST.pick({ tr: l.tr, n: (C.pick || 0), before: l.i, week: l, seed: id });
@@ -378,7 +388,7 @@
       ${mixed && l.mode === 'review' ? weekReport(l) : ''}
       ${hold ? `<section class="card" id="go"><h2>Sẵn sàng?</h2><p>${items.length} câu${C.lim ? `, gợi ý ${C.lim} phút` : ''}. Đồng hồ chỉ chạy sau khi bạn bấm Bắt đầu.</p><p class="acts"><button class="btn" type="button">Bắt đầu làm bài</button></p></section>` : ''}
       ${items.length ? `<section id="qsec" ${hold ? 'hidden' : ''}><h2>${test ? 'Đề luyện' : l.mode === 'review' ? 'Kiểm tra' : 'Câu hỏi luyện tập'}</h2>${test && !E.f ? `<p class="muted">${items.length} câu${C.lim ? `, gợi ý ${C.lim} phút` : ''}. Đáp án và giải thích hiện sau khi nộp bài.</p>` : ''}<div id="qs"></div></section>` : '<p class="card muted">Bài này lấy câu hỏi từ các bài bạn đã học. Hãy làm ít nhất một bài trước đó rồi quay lại.</p>'}
-      ${!mixed && l.i > 0 ? `<section><h2>Ôn lại kiến thức cũ</h2>${extra.length ? '<div id="rv"></div>' : '<p class="muted">Chưa có câu cũ nào đến lúc ôn. Phần này lấy từ những câu bạn đã trả lời ở các ngày trước.</p>'}</section>` : ''}
+      ${!mixed && !l.set && l.i > 0 ? `<section><h2>Ôn lại kiến thức cũ</h2>${extra.length ? '<div id="rv"></div>' : '<p class="muted">Chưa có câu cũ nào đến lúc ôn. Phần này lấy từ những câu bạn đã trả lời ở các ngày trước.</p>'}</section>` : ''}
       <div id="res"></div>
       ${late ? `<div id="after">${test || !QZ.more(id).x || E.f ? '' : '<p class="muted">Phần Giảng kỹ và Ý chính của bài này hiện ra khi bạn trả lời hết câu hỏi, để không lộ đáp án.</p>'}</div>` : ''}
       ${test && items.length && !E.f ? `<div class="subbar" ${hold ? 'hidden' : ''}><span id="clock"></span><span id="leftn"></span><button class="btn" type="button" id="submit">Nộp bài</button></div>` : ''}`;
@@ -400,7 +410,7 @@
       stopClock(); const sb = $('.subbar'); if (sb) sb.remove();
       const low = Object.entries(byTag).filter(([, v]) => v[1] < v[0]).sort((a, b) => a[1][1] / a[1][0] - b[1][1] / b[1][0]).slice(0, 3);
       const p = E.n ? E.k / E.n : 1, nx = ST.on(D.today()).find(x => x.id !== id && !ST.isDone(x.id) && x.ready) || (next && next.ready ? next : null);
-      $('#res').innerHTML = `<section class="card result" style="--c:${T.color}"><h2>${E.n ? `Đúng ${E.k}/${E.n} câu` : 'Đã xong bài'}</h2><p>${!E.n ? '' : p >= 0.8 ? 'Nắm khá chắc phần này.' : p >= 0.6 ? 'Đã hiểu phần chính. Đọc lại giải thích của các câu sai trước khi sang bài sau.' : 'Nên xem lại phần kiến thức rồi làm lại bài vào ngày mai.'}${low.length ? ` Câu sai rơi vào: ${low.map(([t]) => TAGS[t].n).join(', ')}.` : ''}${E.n && E.k < E.n ? ' Những câu này đã vào sổ câu sai và sẽ quay lại sau 1 ngày.' : ''}${l.c ? ` ${l.c} thẻ nhớ của bài sẽ đến hạn từ ngày mai.` : ''}</p>${l.mock && E.n ? mockReport(l, C, E, byTag) : ''}${E.h && E.h.length > 1 ? `<p class="muted">Các lần làm: ${E.h.slice(-5).map(([a, b, c]) => `${D.dm(a)}: ${b}/${c}`).join(' · ')}</p>` : ''}<p class="acts">${nx ? `<a class="btn" href="${href(nx)}">Tiếp: ${nx.t}</a>` : '<a class="btn" href="#/">Về hôm nay</a>'}<button class="btn ghost" type="button" id="redo">Làm lại bài</button></p></section>`;
+      $('#res').innerHTML = `<section class="card result" style="--c:${T.color}"><h2>${E.n ? `Đúng ${E.k}/${E.n} câu` : 'Đã xong bài'}</h2><p>${!E.n ? '' : p >= 0.8 ? 'Nắm khá chắc phần này.' : p >= 0.6 ? 'Đã hiểu phần chính. Đọc lại giải thích của các câu sai trước khi sang bài sau.' : 'Nên xem lại phần kiến thức rồi làm lại bài vào ngày mai.'}${low.length ? ` Câu sai rơi vào: ${low.map(([t]) => TAGS[t].n).join(', ')}.` : ''}${E.n && E.k < E.n ? ' Những câu này đã vào sổ câu sai và sẽ quay lại sau 1 ngày.' : ''}${l.c ? ` ${l.c} thẻ nhớ của bài sẽ đến hạn từ ngày mai.` : ''}</p>${l.mock && E.n ? mockReport(l, C, E, byTag) : ''}${l.set && l.set.xem && p < 0.85 ? `<p>Đọc lại trước khi làm bộ sau: ${l.set.xem.map(x => `<a href="${href(LES[x])}">${LES[x].t}</a>`).join(', ')}.</p>` : ''}${E.h && E.h.length > 1 ? `<p class="muted">Các lần làm: ${E.h.slice(-5).map(([a, b, c]) => `${D.dm(a)}: ${b}/${c}`).join(' · ')}</p>` : ''}<p class="acts">${nx ? `<a class="btn" href="${href(nx)}">Tiếp: ${nx.t}</a>` : '<a class="btn" href="#/">Về hôm nay</a>'}<button class="btn ghost" type="button" id="redo">Làm lại bài</button></p></section>`;
       $('#redo').onclick = () => { E.a = {}; delete E.f; delete E.k; delete E.n; delete E.rv; delete E.ms; ST.save(); scrollTo(0, 0); lesson(id); };
       if (late) $('#after').innerHTML = QZ.sumBox(id) + QZ.deepBox(id);          // đề và bài có đoạn văn, bài nghe: hiện sau khi làm xong
       if (fresh) $('#res').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });

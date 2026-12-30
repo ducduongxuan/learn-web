@@ -126,7 +126,7 @@
       let ctx = '';
       if (it.g && it.g.key !== last) {
         const g = it.g, lg = it.T.lang;
-        ctx = `<div class="ctx" data-g="${g.key}">${g.h ? `<p class="ctx-h">${g.h}</p>` : ''}${g.p ? `<div class="passage" lang="${lg.slice(0, 2)}">${paras(g.p)}</div>` : ''}${g.s ? player('g:' + g.key, true) + '<div class="tr" hidden></div>' : ''}${g.v ? '<div class="vi" hidden></div>' : ''}</div>`;
+        ctx = `<div class="ctx" data-g="${g.key}">${g.h ? `<p class="ctx-h">${g.h}</p>` : ''}${g.p ? `<div class="passage" lang="${lg.slice(0, 2)}">${paras(g.p)}</div>` : ''}${g.s ? player('g:' + g.key, true) + '<div class="tr" hidden></div>' : ''}${g.v || g.w ? '<div class="vi" hidden></div>' : ''}</div>`;
       }
       last = it.g ? it.g.key : null; n++;
       const tg = TAGS[it.tag] || {};
@@ -169,7 +169,7 @@
       } else if (it.multi && o.mode === 'learn') fb.innerHTML = `<button type="button" class="btn" data-act="check" ${(it.all ? s.length : s.length === it.c.length) ? '' : 'disabled'}>Kiểm tra</button>`;
       else fb.innerHTML = '';
       if (d && it.g && it.g.s) { const box = root.querySelector(`[data-g="${it.g.key}"] .tr`); if (box && box.hidden && items.filter(x => x.g && x.g.key === it.g.key).every(done)) { box.hidden = false; box.innerHTML = transcript(script(it.g.s), it.T.lang); } }
-      if (d && it.g && it.g.v) { const box = root.querySelector(`[data-g="${it.g.key}"] .vi`); if (box && box.hidden && items.filter(x => x.g && x.g.key === it.g.key).every(done)) { box.hidden = false; box.innerHTML = `<details><summary>Bản dịch tiếng Việt</summary>${script(it.g.v).map(([a, t]) => `<p>${it.g.s && a !== 'N' ? `<b>${{ F: 'Nữ', M: 'Nam' }[a[0]] || ''}${a[1] ? ' ' + a[1] : ''}:</b> ` : ''}${t}</p>`).join('')}</details>`; } }
+      if (d && it.g && (it.g.v || it.g.w)) { const box = root.querySelector(`[data-g="${it.g.key}"] .vi`); if (box && box.hidden && items.filter(x => x.g && x.g.key === it.g.key).every(done)) { box.hidden = false; box.innerHTML = (it.g.v ? `<details><summary>Bản dịch tiếng Việt</summary>${script(it.g.v).map(([a, t]) => `<p>${it.g.s && a !== 'N' ? `<b>${{ F: 'Nữ', M: 'Nam' }[a[0]] || ''}${a[1] ? ' ' + a[1] : ''}:</b> ` : ''}${t}</p>`).join('')}</details>` : '') + (it.g.w ? `<details><summary>Từ khó trong bài (${it.g.w.length})</summary><ul class="gl">${it.g.w.map(([w, y, m]) => `<li><b lang="${it.T.lang.slice(0, 2)}">${w}</b>${y ? ` <span lang="${it.T.lang.slice(0, 2)}">${y}</span>` : ''} ${m}</li>`).join('')}</ul></details>` : ''); } }
     }
     items.forEach(draw);
 

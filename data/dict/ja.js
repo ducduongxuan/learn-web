@@ -5755,7 +5755,232 @@ W('ja', { e: `把握|はあく|nắm rõ, nắm bắt|bả ác|N1
 ウェブサイト|ウェブサイト|trang web||N3
 キム|キム|Kim (họ người Hàn Quốc)||N5
 土日|どにち|thứ Bảy và Chủ nhật; cuối tuần|thổ nhật|N4
-中国|ちゅうごく|Trung Quốc|trung quốc|N5`, s: `読み|読む
+中国|ちゅうごく|Trung Quốc|trung quốc|N5
+きまりが悪い|きまりがわるい|ngượng, khó xử||
+補強|ほきょう|gia cố|bổ cường|
+巻き戻す|まきもどす|tua lại, quay ngược||
+愛着|あいちゃく|sự gắn bó|ái trước|
+見越す|みこす|tính trước, dự liệu||
+手掛かり|てがかり|manh mối||
+出番|でばん|lượt ra sân, lúc được dùng|xuất phiên|
+異を唱える|いをとなえる|phản đối||
+仲間内|なかまうち|trong giới, trong nhóm với nhau||
+決着がつく|けっちゃくがつく|ngã ngũ||
+決着|けっちゃく|sự ngã ngũ, kết quả cuối cùng|quyết trước|
+縮尺|しゅくしゃく|tỷ lệ bản đồ|súc xích|
+隅々|すみずみ|mọi ngóc ngách||
+腑に落ちる|ふにおちる|thấy thông, chấp nhận được||
+簡略化|かんりゃくか|giản lược|giản lược hóa|
+自治体|じちたい|chính quyền địa phương|tự trị thể|
+一時金|いちじきん|khoản trả một lần|nhất thời kim|
+背中を押す|せなかをおす|động viên, thúc đẩy||
+奪い合う|うばいあう|giành giật nhau||
+後押し|あとおし|ủng hộ, hậu thuẫn||
+おのずと|おのずと|tự khắc||
+駆け出し|かけだし|người mới vào nghề||
+習性|しゅうせい|tập tính|tập tính|
+抵抗|ていこう|sức cản, sự kháng cự|để kháng|
+判で押したように|はんでおしたように|như đóng dấu, y hệt nhau||
+徹底|てってい|triệt để|triệt để|
+暗黙の了解|あんもくのりょうかい|thỏa thuận ngầm||
+案内人|あんないにん|người dẫn đường|án nội nhân|
+引っ込める|ひっこめる|rút lại, giấu đi||
+宛てる|あてる|gửi cho||
+乗り継ぐ|のりつぐ|nối chuyến||
+手持ち無沙汰|てもちぶさた|không có gì để làm||
+褪せる|あせる|phai màu||
+花壇|かだん|bồn hoa|hoa đàn|
+くたびれ果てる|くたびれはてる|mệt lử||
+災難|さいなん|tai nạn, vận rủi|tai nạn|
+貸し出す|かしだす|cho mượn||
+貸本屋|かしほんや|tiệm cho thuê sách||
+際限なく|さいげんなく|vô hạn||
+福祉施設|ふくししせつ|cơ sở phúc lợi|phúc chỉ thi thiết|
+いずれ|いずれ|sớm muộn||
+片が付く|かたがつく|xong chuyện, được giải quyết||
+後腐れ|あとぐされ|dây dưa về sau||
+木陰|こかげ|bóng cây||
+居心地|いごこち|cảm giác khi ở một nơi||
+重苦しい|おもくるしい|nặng nề||
+説明がつく|せつめいがつく|giải thích được||
+分布|ぶんぷ|phân bố|phân bố|
+口数|くちかず|số lời nói||
+鍬|くわ|cái cuốc||
+畝|うね|luống đất||
+黙々と|もくもくと|lặng lẽ, cặm cụi||
+見よう見まね|みようみまね|bắt chước theo||
+苗|なえ|cây giống|miêu|
+言葉を継ぐ|ことばをつぐ|nói tiếp lời||
+図らずも|はからずも|ngoài ý muốn, tình cờ||
+言い分|いいぶん|lý lẽ của mình||
+的を外れる|まとをはずれる|trật mục tiêu, lạc đề||
+的外れ|まとはずれ|lạc đề, không trúng||
+蒸し返す|むしかえす|lật lại chuyện đã xong||
+渋々|しぶしぶ|miễn cưỡng||
+手数料|てすうりょう|phí dịch vụ|thủ số liệu|
+土台|どだい|nền móng|thổ đài|
+突き当たる|つきあたる|đâm vào, chạm phải||
+盾に取る|たてにとる|lấy làm lá chắn||
+忍耐|にんたい|sự kiên nhẫn|nhẫn nại|
+うなずける|うなずける|có thể đồng tình||
+手放しで|てばなしで|vô điều kiện, không dè dặt||
+手当て|てあて|biện pháp bù đắp||
+手を広げる|てをひろげる|ôm thêm nhiều việc||
+目を配る|めをくばる|để mắt tới||
+決まり文句|きまりもんく|câu sáo||
+心もとない|こころもとない|chông chênh, không yên tâm||
+探しあぐねる|さがしあぐねる|tìm mãi không ra||
+行きつ戻りつ|ゆきつもどりつ|đi tới đi lui||
+見破る|みやぶる|nhìn thấu, phát hiện||
+ほかならぬ|ほかならぬ|không ai khác chính là||
+あいにく|あいにく|không may||
+個室|こしつ|phòng riêng|cá thất|
+並べ替える|ならべかえる|xếp lại||
+教訓|きょうくん|bài học răn dạy|giáo huấn|
+仕掛け|しかけ|cơ cấu, mẹo sắp đặt||
+主役|しゅやく|nhân vật chính|chủ dịch|
+見せたがる|みせたがる|muốn khoe, muốn cho xem||
+現実的|げんじつてき|thực tế|hiện thực đích|
+籠|かご|cái giỏ|lung|
+心がけ|こころがけ|ý thức, sự lưu tâm||
+意志|いし|ý chí|ý chí|
+空き家|あきや|nhà bỏ trống||
+見回り|みまわり|đi xem xét, tuần tra||
+取り壊す|とりこわす|phá dỡ||
+手ごろ|てごろ|vừa phải, vừa tầm||
+水筒|すいとう|bình nước|thủy đồng|
+試作品|しさくひん|mẫu thử|thí tác phẩm|
+ぎりぎり|ぎりぎり|sát nút||
+部署|ぶしょ|phòng ban|bộ thự|
+書斎|しょさい|phòng làm việc, phòng viết|thư trai|
+出勤|しゅっきん|đi làm|xuất cần|
+胃|い|dạ dày|vị|
+善意|ぜんい|lòng tốt|thiện ý|
+夢中|むちゅう|mải mê|mộng trung|
+親子連れ|おやこづれ|gia đình có con nhỏ đi cùng||
+遠慮いただく|えんりょいただく|xin vui lòng không||
+打ち合わせる|うちあわせる|bàn trước||
+箱詰め|はこづめ|đóng thùng||
+裏表紙|うらびょうし|bìa sau||
+口をそろえる|くちをそろえる|đồng thanh nói||
+獣医|じゅうい|bác sĩ thú y|thú y|
+恥ずかしながら|はずかしながら|nói ra xấu hổ||
+手放せない|てばなせない|không rời ra được||
+家計簿|かけいぼ|sổ chi tiêu|gia kế bạ|
+朗読|ろうどく|đọc diễn cảm|lãng độc|
+伸び放題|のびほうだい|mọc um tùm||
+内訳|うちわけ|cơ cấu, chi tiết từng phần||
+版|はん|bản in, ấn bản|bản|
+駐輪場|ちゅうりんじょう|bãi gửi xe đạp|trú luân trường|
+回り道|まわりみち|đường vòng||
+倉庫|そうこ|nhà kho|thương khố|
+決め手|きめて|yếu tố quyết định||
+憧れ|あこがれ|sự ao ước||
+図面|ずめん|bản vẽ|đồ diện|
+保育園|ほいくえん|nhà trẻ|bảo dục viên|
+日帰り|ひがえり|đi về trong ngày||
+庭園|ていえん|vườn cảnh|đình viên|
+果物狩り|くだものがり|hái trái cây||
+土産話|みやげばなし|chuyện kể sau chuyến đi||
+預ける|あずける|gửi, giao giữ||
+太さ|ふとさ|độ dày, độ to||
+濡れる|ぬれる|bị ướt||
+畳む|たたむ|gấp lại||
+何もかも|なにもかも|tất cả mọi thứ||
+唯一|ゆいいつ|duy nhất|duy nhất|
+強度|きょうど|độ bền|cường độ|
+演説|えんぜつ|bài diễn thuyết|diễn thuyết|
+遠ざける|とおざける|đẩy ra xa, tránh||
+具体的|ぐたいてき|cụ thể|cụ thể đích|
+減少|げんしょう|giảm|giảm thiểu|
+都会|とかい|thành phố lớn|đô hội|
+補助|ほじょ|hỗ trợ, trợ cấp|bổ trợ|
+有効|ゆうこう|có hiệu quả|hữu hiệu|
+増額|ぞうがく|tăng số tiền|tăng ngạch|
+金銭的|きんせんてき|về mặt tiền bạc|kim tiền đích|
+競争|きょうそう|cạnh tranh|cạnh tranh|
+翻訳|ほんやく|biên dịch|phiên dịch|
+透明|とうめい|trong suốt|thấu minh|
+短編|たんぺん|truyện ngắn|đoản thiên|
+原文|げんぶん|nguyên văn|nguyên văn|
+片仮名|かたかな|chữ katakana||
+編集者|へんしゅうしゃ|biên tập viên|biên tập giả|
+引っかかる|ひっかかる|vướng, thấy gợn||
+存在|そんざい|sự tồn tại|tồn tại|
+個性|こせい|cá tính|cá tính|
+未熟|みじゅく|non nớt, chưa thạo|vị thục|
+箇所|かしょ|chỗ, điểm|cá sở|
+組織|そしき|tổ chức|tổ chức|
+報告書|ほうこくしょ|bản báo cáo|báo cáo thư|
+承認|しょうにん|phê duyệt|thừa nhận|
+作業員|さぎょういん|công nhân thao tác|tác nghiệp viên|
+不注意|ふちゅうい|bất cẩn|bất chú ý|
+各駅停車|かくえきていしゃ|tàu dừng mọi ga|các dịch đình xa|
+電波|でんぱ|sóng (điện thoại)|điện ba|
+煙る|けむる|mờ khói, mờ sương||
+田|た|ruộng|điền|
+停留所|ていりゅうじょ|trạm dừng|đình lưu sở|
+模様|もよう|hoa văn, tình hình|mô dạng|
+停車|ていしゃ|dừng tàu xe|đình xa|
+提げる|さげる|xách||
+当たり前|あたりまえ|đương nhiên||
+挟まる|はさまる|bị kẹp giữa||
+縮める|ちぢめる|rút ngắn||
+時折|ときおり|thỉnh thoảng||
+諦める|あきらめる|từ bỏ||
+意識|いしき|ý thức|ý thức|
+公共|こうきょう|công cộng|công cộng|
+専門書|せんもんしょ|sách chuyên ngành|chuyên môn thư|
+有利|ゆうり|có lợi|hữu lợi|
+単なる|たんなる|chỉ đơn thuần là||
+快適|かいてき|dễ chịu, thoải mái|khoái thích|
+不信感|ふしんかん|cảm giác không tin tưởng|bất tín cảm|
+投票|とうひょう|bỏ phiếu|đầu phiếu|
+耕す|たがやす|cày xới||
+芋|いも|khoai||
+録音|ろくおん|ghi âm|lục âm|
+勝る|まさる|hơn, vượt||
+積極的|せっきょくてき|tích cực, chủ động|tích cực đích|
+過程|かてい|quá trình|quá trình|
+積み重ねる|つみかさねる|tích lũy||
+対抗|たいこう|đối đầu|đối kháng|
+理想|りそう|lý tưởng|lý tưởng|
+追い求める|おいもとめる|theo đuổi||
+辛抱強い|しんぼうづよい|kiên nhẫn||
+対等|たいとう|ngang hàng|đối đẳng|
+強み|つよみ|thế mạnh||
+教員|きょういん|giáo viên|giáo viên|
+学力|がくりょく|học lực|học lực|
+新入生|しんにゅうせい|học sinh mới|tân nhập sinh|
+無意味|むいみ|vô nghĩa|vô ý vị|
+挨拶状|あいさつじょう|thư chào hỏi|ai tạt trạng|
+論じる|ろんじる|bàn luận||
+作文|さくぶん|bài văn|tác văn|
+個性的|こせいてき|có cá tính|cá tính đích|
+片付け|かたづけ|dọn dẹp||
+講師|こうし|giảng viên|giảng sư|
+参加費|さんかひ|phí tham gia|tham gia phí|
+助言|じょげん|lời khuyên|trợ ngôn|
+瓶|びん|lọ, chai|bình|
+冷凍|れいとう|đông lạnh|lãnh đống|
+豆腐|とうふ|đậu phụ|đậu hủ|
+活用|かつよう|tận dụng|hoạt dụng|
+工事費|こうじひ|chi phí thi công|công sự phí|
+有料|ゆうりょう|mất phí|hữu liệu|
+診察室|しんさつしつ|phòng khám|chẩn sát thất|
+材料費|ざいりょうひ|chi phí nguyên liệu|tài liệu phí|
+団体|だんたい|đoàn thể, tổ chức|đoàn thể|
+身近|みぢか|gần gũi, quanh mình||
+宅配|たくはい|giao hàng tận nhà|trạch phối|
+風邪|かぜ|cảm lạnh|phong tà|
+旅館|りょかん|lữ quán kiểu Nhật|lữ quán|
+分担|ぶんたん|chia nhau việc|phân đảm|
+小麦|こむぎ|lúa mì|tiểu mạch|
+目的地|もくてきち|điểm đến|mục đích địa|
+詩|し|thơ|thi|
+最終回|さいしゅうかい|buổi cuối|tối chung hồi|
+説明書|せつめいしょ|sách hướng dẫn|thuyết minh thư|
+片道|かたみち|một chiều|phiến đạo|`, s: `読み|読む
 でき|できる
 許さ|許す
 怠っ|怠る
@@ -7112,4 +7337,50 @@ W('ja', { e: `把握|はあく|nắm rõ, nắm bắt|bả ác|N1
 省き|省く
 取り上げ|取り上げる
 向け|向ける
-示そ|示す` });
+示そ|示す
+預け|預ける
+濡れ|濡れる
+畳ん|畳む
+遠ざけ|遠ざける
+成り立っ|成り立つ
+省かれ|省く
+奪っ|奪う
+踏み出せ|踏み出す
+揺らい|揺らぐ
+引っかか|引っかかる
+引っかかっ|引っかかる
+混ざっ|混ざる
+黙ら|黙る
+宛て|宛てる
+乗り継い|乗り継ぐ
+褪せ|褪せる
+提げ|提げる
+挟まっ|挟まる
+遭っ|遭う
+諦め|諦める
+耕し|耕す
+的を外れ|的を外れる
+蒸し返し|蒸し返す
+蒸し返さ|蒸し返す
+積み重ね|積み重ねる
+恥じ|恥じる
+盾に取っ|盾に取る
+追い求め|追い求める
+辛抱強く|辛抱強い
+見破れ|見破る
+論じ|論じる
+見過ごせ|見過ごす
+隠そ|隠す
+背中を押さ|背中を押す
+防ぎ|防ぐ
+腑に落ち|腑に落ちる
+言葉を継い|言葉を継ぐ
+目を配っ|目を配る
+異を唱え|異を唱える
+巻き戻し|巻き戻す
+突き当たっ|突き当たる
+取り壊し|取り壊す
+引っ込め|引っ込める
+決着のつい|決着がつく
+口をそろえ|口をそろえる
+打ち合わせよ|打ち合わせる` });

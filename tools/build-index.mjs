@@ -51,12 +51,14 @@ function question(id, i, a, g, tr) {
 }
 
 function lesson(id, o, f) {
-  const mk = id.match(/^([a-z0-9]+)-t\d$/), m = mk || id.match(/^([a-z0-9]+)-(\d\d)(?:-(\d))?$/), T = m && TRACKS[m[1]];
+  const st = id.match(/^([a-z0-9]+)-x\d\d$/), mk = id.match(/^([a-z0-9]+)-t\d$/), m = mk || st || id.match(/^([a-z0-9]+)-(\d\d)(?:-(\d))?$/), T = m && TRACKS[m[1]];
   if (!T) return errs.push(`${id}: mã bài không hợp lệ`);
   if (les[id]) errs.push(`${id}: bị khai báo hai lần`);
   if (mk && !(T.mocks || []).some(x => x.id === id)) errs.push(`${id}: đề thi thử chưa khai báo trong tracks.js`);
   if (mk && (o.mode !== 'test' || !o.lim || o.pick)) errs.push(`${id}: đề thi thử phải có mode test, lim và không có pick`);
-  const no = mk ? 1 : T.weekly ? (+m[2] - 1) * 7 + +m[3] : +m[2]; if (!(no >= 1 && no <= T.count)) errs.push(`${id}: nằm ngoài ${T.count} bài của lộ trình`);
+  if (st && !(T.sets || []).some(x => x.id === id)) errs.push(`${id}: bộ luyện chưa khai báo trong tracks.js`);
+  if (st && o.mode) errs.push(`${id}: bộ luyện không đặt mode`);
+  const no = mk || st ? 1 : T.weekly ? (+m[2] - 1) * 7 + +m[3] : +m[2]; if (!(no >= 1 && no <= T.count)) errs.push(`${id}: nằm ngoài ${T.count} bài của lộ trình`);
   if (!o.t) errs.push(`${id}: thiếu tiêu đề`); if (!Array.isArray(o.g) || !o.g.length) errs.push(`${id}: thiếu mục tiêu`);
   const mode = o.mode || 'lesson'; if (!['lesson', 'test', 'review'].includes(mode)) errs.push(`${id}: mode lạ`);
   let cards = 0;
@@ -75,6 +77,9 @@ function lesson(id, o, f) {
       if (!x.p && !x.s) errs.push(`${id}: nhóm câu thiếu đoạn văn hoặc lời thoại`);
       x.k0 = (x.p || x.s || '').slice(0, 30); if (x.p) tagsOk(x.p, `${id} đoạn văn`);
       if (x.s) x.s.trim().split(/\n+/).forEach(l => { if (!/^[FMN]\d?[:：]/.test(l.trim())) errs.push(`${id}: lời thoại thiếu người nói: "${l.trim().slice(0, 24)}"`); });
+      if (x.w) x.w.forEach(r => { if (r.length !== 3 || !r[0] || !r[2]) errs.push(`${id}: từ khó "${r[0]}" thiếu cột`); });
+      if (st && !x.v) errs.push(`${id}: đoạn thiếu bản dịch`);
+      if (x.v) { tagsOk(x.v, `${id} bản dịch`); const who = z => z.trim().split(/\n+/).map(l => (l.trim().match(/^([FMN]\d?)[:：]/) || [])[1]).join(); if (x.s && who(x.s) !== who(x.v)) errs.push(`${id}: bản dịch lệch lượt nói (${who(x.s)} / ${who(x.v)})`); }
       for (const y of x.q) q.push(question(id, i++, y, x, m[1]));
     }
   }
@@ -88,6 +93,17 @@ for (const tr of Object.keys(TRACKS)) for (const file of readdirSync(join(data, 
   for (const [, v] of src.matchAll(/var\((--[a-z0-9-]+)/g)) if (!cssVars.has(v)) errs.push(`${f}: hình dùng biến màu ${v} không có trong style.css`);
   if (/<text[^>]* fill="/.test(src)) errs.push(`${f}: chữ trong hình phải tô bằng style="fill:…", thuộc tính fill bị CSS ghi đè`);
   try { vm.runInNewContext(src, { L: (id, o) => lesson(id, o, f) }, { filename: f }); } catch (e) { errs.push(`${f}: ${e.message}`); }
+}
+
+/* Bộ luyện thêm: data/them/<tuyến>*.js */
+if (existsSync(join(data, 'them'))) for (const file of readdirSync(join(data, 'them')).filter(x => x.endsWith('.js')).sort()) {
+  const src = readFileSync(join(data, 'them', file), 'utf8'), f = 'them/' + file.slice(0, -3); hash.update(src);
+  try { vm.runInNewContext(src, { L: (id, o) => lesson(id, o, f) }, { filename: f }); } catch (e) { errs.push(`${f}: ${e.message}`); }
+}
+for (const T of Object.values(TRACKS)) for (const s of T.sets || []) {
+  if (!les[s.id]) errs.push(`${s.id}: có trong tracks.js nhưng chưa soạn`);
+  if (!T.ref && !/^\d{4}-\d\d-\d\d$/.test(s.d || '')) errs.push(`${s.id}: bộ luyện thiếu ngày`);
+  for (const x of s.xem || []) if (!les[x]) errs.push(`${s.id}: dẫn tới bài không có ${x}`);
 }
 
 /* Đề thi thử, kho từ, từ điển */
@@ -128,7 +144,7 @@ for (const tr of Object.keys(TRACKS)) for (const file of readdirSync(join(data, 
   } }, { filename: 'more/' + f }); } catch (e) { errs.push(`more/${f}: ${e.message}`); }
 }
 {
-  const no = Object.keys(les).filter(id => !more[id] && !/-t\d$/.test(id)), nx = Object.keys(les).filter(id => more[id] && (les[id].mode || 'lesson') === 'lesson' && !more[id].x);
+  const no = Object.keys(les).filter(id => !more[id] && !/-[tx]\d+$/.test(id)), nx = Object.keys(les).filter(id => more[id] && (les[id].mode || 'lesson') === 'lesson' && !more[id].x);
   if (no.length) console.log(`Chưa có phần giảng thêm: ${no.length} bài (${no.slice(0, 5).join(', ')}…)`);
   if (nx.length) console.log(`Bài học chưa có mục Giảng kỹ: ${nx.join(', ')}`);
 }
@@ -139,13 +155,14 @@ for (const T of Object.values(TRACKS)) {
   for (const k of T.plan || []) if (!T.todos.some(x => x.id === k) && !(T.mocks || []).some(x => x.id === k)) errs.push(`${T.id}: lịch giải đề có mã lạ "${k}"`);
   if (T.cover.some(r => r.length !== 4 || !['ok', 'them', 'ngoai'].includes(r[1]))) errs.push(`${T.id}: bảng phần đã đủ sai cấu trúc`);
   const slots = T.chapters.reduce((a, c) => a + c.n, 0); if (slots !== T.count) errs.push(`${T.id}: các chương có ${slots} bài, khai báo ${T.count}`);
-  if (T.seg) { let n = 0; for (const [a, b, ds] of T.seg) for (let d = new Date(a + 'T12:00Z'); d <= new Date(b + 'T12:00Z'); d.setUTCDate(d.getUTCDate() + 1)) if (ds.includes(d.getUTCDay() || 7)) n++; if (n !== T.count) errs.push(`${T.id}: lịch có ${n} ngày học, cần ${T.count}`); }
+  if (T.seg) { let n = 0; for (const [a, b, ds] of T.seg) for (let d = new Date(a + 'T12:00Z'); d <= new Date(b + 'T12:00Z'); d.setUTCDate(d.getUTCDate() + 1)) if (ds.includes(d.getUTCDay() || 7)) n++; const need = T.ref ? T.sets.length : T.count; if (n !== need) errs.push(`${T.id}: lịch có ${n} ngày học, cần ${need}`); }
+  for (const p of T.phases) for (const g of p.gates) for (const x of g.sets || []) if (!les[x]) errs.push(`${T.id}: điều kiện "${g.x}" có bộ lạ ${x}`);
   for (let i = 0; i < T.count; i++) { const id = T.weekly ? `${T.id}-${pad(Math.floor(i / 7) + 1)}-${i % 7 + 1}` : `${T.id}-${pad(i + 1)}`; if (!les[id]) missing.push(id); }
 }
 warns.forEach(w => console.log('Lưu ý  ' + w));
 if (missing.length) console.log(`Chưa soạn ${missing.length} bài: ${missing.slice(0, 6).join(', ')}${missing.length > 6 ? '…' : ''}`);
 if (process.argv.includes('--stats')) for (const T of Object.values(TRACKS)) {
-  const ls = Object.entries(les).filter(([id]) => id.startsWith(T.id + '-') && !/-t\d$/.test(id)), c = {}; ls.forEach(([, l]) => l.q.forEach(t => { c[t] = (c[t] || 0) + 1; }));
+  const ls = Object.entries(les).filter(([id]) => id.startsWith(T.id + '-') && !/-[tx]\d+$/.test(id)), c = {}; ls.forEach(([, l]) => l.q.forEach(t => { c[t] = (c[t] || 0) + 1; }));
   console.log(`${T.name}: ${ls.length}/${T.count} bài, ${Object.values(c).reduce((a, b) => a + b, 0)} câu, ${ls.reduce((a, [, l]) => a + (l.c || 0), 0)} thẻ | ${Object.entries(c).map(([k, v]) => `${k} ${v}`).join(', ')}`);
 }
 if (errs.length) { errs.forEach(e => console.error('LỖI    ' + e)); console.error(`${errs.length} lỗi, chưa ghi data/index.js`); process.exit(1); }

@@ -126,8 +126,8 @@ window.TRACKS = {
       ["Ngữ pháp","them","108 mẫu và hơn 300 câu luyện.","bạn đỗ N2 đã lâu, nên ôn lại kính ngữ và ngữ pháp N2 bằng một cuốn sách bất kỳ trong tháng 1 và 2."],
       ["Dạng đề và cách làm bài","ok","đủ 18 dạng câu, có bấm giờ.","Không cần thêm."],
       ["Từ vựng và kanji","them","266 từ trong bài và 1.405 từ trong kho.","học hết kho, 9 từ mỗi ngày, và lưu từ mới gặp khi đọc bài bên ngoài."],
-      ["Đọc hiểu","them","khoảng 120 câu, phần lớn là đoạn ngắn.","20 phút mỗi ngày với bài dài khoảng 1.000 chữ: xã luận, tùy bút, sách luyện đọc N1. Bài trên trang ngắn hơn đề thật."],
-      ["Nghe hiểu","ngoai","chỉ có giọng máy, và phần lớn là câu phản xạ ngắn.","20–30 phút mỗi ngày với băng thật, ưu tiên hội thoại và bài nói dài: file nghe đề mẫu, tin tức, podcast. Nghe một lượt, đọc lời, rồi nghe lại."],
+      ["Đọc hiểu","them","khoảng 120 câu đoạn ngắn và vừa, thêm 12 bài dài gần bằng đề thật vào thứ Tư.","20 phút vào những ngày không có bài dài: xã luận, tùy bút, sách luyện đọc N1."],
+      ["Nghe hiểu","ngoai","câu phản xạ ngắn và 24 bài nghe dài, nhưng đều là giọng máy.","20–30 phút mỗi ngày với băng thật, ưu tiên hội thoại và bài nói dài: file nghe đề mẫu, tin tức, podcast. Nghe một lượt, đọc lời, rồi nghe lại."],
       ["Giải đề","them","bốn đề từ vựng, ngữ pháp, đọc hiểu, tổng cộng 276 câu.","năm đề đầy đủ có nghe: hai đề chính thức miễn phí và ba đề trong sách luyện đề có băng."]
     ],
     ready: { p: "Lấy điểm dư vì đề luyện chỉ cho điểm ước tính, còn điểm thật tính theo cách khác. Ngưỡng 125 là kinh nghiệm an toàn, không phải con số của ban tổ chức.",
@@ -138,13 +138,15 @@ window.TRACKS = {
         {mock:"n1-t4",min:70,x:"Đề 4 trên trang từ 70%"},
         {deck:"n1",min:95,x:"Học xong ít nhất 95% kho từ N1"}
       ] },
+    sets: [{ id: 'n1-x01', d: '2027-01-06', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x02', d: '2027-01-13', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x03', d: '2027-01-20', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x04', d: '2027-01-27', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x05', d: '2027-02-03', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x06', d: '2027-02-10', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x07', d: '2027-02-17', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x08', d: '2027-02-24', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x09', d: '2027-03-03', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x10', d: '2027-03-10', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x11', d: '2027-03-17', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x12', d: '2027-03-24', g: 'Đọc dài, thứ Tư' }, { id: 'n1-x13', d: '2027-01-17', g: 'Nghe dài, Chủ nhật' }, { id: 'n1-x14', d: '2027-01-24', g: 'Nghe dài, Chủ nhật' }, { id: 'n1-x15', d: '2027-02-07', g: 'Nghe dài, Chủ nhật' }, { id: 'n1-x16', d: '2027-02-14', g: 'Nghe dài, Chủ nhật' }, { id: 'n1-x17', d: '2027-02-28', g: 'Nghe dài, Chủ nhật' }, { id: 'n1-x18', d: '2027-04-04', g: 'Nghe dài, Chủ nhật' }, { id: 'n1-x19', d: '2027-04-25', g: 'Nghe dài, Chủ nhật' }, { id: 'n1-x20', d: '2027-05-23', g: 'Nghe dài, Chủ nhật' }],
+    setsName: 'Bài đọc dài và nghe dài', setsNote: 'Mười hai bài đọc bằng độ dài đề thật và tám bộ nghe hội thoại, bài nói dài. Có bản dịch và từ khó, mở ra sau khi trả lời.',
     mocks: [{ id: 'n1-t1', d: '2027-01-31', min: 50 }, { id: 'n1-t2', d: '2027-03-28', min: 55 }, { id: 'n1-t3', d: '2027-04-18', min: 60 }, { id: 'n1-t4', d: '2027-05-16', min: 70 }],
     /* Thứ tự giải đề: mã đề trong mocks hoặc mã việc trong todos */
     plan: ['n1-de0', 'n1-t1', 'n1-de1', 'n1-t2', 'n1-t3', 'n1-gua', 'n1-t4', 'n1-de2', 'n1-de3'],
     odds: {
       p: 'Chưa chắc. Bài học trên trang chỉ khoảng 46 giờ, trong khi N1 đòi vốn từ và sức đọc lớn hơn nhiều. Ngoài bài trên trang, nên dành thêm ít nhất 6 giờ mỗi tuần, tức khoảng 50 phút mỗi ngày, cho đọc dài, nghe băng thật và giải đề; điểm đề đầu còn thấp thì cần 12 giờ trở lên.',
       r: [['Đề đầu dưới 70/180', 'Rất thấp', 'Thấp, nên nhắm tháng 12/2027'], ['Đề đầu 70–100/180', 'Thấp', 'Trung bình, cần học thêm đều mỗi ngày'], ['Đề đầu trên 100/180, dùng tiếng Nhật hằng ngày', 'Khá', 'Cao']],
-      d: ['<b>Trước 10/1, làm đề chính thức 2012</b> để biết mình ở dòng nào của bảng. Đỗ N2 đã lâu thì phần từ vựng và nghe thường tụt trước. Dưới 70/180 thì đổi mục tiêu sang kỳ tháng 12/2027.', '<b>Kho từ N1 mỗi ngày.</b> Đây là phần bù lớn nhất cho số từ ít trong bài.', '<b>Đọc văn bản dài thật</b> 20 phút mỗi ngày: xã luận, tùy bút, không chỉ đoạn ngắn trên trang.', '<b>Nghe người thật</b> 20–30 phút mỗi ngày. Giọng trên trang là giọng máy, đều và rõ hơn băng thi.', '<b>Đi hết chín đề trong lịch giải đề</b>, và chữa xong đề này mới làm đề sau.']
+      d: ['<b>Trước 10/1, làm đề chính thức 2012</b> để biết mình ở dòng nào của bảng. Đỗ N2 đã lâu thì phần từ vựng và nghe thường tụt trước. Dưới 70/180 thì đổi mục tiêu sang kỳ tháng 12/2027.', '<b>Kho từ N1 mỗi ngày.</b> Đây là phần bù lớn nhất cho số từ ít trong bài.', '<b>Đọc văn bản dài</b> 20 phút mỗi ngày: 12 bài dài trên trang vào thứ Tư, ngày khác đọc xã luận, tùy bút.', '<b>Nghe người thật</b> 20–30 phút mỗi ngày. Giọng trên trang là giọng máy, đều và rõ hơn băng thi.', '<b>Đi hết chín đề trong lịch giải đề</b>, và chữa xong đề này mới làm đề sau.']
     },
     todos: [
       { id: 'n1-de0', d: '2027-01-10', x: 'Đề chính thức 2012, làm trọn cả phần nghe, để biết điểm xuất phát. Phần nghe đề này dài 60 phút, đề hiện nay 55 phút', ls: [['Từ vựng','https://www.jlpt.jp/samples/sample2012/pdf/N1V.pdf'],['Ngữ pháp','https://www.jlpt.jp/samples/sample2012/pdf/N1G.pdf'],['Đọc','https://www.jlpt.jp/samples/sample2012/pdf/N1R.pdf'],['Đề giấy phần nghe','https://www.jlpt.jp/samples/sample2012/pdf/N1L.pdf'],['Lời thoại nghe','https://www.jlpt.jp/samples/sample2012/pdf/N1script.pdf'],['Phiếu trả lời','https://www.jlpt.jp/samples/sample2012/pdf/N1sheet.pdf'],['Đáp án','https://www.jlpt.jp/samples/sample2012/pdf/N1answer.pdf']] },
@@ -211,8 +213,8 @@ window.TRACKS = {
     cover: [
       ["Kiến thức theo đề cương 2026","ok","đủ các nhiệm vụ của ba miền, 72 bài.","Không cần thêm giáo trình."],
       ["Công thức và đọc biểu đồ","ok","EVM, đường găng, EMV, burndown, CFD.","Không cần thêm. Làm lại câu sai."],
-      ["Đọc tiếng Anh","them","từ tháng 5 mới toàn tiếng Anh, có tra từ.","bắt đầu từ tháng 1, đi theo bốn mốc 200, 450, 750 và 1.000 câu tiếng Anh ở phần việc cần làm; mục tiêu dưới 80 giây một câu."],
-      ["Số câu tình huống","them","398 câu và hai đề 60 câu.","800–1.000 câu từ một ngân hàng câu hỏi theo đề mới từ tháng 7/2026."],
+      ["Đọc tiếng Anh","them","mười bộ tiếng Anh từ giữa tháng 1, và từ tháng 5 thì toàn tiếng Anh, có tra từ.","bắt đầu từ tháng 1, đi theo bốn mốc 200, 450, 750 và 1.000 câu tiếng Anh ở phần việc cần làm; mục tiêu dưới 80 giây một câu."],
+      ["Số câu tình huống","them","398 câu trong bài, 150 câu tiếng Anh khó và hai đề 60 câu.","800–1.000 câu từ một ngân hàng câu hỏi theo đề mới từ tháng 7/2026. 150 câu trên trang được tính vào số này."],
       ["Thi thử trọn đề","ngoai","đề dài nhất là 60 câu.","ba đề 180 câu trong 240 phút."],
       ["Hồ sơ dự thi","ngoai","không nộp được trên trang này.","bạn đã đủ điều kiện, nên chỉ cần gom chứng nhận 35 giờ và danh sách dự án rồi nộp trong tháng 1."]
     ],
@@ -224,6 +226,8 @@ window.TRACKS = {
         {mock:"pmp-t2",min:80,x:"Đề số 2 trên trang từ 80%"},
         {todo:"pmp-hs",x:"Hồ sơ đã được PMI duyệt (đánh dấu ở phần việc cần làm)"}
       ] },
+    sets: [{ id: 'pmp-x01', d: '2027-01-15', g: 'Thứ Sáu, tháng 1 và 2' }, { id: 'pmp-x02', d: '2027-01-22', g: 'Thứ Sáu, tháng 1 và 2' }, { id: 'pmp-x03', d: '2027-02-05', g: 'Thứ Sáu, tháng 1 và 2' }, { id: 'pmp-x04', d: '2027-02-19', g: 'Thứ Sáu, tháng 1 và 2' }, { id: 'pmp-x05', d: '2027-02-26', g: 'Thứ Sáu, tháng 1 và 2' }, { id: 'pmp-x06', d: '2027-04-03', g: 'Tháng 4 và 5' }, { id: 'pmp-x07', d: '2027-04-10', g: 'Tháng 4 và 5' }, { id: 'pmp-x08', d: '2027-04-17', g: 'Tháng 4 và 5' }, { id: 'pmp-x09', d: '2027-04-24', g: 'Tháng 4 và 5' }, { id: 'pmp-x10', d: '2027-05-09', g: 'Tháng 4 và 5' }],
+    setsName: 'Câu tình huống tiếng Anh khó', setsNote: 'Mười bộ, mỗi bộ 15 câu dài như đề thật, có ba bộ thêm phần case. Xếp sau khi đã học chủ đề tương ứng, nên hãy làm theo ngày.',
     mocks: [{ id: 'pmp-t1', d: '2027-05-01', min: 75 }, { id: 'pmp-t2', d: '2027-05-15', min: 80 }],
     odds: {
       p: 'Bạn đã đủ điều kiện dự thi, nên phần còn lại là luyện đề. Chỉ học trên trang thì chưa đủ: từ tháng 1 nên dành thêm khoảng 3 giờ mỗi tuần, tới tháng 4 và 5 tăng lên 6–9 giờ để làm câu tình huống tiếng Anh và đề 180 câu.',
@@ -257,7 +261,10 @@ window.TRACKS = {
     goal: 'Lấy chứng chỉ PSM I trong tháng 3/2027',
     target: 'Đúng từ 95% ở đề thi thử số 2, đạt 100% bài Scrum Open ba lần liền trước khi thi.',
     exam: '2027-03-21', examNote: 'Ngày đề xuất. PSM I thi trực tuyến lúc nào cũng được. Ngày dự phòng trong tháng 3 là thứ Bảy 27/3.',
-    seg: [['2026-12-28', '2027-02-12', [1, 3, 5]], ['2027-02-15', '2027-03-12', [1, 3, 5, 6]]], count: 36,
+    ref: 'Không có lịch bắt buộc. Bộ nào đúng dưới 85% thì đọc các bài được gợi ý ở cuối bộ đó, mỗi bài khoảng 15 phút.',
+    seg: [['2027-01-04', '2027-02-26', [1]], ['2027-03-01', '2027-03-05', [1, 5]]], count: 36,
+    sets: [{ id: 'scrum-x01', xem: ['scrum-01', 'scrum-02', 'scrum-03'] }, { id: 'scrum-x02', xem: ['scrum-04', 'scrum-05', 'scrum-06', 'scrum-07'] }, { id: 'scrum-x03', xem: ['scrum-09', 'scrum-10', 'scrum-14'] }, { id: 'scrum-x04', xem: ['scrum-11', 'scrum-12', 'scrum-13'] }, { id: 'scrum-x05', xem: ['scrum-16', 'scrum-17', 'scrum-18', 'scrum-19'] }, { id: 'scrum-x06', xem: ['scrum-20', 'scrum-27'] }, { id: 'scrum-x07', xem: ['scrum-23', 'scrum-24'] }, { id: 'scrum-x08', xem: ['scrum-22', 'scrum-25', 'scrum-26'] }, { id: 'scrum-x09', xem: ['scrum-28'] }, { id: 'scrum-x10', xem: ['scrum-29'] }],
+    setsName: 'Bộ câu hỏi theo kiểu dump', setsNote: 'Mỗi tuần một bộ 25 câu tiếng Anh, trả lời xong thấy đáp án và giải thích ngay. Câu sai tự quay lại sau 1, 3 và 7 ngày. Đây là câu tự soạn, không phải câu hỏi thật của Scrum.org.',
     facts: [
       ['Chứng chỉ', 'Professional Scrum Master I của Scrum.org. Không bắt buộc học khóa, không phải gia hạn.'],
       ['Đề thi', '80 câu trong 60 phút, tức 45 giây một câu. Đậu từ 85%, tức khoảng 68 câu.'],
@@ -267,26 +274,24 @@ window.TRACKS = {
       ['Tài liệu gốc', 'Scrum Guide 2020, khoảng 13 trang. Có bản tiếng Việt và tiếng Nhật.']
     ],
     phases: [
-      { n: 'Hiểu khung Scrum', from: '2026-12-28', to: '2027-02-12',
-        goal: 'Thuộc 3 trụ cột, 5 giá trị, 3 trách nhiệm, 5 sự kiện, 3 tạo tác và 3 cam kết.',
-        gates: [ { x: 'Khung Scrum đúng từ 85%', tags: ['sth','stm','sev','sar','sdn'], min: 85 } ] },
-      { n: 'Vận dụng tình huống', from: '2027-02-15', to: '2027-03-02',
+      { n: 'Bộ 1–6: khung Scrum', from: '2027-01-04', to: '2027-02-14',
+        goal: 'Mỗi thứ Hai một bộ. Thuộc 3 trụ cột, 5 giá trị, 3 trách nhiệm, 5 sự kiện, 3 tạo tác và 3 cam kết.',
+        gates: [ { x: 'Bộ 1–6 đúng từ 85% ở lần đầu', sets: ['scrum-x01', 'scrum-x02', 'scrum-x03', 'scrum-x04', 'scrum-x05', 'scrum-x06'], min: 85 } ] },
+      { n: 'Bộ 7–10: tình huống và câu bẫy', from: '2027-02-15', to: '2027-03-05',
         goal: 'Phân biệt điều Scrum Guide quy định với thói quen bên ngoài; xử lý tình huống nhiều nhóm, nợ kỹ thuật, dự báo.',
-        gates: [ { x: 'Con người và sản phẩm đúng từ 85%', tags: ['sco','spr'], min: 85 },
-                 { x: 'Khung Scrum trong tình huống đúng từ 85%', tags: ['sth','stm','sev','sar','sdn'], min: 85 } ] },
-      { n: 'Luyện đề tiếng Anh', from: '2027-03-03', to: '2027-03-20',
+        gates: [ { x: 'Bộ 7–10 đúng từ 88% ở lần đầu', sets: ['scrum-x07', 'scrum-x08', 'scrum-x09', 'scrum-x10'], min: 88 } ] },
+      { n: 'Luyện đề tiếng Anh', from: '2027-03-06', to: '2027-03-20',
         goal: 'Làm đề tiếng Anh với nhịp 45 giây một câu.',
         gates: [ { x: 'Đề thi thử số 1 (80 câu mới) đúng từ 90%', mock: 'scrum-t1', min: 90 },
-                 { x: 'Đề thi thử số 2 (80 câu mới) đúng từ 95%', mock: 'scrum-t2', min: 95 },
-                 { x: 'Các bài luyện đúng từ 90%', tags: ['sth','stm','sev','sar','sdn','sco','spr'], min: 90 } ] }
+                 { x: 'Đề thi thử số 2 (80 câu mới) đúng từ 95%', mock: 'scrum-t2', min: 95 } ] }
     ],
     chapters: [
       { t: 'Nền tảng và Scrum Team', n: 8, p: 0 }, { t: 'Sự kiện', n: 7, p: 0 }, { t: 'Tạo tác và Done', n: 6, p: 0 },
       { t: 'Vận dụng', n: 9, p: 1 }, { t: 'Luyện đề', n: 6, p: 2 }
     ],
     cover: [
-      ["Kiến thức Scrum Guide","ok","36 bài, phủ hết nội dung Scrum Guide 2020.","Không cần khóa học thêm."],
-      ["Luyện câu hỏi và tốc độ","ok","205 câu và hai đề 80 câu trong 60 phút.","Không cần mua thêm đề. Làm hai đề đúng ngày, mỗi đề một mạch."],
+      ["Kiến thức Scrum Guide","ok","10 bộ câu hỏi phủ hết Scrum Guide 2020, và 36 bài giảng để tra khi làm sai.","Không cần khóa học thêm."],
+      ["Luyện câu hỏi và tốc độ","ok","250 câu tiếng Anh theo bộ, 205 câu trong bài giảng và hai đề 80 câu trong 60 phút.","Không cần mua dump. Dump quảng cáo là đề thật thường có đáp án sai hoặc theo bản Scrum Guide cũ, và dùng đề rò rỉ có thể khiến chứng chỉ bị thu hồi."],
       ["Đọc bản gốc tiếng Anh","them","có trích và giải thích.","đọc trọn Scrum Guide tiếng Anh ba lần, mỗi lần khoảng 40 phút."],
       ["Bài Open miễn phí","ngoai","có đường dẫn.","Scrum Open và Product Owner Open, làm đến khi đạt 100%. Scrum Developer Open thì làm nếu còn thời gian."]
     ],
@@ -300,7 +305,7 @@ window.TRACKS = {
       ] },
     mocks: [{ id: 'scrum-t1', d: '2027-03-07', min: 90 }, { id: 'scrum-t2', d: '2027-03-14', min: 95 }],
     odds: {
-      p: 'Đây là chứng chỉ gần tầm tay nhất trong bốn mục tiêu, nhưng điểm đậu 85% và 45 giây một câu tiếng Anh vẫn khó. Ngoài bài trên trang, nên dành thêm 2–4 giờ mỗi tuần cho Scrum Guide bản tiếng Anh và các bài Open.',
+      p: 'Đây là chứng chỉ gần tầm tay nhất trong bốn mục tiêu, nhưng điểm đậu 85% và 45 giây một câu tiếng Anh vẫn khó. Lịch này chỉ dành cho Scrum một buổi mỗi tuần để ưu tiên N1 và PMP, nên phải làm lại hết câu sai và đọc Scrum Guide bản tiếng Anh. Hai tuần cuối cần thêm 3–4 giờ mỗi tuần cho đề thi thử và các bài Open.',
       r: [['Chưa biết Scrum, tiếng Anh đọc chậm', 'Thấp', 'Khá'], ['Chưa biết Scrum, đọc tiếng Anh ổn', 'Trung bình', 'Cao'], ['Đang làm việc trong Scrum Team', 'Khá', 'Rất cao']],
       d: ['<b>Đọc Scrum Guide bản tiếng Anh ít nhất ba lần</b>, vì câu hỏi bám rất sát cách diễn đạt trong đó.', '<b>Scrum Open và Product Owner Open đạt 100% nhiều lần.</b> Hai bài này miễn phí nhưng dễ hơn đề thật.', '<b>Hai đề 80 câu trên trang</b>: chỉ lần làm đầu tiên mới đo đúng sức.', '<b>Chưa đạt 95% ở đề số 2 thì dời ngày thi</b>, vì mỗi lần thi lại tốn thêm 200 USD.']
     },
@@ -319,7 +324,7 @@ window.TRACKS = {
       ['Các bài đánh giá miễn phí (scrum.org)', 'https://www.scrum.org/open-assessments'],
       ['Bảng thuật ngữ Scrum (scrum.org)', 'https://www.scrum.org/resources/scrum-glossary']
     ],
-    note: 'Lộ trình chọn PSM I vì không bắt buộc khóa học và không phải gia hạn. Nếu công ty yêu cầu CSM của Scrum Alliance, bạn cần học khóa bắt buộc trước khi thi; các bài ở đây vẫn dùng được. Câu hỏi tự soạn theo Scrum Guide 2020.'
+    note: 'Lộ trình chọn PSM I vì không bắt buộc khóa học và không phải gia hạn. Nếu công ty yêu cầu CSM của Scrum Alliance, bạn cần học khóa bắt buộc trước khi thi; các bài ở đây vẫn dùng được. Câu hỏi tự soạn theo Scrum Guide 2020, không phải câu hỏi thật của Scrum.org.'
   },
 
   toeic: {
@@ -362,7 +367,7 @@ window.TRACKS = {
       ["Ngữ pháp Part 5 và 6","ok","khoảng 250 câu.","Không cần thêm. Làm lại câu sai."],
       ["Dạng câu và cách làm bài","ok","đủ bảy phần.","Không cần thêm."],
       ["Từ vựng","them","205 từ trong bài và 262 từ trong kho.","học hết kho, rồi thêm khoảng 1.000 từ từ các đề đã làm, lưu bằng nút Tra từ."],
-      ["Part 7","them","76 câu và một đề Reading 100 câu.","một bộ Part 7 có bấm giờ, ba lần mỗi tuần từ tháng 7, ưu tiên bài ba văn bản vì trên trang còn ít."],
+      ["Part 7","them","76 câu trong bài, sáu bài ba văn bản và một đề Reading 100 câu.","một bộ Part 7 có bấm giờ, hai lần mỗi tuần từ tháng 7."],
       ["Nghe Part 1–4","ngoai","chỉ có giọng máy, Part 1 không có ảnh.","20–30 phút mỗi ngày với băng của sách đề chính thức."],
       ["Thi thử trọn đề","ngoai","chỉ có phần Reading.","sáu đề 200 câu trong 2 giờ, theo ngày ở phần việc cần làm."]
     ],
@@ -373,6 +378,8 @@ window.TRACKS = {
         {mock:"toeic-t1",min:75,x:"Đề Reading trên trang từ 75%"},
         {deck:"toeic",min:95,x:"Học xong ít nhất 95% kho từ TOEIC"}
       ] },
+    sets: [{ id: 'toeic-x01', d: '2027-08-04', g: '' }, { id: 'toeic-x02', d: '2027-08-11', g: '' }, { id: 'toeic-x03', d: '2027-08-18', g: '' }, { id: 'toeic-x04', d: '2027-08-25', g: '' }, { id: 'toeic-x05', d: '2027-09-01', g: '' }, { id: 'toeic-x06', d: '2027-09-08', g: '' }],
+    setsName: 'Part 7: bài ba văn bản', setsNote: 'Sáu bài, mỗi bài 5 câu trong 6 phút, vào thứ Tư của tháng 8 và đầu tháng 9.',
     mocks: [{ id: 'toeic-t1', d: '2027-09-05', min: 75 }],
     odds: {
       p: 'TOEIC không có đỗ hay trượt, bảng dưới nói về khả năng đạt mốc 730. Từ 500 điểm lên 730 thường cần 200–300 giờ, còn bài trên trang chỉ khoảng 24 giờ. Từ tháng 7 nên dành thêm khoảng 8 giờ mỗi tuần cho nghe băng thật và đề 200 câu.',

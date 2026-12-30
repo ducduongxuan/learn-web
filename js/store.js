@@ -63,6 +63,16 @@
     const meta = window.INDEX && INDEX.les[m.id];
     return (LES[m.id] = { id: m.id, tr: T.id, i: T.count, no: 'T' + (i + 1), mock: m, t: meta ? meta.t : 'Đang soạn', g: meta ? meta.g : '', m: (meta && meta.m) || 60, f: meta && meta.f, q: meta ? meta.q : [], c: 0, mode: 'test', ready: !!meta, x: false });
   });
+  /* Bộ luyện thêm: câu mới, hiện đáp án ngay. Tuyến có ref thì bộ luyện là đường chính, bài học thành phần tra cứu không có ngày */
+  const SETS = {}, LINE = {};
+  for (const T of Object.values(TRACKS)) {
+    SETS[T.id] = (T.sets || []).map((m, i) => {
+      const meta = window.INDEX && INDEX.les[m.id];
+      return (LES[m.id] = { id: m.id, tr: T.id, i, no: T.ref ? i + 1 : 'L' + (i + 1), set: m, t: meta ? meta.t : 'Đang soạn', g: meta ? meta.g : '', m: (meta && meta.m) || T.mins, f: meta && meta.f, q: meta ? meta.q : [], c: 0, mode: 'lesson', ready: !!meta, x: false });
+    });
+    LINE[T.id] = T.ref ? SETS[T.id] : ORDER[T.id];
+  }
+  const dated = tid => TRACKS[tid].ref ? [] : SETS[tid];            // bộ luyện có ngày cố định
   const tagOf = qid => { const p = qid.lastIndexOf('.'), l = LES[qid.slice(0, p)]; return l && l.q[+qid.slice(p + 1)]; };
 
   /* ---------- Lịch ---------- */
@@ -74,28 +84,28 @@
   let schedCache = {};
   function schedule(tid) {
     if (schedCache[tid]) return schedCache[tid];
-    const T = TRACKS[tid], L = ORDER[tid], c = S.cfg.tr[tid], out = {};
+    const T = TRACKS[tid], L = LINE[tid], c = S.cfg.tr[tid], out = {};
     if (T.weekly) L.forEach((l, i) => { out[l.id] = add(T.start, i); });
     else if (!c) { const s = slots(T.seg); L.forEach((l, i) => { out[l.id] = s[i]; }); }
     else {
-      const s = slots([[c.from, add(c.exam, -1), c.days]]), skip = c.skip || [];
+      const s = slots([[c.from, add(c.exam, -1), c.days]]), skip = (c.skip || []).filter(id => L.some(l => l.id === id));
       const rest = L.filter(l => !skip.includes(l.id));
       rest.forEach((l, i) => { out[l.id] = s[Math.floor(i * s.length / rest.length)]; });
       skip.forEach(id => { const f = S.les[id] && S.les[id].f; out[id] = f ? iso(new Date(f)) : c.from; });
     }
     return (schedCache[tid] = out);
   }
-  const dateOf = id => LES[id].mock ? LES[id].mock.d : schedule(LES[id].tr)[id];
+  const dateOf = id => { const l = LES[id]; return l.mock ? l.mock.d : l.set && l.set.d ? l.set.d : schedule(l.tr)[id] || null; };   // null: bài tra cứu
   const examOf = tid => (S.cfg.tr[tid] && S.cfg.tr[tid].exam) || TRACKS[tid].exam;
-  const on = d => Object.keys(TRACKS).flatMap(t => [...ORDER[t].filter(l => schedule(t)[l.id] === d), ...MOCKS[t].filter(l => l.ready && l.mock.d === d)]);
+  const on = d => Object.keys(TRACKS).flatMap(t => [...LINE[t].filter(l => schedule(t)[l.id] === d), ...dated(t).filter(l => l.ready && l.set.d === d), ...MOCKS[t].filter(l => l.ready && l.mock.d === d)]);
 
   /* Chia lại lịch: chỉ chia các bài chưa làm xong, giữ nguyên bài đã xong. */
   function replan(tid, from, exam, days) {
     const s = slots([[from, add(exam, -1), days]]);
     if (!s.length) return { ok: false, msg: 'Khoảng thời gian này không có ngày học nào. Hãy chọn thêm ngày trong tuần hoặc lùi ngày thi.' };
-    const skip = ORDER[tid].filter(l => S.les[l.id] && S.les[l.id].f).map(l => l.id);
+    const skip = LINE[tid].filter(l => S.les[l.id] && S.les[l.id].f).map(l => l.id);
     S.cfg.tr[tid] = { from, exam, days, skip }; schedCache = {}; save();
-    const rest = ORDER[tid].length - skip.length, per = rest / s.length;
+    const rest = LINE[tid].length - skip.length, per = rest / s.length;
     return { ok: true, per, rest, days: s.length };
   }
   function resetPlan(tid) { delete S.cfg.tr[tid]; schedCache = {}; save(); }
@@ -110,9 +120,9 @@
     return { s: 'new' };
   }
   const isDone = id => !!(S.les[id] && S.les[id].f);
-  const overdue = () => Object.keys(TRACKS).flatMap(t => ORDER[t].filter(l => l.ready && schedule(t)[l.id] < today() && !isDone(l.id) && !(S.les[l.id] && S.les[l.id].sk)))
+  const overdue = () => Object.keys(TRACKS).flatMap(t => [...LINE[t], ...dated(t)].filter(l => l.ready && dateOf(l.id) < today() && !isDone(l.id) && !(S.les[l.id] && S.les[l.id].sk)))
     .sort((a, b) => dateOf(b.id).localeCompare(dateOf(a.id)));
-  const nextOf = tid => ORDER[tid].find(l => l.ready && !isDone(l.id) && !(S.les[l.id] && S.les[l.id].sk));
+  const nextOf = tid => LINE[tid].find(l => l.ready && !isDone(l.id) && !(S.les[l.id] && S.les[l.id].sk));
 
   /* ---------- Ghi câu trả lời ---------- */
   function record(qid, ok, tag) {
@@ -140,8 +150,8 @@
   function gate(tid, phase, g) {
     if (g.mock) { const h = S.les[g.mock] && S.les[g.mock].h, a = h && h[0]; return a && a[2] ? { n: a[2], k: a[1], p: Math.round(a[1] / a[2] * 100), enough: true } : { n: 0, k: 0, p: 0, enough: false }; }
     let n = 0, k = 0;
-    for (const l of ORDER[tid]) if (TRACKS[tid].chapters[l.ch].p === phase) l.q.forEach((tag, i) => {
-      const a = g.tags.includes(tag) && S.ans[`${l.id}.${i}`]; if (!a) return;
+    for (const l of g.sets ? g.sets.map(x => LES[x]) : ORDER[tid].filter(x => TRACKS[tid].chapters[x.ch].p === phase)) l.q.forEach((tag, i) => {
+      const a = (!g.tags || g.tags.includes(tag)) && S.ans[`${l.id}.${i}`]; if (!a) return;
       n++; k += a.f != null ? a.f : a.n ? a.k / a.n : 0;                  // dữ liệu cũ chưa ghi lần đầu thì lấy tỷ lệ
     });
     return { n, k, p: n ? Math.round(k / n * 100) : 0, enough: n >= 5 };
@@ -154,8 +164,9 @@
   function pick(o) {
     const r = rng(o.seed || 'x'), t = today(), weak = {}, list = [];
     const w = tag => (tag in weak ? weak[tag] : (weak[tag] = (() => { const a = recent([tag]); return a.enough ? 1 - a.k / a.n : 0.35; })()));
-    for (const l of ORDER[o.tr]) {
+    for (const l of o.before == null ? [...ORDER[o.tr], ...SETS[o.tr]] : ORDER[o.tr]) {
       if (!l.ready || (o.before != null && l.i >= o.before)) continue;
+      if (o.before == null && (l.set || !dateOf(l.id)) && !isDone(l.id)) continue;      // bộ luyện và bài tra cứu: chỉ lấy khi đã làm xong
       if (o.before == null && !isDone(l.id) && !(S.les[l.id] && S.les[l.id].a) && dateOf(l.id) > t) continue;   // không lấy câu của bài chưa đến
       l.q.forEach((tag, i) => {
         if (o.tags && !o.tags.includes(tag)) return;
@@ -230,5 +241,5 @@
 
   window.ST = { get s() { return S; }, get memoryOnly() { return memoryOnly; }, save, LES, ORDER, tagOf, schedule, dateOf, examOf, on, replan, resetPlan,
     status, isDone, overdue, nextOf, record, acc, recent, pick, wrongList, addCards, dueCards, rateCard, exportText, importText, wipe, rng,
-    MOCKS, ready, gate, cardTrack, deckSize, deckSeen, deckToday, deckAdd, saveWord, dropWord };
+    MOCKS, SETS, LINE, ready, gate, cardTrack, deckSize, deckSeen, deckToday, deckAdd, saveWord, dropWord };
 })();
