@@ -8,7 +8,7 @@ M('n1-26-2', {
   v: [`Có một người sáng nào tôi cũng thấy trên sân ga. Cùng một giờ, đứng cùng một chỗ, đọc cùng một tờ báo. Tôi không biết tên, không biết nơi làm. Cả nói chuyện với nhau ［１］.
 Thế nhưng, tuần trước, người ấy ba ngày liền không xuất hiện. Bị ốm chăng, hay chuyển công tác? Sáng ngày thứ tư, khi thấy tờ báo ở chỗ quen thuộc, tôi bất giác cúi đầu ［２］. Người ấy hơi ngạc nhiên, rồi chậm rãi gật đầu.
 Tôi từng nghĩ người quen là người mình biết tên. ［３］, phải chăng một người mà ta nhận ra khi vắng mặt cũng đã đủ là người quen?`],
-  x: [[`Khung “từng nghĩ… nhưng”`, `<b>〜だと思っていた</b> luôn báo rằng ý kiến đã đổi. Vì vậy chỗ trống ngay sau đó phải mở ra cách nghĩ mới, trái với câu trước. Bạn đã gặp khung này ở bài sách cũ tuần 20: 本は一人で読むものだと思っていた. Thấy 思っていた là chuẩn bị cho một cú rẽ.`]]
+  x: [[`Khung “từng nghĩ… nhưng”`, `<b>〜だと思っていた</b> thường báo rằng ý kiến đã đổi, nhưng phải đọc câu sau để chắc. Vì vậy chỗ trống ngay sau đó phải mở ra cách nghĩ mới, trái với câu trước. Bạn đã gặp khung này ở bài sách cũ tuần 20: 本は一人で読むものだと思っていた. Thấy 思っていた là chuẩn bị cho một cú rẽ.`]]
 });
 M('n1-26-3', {
   s: [`Găng tay: lòng tốt không chờ lời đáp, đủ nhỏ để không cần cảm ơn.`, `Khoa học: tin kết luận mà không biết cách kiểm chứng thì cách tin cũng giống người xưa.`, `Tác giả không nói khoa học ngang với mê tín.`, `Biết đáp án đúng khác với biết suy nghĩ đúng.`],
@@ -22,7 +22,7 @@ Khi cười người xưa, chúng ta đang nhầm lẫn giữa việc biết câ
   x: [[`誤解のないように言えば`, `“Để khỏi hiểu lầm”: tác giả tự đóng cánh cửa dẫn tới đáp án sai. Lựa chọn “khoa học cũng chỉ là một loại mê tín” nằm ngay sau cánh cửa đó. Còn với bài găng tay, câu cuối 分からないままでいい nối với 返事を待っていない: không cần biết kết quả vì lòng tốt đã đủ ngay từ lúc đưa tay ra.`]]
 });
 M('n1-26-4', {
-  s: [`Sinh viên: việc đầu tiên là cắt bớt phần giải thích mở đầu.`, `Nông dân: khởi đầu là bắt chuyện với một sinh viên ở ga.`, `Khiếu nại: xem gộp nhiều cái thì mới thấy nguyên nhân chung.`, `Ba bạn: đi Kyoto bằng xe buýt đêm, ở chỗ có suối ngoài trời.`],
+  s: [`Sinh viên: việc đầu tiên là cắt bớt phần giải thích mở đầu.`, `Nông dân: khởi đầu là bắt chuyện với một sinh viên ở ga.`, `Khiếu nại: xem gộp nhiều cái thì mới thấy nguyên nhân chung.`, `Ba bạn: đi Kyoto bằng xe buýt đêm, ở chỗ có bồn tắm ngoài trời.`],
   v: [`M:Em tập trình bày vất vả rồi. Nội dung hay lắm.
 F:Em cảm ơn thầy. Em nói lố tới hai phút. Em có nên bớt một ví dụ không ạ?
 M:Không, ví dụ như thế là được. Đúng hơn là phần giải thích lúc đầu dài. Người nghe toàn là người trong ngành, nên có lẽ không cần định nghĩa từ ngữ.
@@ -66,5 +66,5 @@ Năm nay, mẹ tôi đăng ký buổi tham quan ngọn hải đăng ấy. Mẹ c
 });
 M('n1-26-7', {
   s: [`28/6 từ hay nhầm, 29/6 bảng 108 mẫu, 30/6 chiến lược ngày thi.`, `Câu còn sai ghi ra một tờ giấy duy nhất.`, `Kiểm tra ngày giờ trên phiếu dự thi.`],
-  x: [[`Còn sai thì sao?`, `Không ai vào phòng thi N1 mà biết hết. Mức đỗ là 100/180, tức là bạn được phép sai khá nhiều. Đừng dùng tuần cuối để đuổi theo câu khó nhất. Hãy bảo đảm những câu vừa sức không mất vì đọc sót hay hết giờ, đó mới là phần điểm bạn kiểm soát được.`]]
+  x: [[`Còn sai thì sao?`, `Không ai vào phòng thi N1 mà biết hết. Mức đỗ là 100/180 và mỗi phần từ 19/60. Điểm được quy đổi nên không tính ra được số câu được phép sai, nhưng bạn không cần đúng hết. Đừng dùng tuần cuối để đuổi theo câu khó nhất. Hãy bảo đảm những câu vừa sức không mất vì đọc sót hay hết giờ, đó mới là phần điểm bạn kiểm soát được.`]]
 });

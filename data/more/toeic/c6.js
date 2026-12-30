@@ -22,7 +22,7 @@ Tiếc là năm nay không giảm giá được vì giá thực phẩm đã tăn
   x: [[`Ghép lời hứa với bảng`, `Thông báo chỉ nói “yêu cầu được nhiều phiếu nhất” mà không nêu tên. Bảng cho biết đó là món chay, 46 phiếu. Vậy tháng 6 sẽ có thêm món chay. Khi văn bản nói vòng như vậy, chắc chắn có một câu hỏi buộc bạn nhìn sang bảng.`]]
 });
 M('toeic-64', {
-  s: [`Mỗi kiểu sai có một cách sửa riêng.`, `Tuần này làm một đề đủ 200 câu trong 2 giờ.`, `Chọn phần yếu nhất, dành nhiều thời gian nhất cho nó.`],
+  s: [`Mỗi kiểu sai có một cách sửa riêng.`, `Chủ nhật này làm một đề đủ 200 câu trong 2 giờ.`, `Chọn phần yếu nhất, dành nhiều thời gian nhất cho nó.`],
   x: [[`Đọc kết quả đề thử`, `Đừng chỉ nhìn tổng. Ghi số câu sai từng phần và số câu <b>chưa kịp làm</b>. Nếu bỏ trống 15 câu Part 7 mà phần đã làm đúng nhiều, bạn không yếu đọc hiểu, bạn thiếu thời gian: hãy cắt bớt giờ ở Part 5. Nếu làm hết mà sai nhiều, hãy luyện đọc và từ vựng.`]]
 });
 M('toeic-65', {
@@ -30,7 +30,7 @@ M('toeic-65', {
   x: [[`Học từ câu từ vựng sai`, `Ghi lại <b>cả cụm</b> chứ không chỉ một từ: không phải “comply: tuân thủ” mà là “comply with safety regulations”. Lần sau gặp “with” hoặc “regulations”, bạn nhớ ra ngay. TOEIC lặp lại cụm từ rất nhiều.`]]
 });
 M('toeic-66', {
-  s: [`Bài có đổi lịch: ghi “A đổi với B” trước khi nhìn bảng.`, `Bài ba người: ai có vấn đề, ai từng gặp, ai sẽ giải quyết.`, `In the meantime: trong lúc chờ.`],
+  s: [`Bài có đổi lịch: nhớ “A đổi với B” trước khi nhìn bảng. Vào phòng thi không được ghi chú, nên tập nhớ từ bây giờ.`, `Bài ba người: ai có vấn đề, ai từng gặp, ai sẽ giải quyết.`, `In the meantime: trong lúc chờ.`],
   v: [`M:Chào mừng Aisha tới nhóm phần mềm. Tuần đầu thế nào?
 F:Tốt lắm, cảm ơn anh. Mọi người rất nhiệt tình. Chỉ là tôi không vào được thư mục dự án.
 F2:Lạ nhỉ. Phòng công nghệ thông tin gửi mật khẩu cho chị chưa?
@@ -45,18 +45,18 @@ M('toeic-67', {
   v: [`<b>Email.</b> Kính gửi ông Duarte, tôi viết thư cảm ơn ông về buổi đào tạo tuần trước tại văn phòng chúng tôi. Nhóm bán hàng thấy buổi đó vô cùng (1) ______. Vài người đã bắt đầu dùng cách trả lời câu hỏi khó của ông, và khách hàng (2) ______ tích cực. Chúng tôi muốn mời ông trở lại vào mùa thu để đào tạo các quản lý. (3) ______ Nếu ông quan tâm, xin cho biết ngày nào (4) ______ với ông.`, `<b>Tour thuyền Harbor.</b> Chim buổi sáng: 2 giờ, 35 USD, khởi hành 6:30 sáng. Bữa trưa hải đăng: 3 giờ, 60 USD, gồm bữa ăn. Dạo đảo: 4 giờ, 55 USD, mang giày đi bộ. Nhạc hoàng hôn: 2 giờ, 45 USD, chỉ người lớn. Nhóm từ tám người giảm 10 phần trăm.
 <b>Email của Dina Kovac, 2/7.</b> Tôi tổ chức một ngày đi chơi cho nhóm vào 18/7. Chúng tôi có mười người, hai người sẽ dẫn con theo. Chúng tôi muốn có đồ ăn trên thuyền và rảnh từ 11 giờ sáng tới 4 giờ chiều. Thuyền có mái che phòng khi mưa không?
 <b>Email của Sam Ortiz, 3/7.</b> Cảm ơn chị đã quan tâm. Tour chị muốn còn mười bốn chỗ ngày 18/7. Thuyền rời bến buổi trưa, tầng dưới có mái che hoàn toàn. Trẻ dưới mười hai tuổi trả nửa giá. Để giữ chỗ, cần đặt cọc 100 USD trước 10/7. Nếu thời tiết quá nguy hiểm không chạy được, chúng tôi trả lại toàn bộ tiền.`],
-  x: [[`Tour nào?`, `Dina cần đồ ăn: chỉ “Bữa trưa hải đăng” có bữa ăn. Dài 3 giờ, khởi hành lúc 12 giờ, xong lúc 3 giờ, nằm trong khoảng rảnh. Nhóm có từ mười người nên được giảm 10%. Sam chỉ viết “the tour you have in mind”, không nêu tên, để buộc bạn ghép hai văn bản đầu.`]]
+  x: [[`Tour nào?`, `Dina cần đồ ăn: chỉ “Bữa trưa hải đăng” có bữa ăn. Dài 3 giờ, khởi hành lúc 12 giờ, xong lúc 3 giờ, nằm trong khoảng rảnh. Nhóm có ít nhất mười người, vượt mức tám người, nên được giảm 10%. Sam chỉ viết “the tour you have in mind”, không nêu tên, để buộc bạn ghép hai văn bản đầu.`]]
 });
 M('toeic-68', {
   s: [`Bảy ngày cuối: hai phần ba thời gian cho phần điểm thấp hơn.`, `Làm đề thử lần hai đúng khung giờ thi thật.`, `Chọn sẵn một đáp án mặc định cho câu bí.`],
   x: [[`Vì sao dồn vào phần yếu?`, `Tăng từ 40% lên 60% dễ hơn nhiều so với từ 85% lên 90%. Phần đang thấp còn nhiều câu dễ mà bạn chưa lấy được. Riêng phần mạnh vẫn phải giữ nhịp mỗi ngày vài câu, nhất là phần nghe.`]]
 });
 M('toeic-69', {
-  s: [`Làm liền một mạch, đeo tai nghe như thi thật.`, `Sai câu cũ nghĩa là chưa hiểu, không phải chưa may.`, `Sau bài, chỉ xem lại câu sai, không làm thêm.`],
+  s: [`Làm liền một mạch, nghe bằng loa như ở phòng thi trên giấy.`, `Sai câu cũ nghĩa là chưa hiểu, không phải chưa may.`, `Sau bài, chỉ xem lại câu sai, không làm thêm.`],
   x: [[`Câu từng sai nay lại sai`, `Lần đầu sai có thể do sơ ý. Lần hai sai cùng chỗ là có một hiểu lầm. Hãy viết ra giấy lý do bạn chọn đáp án đó, rồi so với giải thích. Thường bạn sẽ tìm thấy một quy tắc nhớ sai, ví dụ tưởng despite đi với mệnh đề.`]]
 });
 M('toeic-70', {
-  s: [`Bài báo về người: khởi đầu, bước ngoặt, hiện tại, dự định.`, `Thư bảo hiểm: đã nhận gì, còn thiếu gì, việc được và không được làm.`, `Ba ngày cuối đọc để giữ tốc độ, không học từ khó mới.`],
+  s: [`Bài báo về người: khởi đầu, bước ngoặt, hiện tại, dự định.`, `Thư bảo hiểm: đã nhận gì, còn thiếu gì, việc được và không được làm.`, `Năm ngày cuối đọc để giữ tốc độ, không học từ khó mới.`],
   v: [`<b>Từ bàn bếp tới 40 cửa hàng.</b> Khi mất việc ở ngân hàng năm 2016, Marta Lopes bắt đầu bán xà phòng tự làm ở chợ cuối tuần. Những khách đầu tiên thích mùi hương, nhưng họ thường hỏi cùng một câu: có thể mang chai rỗng tới để đổ đầy lại không?
 Bà Lopes chưa từng định bán kiểu đổ đầy lại. “Tôi chỉ cố trả tiền thuê nhà”, bà nói. Nhưng ý tưởng đó hóa ra là trái tim của công việc kinh doanh. Nay Refilla có 40 cửa hàng ở ba nước, và cứ mười khách thì bảy người mang chai của mình.
 Năm ngoái công ty phải đóng hai cửa hàng trong trung tâm thương mại đông khách vì tiền thuê quá cao. Bà Lopes nay thích các tiệm nhỏ gần ga tàu, nơi người ta đi qua mỗi ngày. Kế hoạch tiếp theo là một chiếc máy đổ đầy chai không cần nhân viên. Chiếc đầu tiên sẽ được thử ở Porto mùa thu này.`, `<b>Thư.</b> Kính gửi ông Bowen, chúng tôi đã nhận yêu cầu bồi thường về thiệt hại do nước trong bếp của ông ngày 12/1. Trước khi quyết định, chúng tôi cần thêm hai giấy tờ: báo giá bằng văn bản của một công ty sửa chữa có giấy phép và ảnh chụp khu vực hư hại. Đoạn video ông gửi có ích, nhưng hệ thống của chúng tôi chỉ nhận ảnh tĩnh.

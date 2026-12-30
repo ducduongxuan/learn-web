@@ -3,7 +3,7 @@ M('scrum-09', {
   s: [`Sprint dài cố định, tối đa một tháng, nối tiếp nhau không có khoảng nghỉ.`, `Trong Sprint: không làm hại Sprint Goal, không giảm chất lượng.`, `Phạm vi vẫn được làm rõ và thương lượng lại với Product Owner.`, `Không có Sprint 0, hardening Sprint hay release Sprint.`],
   x: [
     [`Vì sao độ dài phải cố định?`, `Nhịp đều giúp nhóm biết sức mình. Nếu Sprint này hai tuần, Sprint sau ba tuần rưỡi vì “cố nốt cho xong”, số liệu không so được với nhau và vấn đề thật bị giấu đi. Hết giờ mà chưa xong là một thông tin quý: nhóm đã dự báo quá tay hoặc có trở ngại.`],
-    [`Sprint ngắn giảm rủi ro ra sao?`, `Hãy nghĩ Sprint là số tiền tối đa bạn chịu mất nếu đi sai hướng. Sprint một tháng sai hướng thì mất một tháng. Sprint hai tuần thì chỉ mất hai tuần, vì tới Sprint Review bạn đã biết mình sai.`],
+    [`Sprint ngắn giảm rủi ro ra sao?`, `Hãy nghĩ mỗi Sprint là một khoản đặt cược. Sprint một tháng thì mỗi tháng chỉ có một buổi Sprint Review. Sprint hai tuần thì có hai buổi, nên khả năng phát hiện sai sớm cao hơn và phần công sức chịu rủi ro nhỏ hơn.`],
     [`Đổi phạm vi khác với đổi mục tiêu`, `Sprint Goal là “khách tự mở được tài khoản”. Nhóm phát hiện xác minh qua điện thoại quá khó nên bàn với Product Owner chỉ làm qua email. Phạm vi giảm nhưng mục tiêu vẫn đạt, nên được phép. Còn nếu bỏ kiểm thử để kịp thì đó là giảm chất lượng, không được phép.`]
   ]
 });
@@ -12,7 +12,7 @@ M('scrum-10', {
   x: [
     [`Vì sao phải hỏi “vì sao” trước?`, `Nếu bắt đầu bằng danh sách việc, nhóm sẽ có mười việc rời rạc. Khi có sự cố, không ai biết nên bỏ việc nào. Khi đã có mục tiêu, câu trả lời rõ ràng: giữ những việc cần cho mục tiêu, bàn lại phần còn lại.`],
     [`Dự báo dựa trên đâu?`, `Ba thứ: các Sprint trước làm được bao nhiêu, Sprint này có bao nhiêu người và ngày nghỉ, và tiêu chuẩn Done đòi hỏi những gì. Nhóm thường làm 30 điểm nhưng tuần này hai người nghỉ phép thì chọn 30 điểm là tự lừa mình.`],
-    [`Không cần lên kế hoạch hết`, `Chỉ cần đủ chi tiết để bắt đầu vài ngày đầu. Phần còn lại rõ dần trong Sprint. Đáp án nói mọi công việc phải được phân công cho từng người trước khi kết thúc Sprint Planning là sai.`]
+    [`Không cần lên kế hoạch hết`, `Developers lên kế hoạch cho từng hạng mục được chọn để đạt Definition of Done, thường chia thành việc từ một ngày trở xuống. Kế hoạch chỉ cần đủ rõ để kiểm tra tiến độ ở Daily Scrum, rồi được bổ sung trong Sprint. Đáp án nói mọi công việc phải được phân công cho từng người trước khi kết thúc Sprint Planning là sai.`]
   ]
 });
 M('scrum-11', {
@@ -27,14 +27,14 @@ M('scrum-12', {
   s: [`Mục đích: xem kết quả Sprint và quyết định điều chỉnh tiếp theo.`, `Có Scrum Team và các bên liên quan chính; tối đa 4 giờ.`, `Đầu ra: Product Backlog có thể được cập nhật.`, `Không phải buổi xin duyệt, không phải cổng phát hành.`],
   x: [
     [`Vì sao gọi là buổi làm việc?`, `Nếu nhóm trình diễn xong rồi mọi người vỗ tay ra về, không ai học được gì. Giá trị nằm ở phần trao đổi: người dùng thử và nói chỗ nào vướng, bộ phận kinh doanh báo đối thủ vừa ra tính năng mới, rồi cả nhóm bàn nên làm gì tiếp.`],
-    [`Hạng mục chưa Done`, `Không được trình bày như một phần của Increment, vì sẽ khiến người xem hiểu sai tiến độ. Nó quay về Product Backlog để Product Owner cân nhắc. Không có chuyện tính “xong 80%”, và nó cũng không tự động sang Sprint sau.`],
-    [`Phát hành có phải đợi buổi này không?`, `Không. Increment đạt Done có thể giao bất cứ lúc nào trong Sprint nếu Product Owner thấy hợp lý.`]
+    [`Hạng mục chưa Done`, `Không được phát hành, cũng không được đem trình bày ở Sprint Review, vì sẽ khiến người xem hiểu sai tiến độ. Nó quay về Product Backlog để Product Owner cân nhắc. Không có chuyện tính “xong 80%”, và nó cũng không tự động sang Sprint sau.`],
+    [`Phát hành có phải đợi buổi này không?`, `Không. Increment đạt Done có thể được giao trước khi Sprint kết thúc. Sprint Review không phải cổng duyệt phát hành.`]
   ]
 });
 M('scrum-13', {
-  s: [`Retrospective soi <b>cách làm việc</b>, Review soi <b>sản phẩm</b>.`, `Chỉ Scrum Team tham gia; tối đa 3 giờ; là sự kiện cuối của Sprint.`, `Cải tiến tác động lớn nhất được làm sớm nhất có thể.`, `Bản 2020: <b>có thể</b> đưa cải tiến vào Sprint Backlog, không bắt buộc.`],
+  s: [`Retrospective soi <b>cách làm việc</b>, Review soi <b>sản phẩm</b>.`, `Dành cho cả Scrum Team; tối đa 3 giờ; là sự kiện cuối của Sprint.`, `Cải tiến tác động lớn nhất được làm sớm nhất có thể.`, `Bản 2020: <b>có thể</b> đưa cải tiến vào Sprint Backlog, không bắt buộc.`],
   x: [
-    [`Vì sao tách khỏi Sprint Review?`, `Hai buổi cần hai bầu không khí. Review cần khách và người dùng để nghe ý kiến về sản phẩm. Retrospective cần sự riêng tư, để mọi người dám nói “tuần rồi chúng ta phối hợp kém”. Có người ngoài ngồi nghe, chuyện khó sẽ không được nói.`],
+    [`Vì sao tách khỏi Sprint Review?`, `Hai buổi cần hai bầu không khí. Review cần các bên liên quan chính, có thể gồm khách và người dùng, để nghe ý kiến về sản phẩm. Retrospective cần sự riêng tư, để mọi người dám nói “tuần rồi chúng ta phối hợp kém”. Có người ngoài ngồi nghe, chuyện khó sẽ không được nói.`],
     [`Một buổi tốt kết thúc bằng gì?`, `Bằng một hai thay đổi cụ thể có thể thử ngay, không phải danh sách hai mươi điều than phiền. Ví dụ: “Từ mai, ai mở yêu cầu rà soát mã thì nhắn thẳng người rà soát”. Sprint sau nhìn lại xem có đỡ hơn không. Đó chính là vòng kiểm tra và thích ứng áp vào bản thân nhóm.`],
     [`Đừng quên Definition of Done`, `DoD cũng được đem ra soi ở đây. Nếu lỗi lọt ra ngoài nhiều, nhóm có thể siết thêm một điều kiện vào DoD.`]
   ]
@@ -44,7 +44,7 @@ M('scrum-14', {
   x: [
     [`Timebox giúp gì?`, `Khi biết chỉ có 15 phút, người ta nói điều quan trọng trước. Không giới hạn thì cuộc họp phình ra đúng bằng thời gian rảnh. Timebox không phải mức phải ngồi đủ: Planning đạt mục đích sau 5 giờ thì dừng.`],
     [`Hai trường hợp hủy hay nhầm`, `<b>Nên hủy:</b> Sprint Goal là tích hợp với một đối tác, mà đối tác vừa ngừng dịch vụ. Làm tiếp cũng vô ích.`, `<b>Không hủy:</b> nhóm nhận ra sẽ không làm hết việc. Mục tiêu vẫn đáng, nên bàn lại phạm vi với Product Owner và đi tiếp.`],
-    [`Hủy rồi thì sao?`, `Phần đã Done được xem lại, có thể đem giao. Phần chưa xong quay về Product Backlog. Nhóm bắt đầu Sprint mới. Hủy Sprint hiếm và tốn kém, vì mọi người phải lập kế hoạch lại.`]
+    [`Hủy rồi thì sao?`, `Bản 2020 chỉ quy định khi nào được hủy và ai được hủy. Thực hành thường gặp: phần đã Done được xem lại, có thể đem giao; phần chưa xong quay về Product Backlog. Nhóm bắt đầu Sprint mới. Hủy Sprint hiếm và tốn kém, vì mọi người phải lập kế hoạch lại.`]
   ]
 });
 M('scrum-15', {

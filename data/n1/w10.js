@@ -50,7 +50,7 @@ L('n1-10-3', {
   g: ['Đọc điều kiện trước, bảng sau', 'Loại trừ theo từng điều kiện'],
   k: [
     ['ol', ['Đọc câu hỏi, liệt kê điều kiện: nơi ở, giờ rảnh, tiền, đã từng học chưa.', 'Đọc phần ghi chú dưới bảng, vì đó là nơi có ngoại lệ.', 'Mỗi điều kiện loại bớt vài dòng trong bảng.']],
-    ['table', ['Từ hay gặp', 'Nghĩa'], [['在住・在勤・在学', 'đang sống, đang làm, đang học ở'], ['必着', 'phải tới nơi trước hạn'], ['併用不可', 'không dùng cùng lúc'], ['〜に限り', 'chỉ riêng'], ['とみなす', 'coi như là']]]
+    ['table', ['Từ hay gặp', 'Nghĩa'], [['在住・在勤・在学', 'đang sống, đang làm, đang học ở'], ['必着', 'phải tới nơi chậm nhất vào ngày ghi'], ['併用不可', 'không dùng cùng lúc'], ['〜に限り', 'chỉ riêng'], ['とみなす', 'coi như là']]]
   ],
   q: [
     { p: `<b>みどり山市民大学　春の講座案内</b>
@@ -102,7 +102,7 @@ L('n1-10-5', {
       ['〜ようが〜まいが', 'dù có… hay không', 'V よう ＋ が ＋ V まい ＋ が', 'Cũng nói 〜ようと〜まいと.', '行こうが行くまいが、君の自由だ。', 'Đi hay không là quyền của bạn.']]]
   ],
   q: [
-    ['kanji', '父は、医者になる夢に<u>挫折</u>したことがあるという。', ['ざせつ', 'させつ', 'ざおれ', 'ざせち'], '挫折 đọc là ざせつ.'],
+    ['kanji', '父は、医者を目指していた頃、一度<u>挫折</u>したことがあるという。', ['ざせつ', 'させつ', 'ざおれ', 'ざせち'], '挫折 đọc là ざせつ.'],
     ['context', '彼は、耳の痛い批判にも（　　）に耳を傾けた。', ['真摯', '怠慢', '軽率', '緻密'], 'Lắng nghe một cách chân thành, nghiêm túc: 真摯に耳を傾ける.'],
     ['form', '二人の選手は、最後まで抜き（　　）抜かれ（　　）の接戦を続けた。', ['つ…つ', 'なり…なり', 'たり…たり', 'ては…ては'], 'Cụm cố định 抜きつ抜かれつ. たり phải nối 抜いたり.'],
     ['star', '彼は、', ['人が', '見ていようが', 'いまいが、', '手を'], '抜かない。', 1, 'Dù có ai nhìn hay không, người đó cũng không làm qua loa (手を抜く).'],

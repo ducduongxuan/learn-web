@@ -4,14 +4,14 @@ M('pmp-48', {
   x: [
     [`Vì sao làm ít cùng lúc lại nhanh hơn?`, `Nhóm có 20 việc dở và mỗi tuần xong 5 việc: trung bình một việc nằm 4 tuần. Giảm xuống 10 việc dở, vẫn xong 5 việc mỗi tuần: chỉ còn 2 tuần. Không ai làm nhanh hơn, chỉ là việc bớt nằm chờ. Đó là định luật Little.`],
     [`Cột đầy thì làm gì?`, `Cột “Kiểm thử” đã chạm giới hạn 3. Lập trình viên vừa xong việc không được đẩy thêm sang. Họ nên giúp kiểm thử cho thông. Đáp án “tăng giới hạn WIP” chỉ che điểm nghẽn.`],
-    [`Chọn khung nào?`, `Việc đến bất chợt như hỗ trợ khách hàng: Kanban, vì không thể khóa kế hoạch hai tuần. Xây sản phẩm mới cần phản hồi đều: Scrum. Lỗi nhiều do mã kém: thêm thực hành của XP. Các khung có thể dùng chung.`]
+    [`Chọn khung nào?`, `Việc đến bất chợt như hỗ trợ khách hàng: Kanban, vì việc đến liên tục và thứ tự ưu tiên đổi hằng ngày. Xây sản phẩm mới cần phản hồi đều: Scrum. Lỗi nhiều do mã kém: thêm thực hành của XP. Các khung có thể dùng chung.`]
   ]
 });
 M('pmp-49', {
   s: [`CFD: dải nào phình ra là khâu đó nghẽn.`, `Lead time tính từ lúc yêu cầu; cycle time tính từ lúc bắt đầu làm.`, `Velocity đếm điểm, throughput đếm số việc.`],
   x: [
     [`Lead time và cycle time ở quán phở`, `Bạn gọi món lúc 12:00, bếp bắt đầu làm lúc 12:15, bưng ra lúc 12:20. Lead time 20 phút, cycle time 5 phút. Khách bực vì 20 phút. Mua bếp mạnh hơn để giảm 5 xuống 4 không giúp mấy; phải giảm 15 phút chờ.`],
-    [`Đọc CFD từng bước`, `Chọn một ngày, nhìn theo chiều dọc: bề dày của dải “Kiểm thử” là số việc đang chờ kiểm thử hôm đó. Nhìn theo chiều ngang giữa hai đường ngoài cùng: đó là thời gian một việc đi hết quy trình. Dải dày lên theo thời gian nghĩa là việc vào nhanh hơn việc ra.`],
+    [`Đọc CFD từng bước`, `Chọn một ngày, nhìn theo chiều dọc: bề dày của dải “Kiểm thử” là số việc đang ở bước kiểm thử hôm đó. Nhìn theo chiều ngang giữa đường “bắt đầu” và đường “xong”: đó là ước tính thời gian trung bình để đi hết quy trình. Dải dày lên theo thời gian nghĩa là việc vào nhanh hơn việc ra.`],
     [`Sau khi thấy điểm nghẽn`, `Đừng giục người ở khâu đó. Cùng nhóm tìm lý do: thiếu người, việc đến dồn cục, hay môi trường thử hỏng? Sau đó mới giới hạn WIP hoặc chia người sang giúp.`]
   ]
 });

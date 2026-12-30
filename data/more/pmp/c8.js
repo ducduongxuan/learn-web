@@ -8,7 +8,7 @@ M('pmp-68', {
   x: [[`Một câu hỏi cho mọi tình huống agile`, `“Cách này có làm nhóm tự lập hơn và có phản hồi sớm hơn không?” Thêm báo cáo hằng ngày: không. Mời người dùng xem bản đầu: có. Giao việc cho từng người: không. Đáp án PMI chọn gần như luôn trả lời “có”.`]]
 });
 M('pmp-69', {
-  s: [`EVM: EV đứng đầu mọi công thức chênh lệch và chỉ số.`, `Dự báo: EAC, ETC, VAC, TCPI.`, `PERT chia 6, tam giác chia 3. Kênh = n(n − 1) ÷ 2.`],
+  s: [`EVM: CV, SV, CPI, SPI đều bắt đầu bằng EV.`, `Dự báo: EAC, ETC, VAC, TCPI.`, `PERT chia 6, tam giác chia 3. Kênh = n(n − 1) ÷ 2.`],
   x: [[`Nhớ bằng nghĩa, không bằng chữ cái`, `ETC là “còn phải chi bao nhiêu”, nên lấy tổng dự kiến trừ phần đã chi. VAC là “cuối cùng lệch bao nhiêu”, nên lấy ngân sách trừ tổng dự kiến. TCPI là “việc còn lại chia cho tiền còn lại”. Hiểu câu nói bằng tiếng Việt thì quên ký hiệu vẫn dựng lại được công thức.`]]
 });
 M('pmp-70', {
@@ -17,7 +17,7 @@ M('pmp-70', {
 });
 M('pmp-71', {
   s: [`Mốc: 13 phút câu 10, 26 phút câu 20, 38 phút câu 30.`, `Trượt mốc thì tăng tốc ở câu ngắn, không bỏ đọc câu hỏi.`, `Đạt từ 80% ở đây chưa thay được đề đủ 240 phút.`],
-  x: [[`Xem lại bài thi thử`, `Đừng chỉ nhìn tổng điểm. Tách điểm theo ba miền và theo thời gian: mười câu đầu, giữa, cuối. Điểm tụt ở mười câu cuối là do sức bền, chữa bằng đề dài. Điểm thấp đều ở một miền là do kiến thức, chữa bằng cách đọc lại bài gốc.`]]
+  x: [[`Xem lại bài thi thử`, `Đừng chỉ nhìn tổng điểm. Tách điểm theo ba miền và theo thời gian: mười câu đầu, giữa, cuối. Điểm tụt ở mười câu cuối thường do sức bền hoặc cách chia giờ, chữa bằng đề dài. Điểm thấp đều ở một miền thường do hổng kiến thức, chữa bằng cách đọc lại bài gốc.`]]
 });
 M('pmp-72', {
   s: [`Hôm nay chỉ ôn nhẹ, không học thêm phần mới.`, `Giấy tờ khớp tên đăng ký; máy, mạng, phòng thi kiểm tra trước.`, `Không bỏ trống câu nào; sau giờ nghỉ không sửa được phần trước.`],

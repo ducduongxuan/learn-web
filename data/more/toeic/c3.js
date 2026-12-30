@@ -30,11 +30,11 @@ M('toeic-27', {
   v: [`F:Chào mọi người. Đây là lời nhắc từ ban quản lý tòa nhà. Từ thứ Hai tới, cửa chính sẽ khóa sau 6 giờ tối. Nếu định làm việc muộn, mọi người cần dùng thẻ nhân viên để ra vào. Vui lòng thử thẻ tại bàn bảo vệ trước cuối tuần này. Nếu thẻ không dùng được, nhân viên ở đó sẽ đổi miễn phí. Cảm ơn mọi người đã giúp giữ tòa nhà an toàn.`, `M:Chào mọi người. Tôi xin cập nhật về việc sửa tòa nhà. Như mọi người đã biết, cả tòa nhà đang được lắp máy lạnh mới, lần lượt từng tầng. Nhóm ở tầng hai đã xong và mọi việc suôn sẻ. Tuần tới tới lượt nhóm thiết kế. Các bạn sẽ làm việc ở trung tâm đào tạo từ thứ Hai tới thứ Năm. Vui lòng dán nhãn máy tính trước thứ Sáu, phần còn lại đội chuyển đồ sẽ lo. Có thắc mắc thì gọi số máy lẻ 212.`],
   x: [
     [`Ví dụ ghép bảng`, `Bảng ghi tầng và tên nhóm. Đề hỏi “tầng nào sẽ được làm tuần tới?”. Người nói chỉ nhắc “the design team”, bạn dò bảng thấy Design ở tầng 3. Nếu bài nói thẳng “the third floor” thì bảng đã thừa, nên đề không bao giờ làm vậy.`],
-    [`Phân biệt việc bắt buộc và việc của người khác`, `“Please label your computers” là việc của người nghe. “The movers will do the rest” là việc của đội chuyển đồ. Câu hỏi về người nghe thì chỉ lấy phần có “you” hoặc “please”.`]
+    [`Phân biệt việc bắt buộc và việc của người khác`, `“Please label your computers” là việc của người nghe. “The movers will do the rest” là việc của đội chuyển đồ. Câu hỏi về người nghe thì tìm câu có “you”, “please”, câu mệnh lệnh, hoặc “All employees must…”.`]
   ]
 });
 M('toeic-28', {
-  s: [`Câu suy luận vẫn phải chứng minh được bằng một câu trong bài.`, `Nội quy: chú ý điều kiện, thời hạn, ngoại lệ.`, `At least, up to, at all times là những từ hay bị đổi trong đáp án sai.`],
+  s: [`Câu suy luận vẫn phải có căn cứ trong bài, có khi phải ghép hai câu.`, `Nội quy: chú ý điều kiện, thời hạn, ngoại lệ.`, `At least, up to, at all times là những từ hay bị đổi trong đáp án sai.`],
   v: [`<b>Quy định làm việc từ xa.</b> Nhân viên đã làm đủ ba tháng được làm ở nhà tối đa hai ngày một tuần. Yêu cầu phải gửi cho cấp trên trước ít nhất một tuần. Vui lòng dùng mẫu trực tuyến; không nhận yêu cầu qua điện thoại.
 Vào ngày làm từ xa, nhân viên cần sẵn sàng liên lạc từ 10 giờ sáng tới 3 giờ chiều và cập nhật lịch chung. Được mang máy tính xách tay của công ty về nhà, nhưng hồ sơ khách hàng bản in phải luôn ở lại văn phòng.
 Các nhóm gặp khách trực tiếp như Lễ tân và Bán hàng thực địa nên trao đổi với phòng Nhân sự về những hình thức linh hoạt khác.`],
@@ -48,7 +48,7 @@ M('toeic-29', {
   v: [`<b>Thư.</b> Kính gửi cô Lambert, chúng tôi vui mừng mời cô vào vị trí trợ lý biên tập tại Finch Press. Ngày làm việc đầu tiên là thứ Hai 3/6. Cô sẽ (1) ______ bà Howell, biên tập viên cao cấp. Trong tuần đầu, cô sẽ dự vài buổi đào tạo (2) ______ giúp cô làm quen với hệ thống. (3) ______ Xin cô ký cả hai bản và gửi lại một bản trước ngày 20/5. Nếu có thắc mắc, xin đừng (4) ______ liên hệ với tôi.`],
   x: [
     [`Họ hàng của “apply”`, `Đuôi -ant chỉ người: applicant, assistant, participant. Đuôi -tion chỉ việc hoặc vật: application, promotion. Học một động từ thì học luôn cả nhà của nó, vì Part 5 thường đưa cả bốn thành viên vào bốn lựa chọn.`],
-    [`Đọc thư mời làm việc`, `Loại thư này gần như luôn có: vị trí, ngày bắt đầu, cấp trên trực tiếp, giấy tờ cần ký, hạn trả lời. Biết trước năm mục, bạn đọc nhanh hơn và đoán được câu chèn. Câu “Please sign both copies” cho thấy câu trước nó phải nhắc tới bản hợp đồng gửi kèm.`]
+    [`Đọc thư mời làm việc`, `Loại thư này gần như luôn có: vị trí, ngày bắt đầu, cấp trên trực tiếp, giấy tờ cần ký, hạn trả lời. Biết trước năm mục, bạn đọc nhanh hơn và đoán được câu chèn. Câu “Please sign both copies” cho thấy có hai bản giấy tờ cần ký. Ở bài này, đó là manh mối để chọn câu nói về hợp đồng gửi kèm.`]
   ]
 });
 M('toeic-30', {
@@ -68,7 +68,7 @@ F:Hôm nay đường dẫn bị lỗi. Tôi sẽ gửi mẫu đơn qua email. An
   ]
 });
 M('toeic-31', {
-  s: [`Bài có lịch trong ngày: gắn mỗi việc với một mốc giờ.`, `Bài chia tay: chức vụ, thành tích, dự định sắp tới.`, `After lunch, before that, then đổi thứ tự sự việc.`],
+  s: [`Bài có lịch trong ngày: gắn mỗi việc với một mốc giờ.`, `Bài chia tay: chức vụ, thành tích, dự định sắp tới.`, `After lunch, before that, then cho biết thứ tự sự việc; “before that” là việc xảy ra trước.`],
   v: [`M:Chào mừng các bạn tới ngày làm việc đầu tiên tại Corwin Electronics. Tôi là Alan, phụ trách đào tạo. Sáng nay chúng ta sẽ tham quan nhà máy. Các bạn đeo kính bảo hộ có trong túi chào mừng nhé. Sau bữa trưa, các bạn sẽ gặp trưởng nhóm và nhận máy tính. Một điều quan trọng: khu sản xuất không được chụp ảnh, nên hãy để điện thoại trong tủ khóa. Có ai hỏi gì trước khi bắt đầu không?`, `F:Chào buổi tối. Hôm nay chúng ta có mặt để chúc mừng Hannah Wells, người sắp nghỉ hưu sau ba mươi hai năm làm việc tại công ty. Hannah bắt đầu là lễ tân, và mười năm qua đứng đầu bộ phận chăm sóc khách hàng. Dưới sự dẫn dắt của cô, số khiếu nại giảm một nửa. Cô cũng lập ra chương trình kèm cặp mà nhiều bạn ở đây đã tham gia. Tháng tới, cô sẽ bắt đầu dạy bán thời gian tại một trường cao đẳng cộng đồng. Hannah, mời cô lên phát biểu vài lời.`],
   x: [
     [`Dùng ngón tay làm lịch`, `Khi nghe “This morning”, gập một ngón: tham quan. “After lunch”, ngón thứ hai: gặp trưởng nhóm, nhận máy tính. Đề hỏi “buổi sáng làm gì?” thì chỉ nhìn ngón thứ nhất. Đáp án gài là những việc có thật nhưng thuộc ngón kia.`],
@@ -88,7 +88,7 @@ Hồ sơ của tôi đính kèm. Cấp trên của tôi, ông Ellis, tuần này
   ]
 });
 M('toeic-33', {
-  s: [`Refund: trả tiền. Exchange: đổi hàng. Replacement: hàng thay thế.`, `Quote: báo giá trước khi mua. Invoice: hóa đơn đòi tiền. Receipt: biên lai đã trả.`, `In bulk: số lượng lớn; temporarily: tạm thời.`],
+  s: [`Refund: hoàn tiền. Exchange: đổi hàng. Replacement: hàng thay thế.`, `Quote: báo giá trước khi mua. Invoice: hóa đơn đòi tiền. Receipt: biên lai đã trả.`, `In bulk: số lượng lớn; temporarily: tạm thời.`],
   v: [`<b>Email.</b> Kính gửi ông Patel, cảm ơn ông đã đặt hàng. Chúng tôi xin báo một món, kệ sách gỗ sồi, (1) ______ hết hàng. Dự kiến có lô mới vào 18/4. Ba món còn lại (2) ______ khỏi kho sáng nay và sẽ tới trong ba ngày. (3) ______ (4) ______ ông không muốn đợi kệ sách, chúng tôi có thể hoàn lại toàn bộ tiền món đó. Ông chỉ cần trả lời thư này.`],
   x: [
     [`Đi theo một đơn hàng`, `Hỏi giá → nhận <b>quote</b>. Đồng ý → <b>place an order</b>. Hàng gửi đi → <b>shipment</b>, <b>track</b> được. Bên bán đòi tiền → <b>invoice</b>. Trả xong → <b>receipt</b>. Hàng lỗi → <b>defective</b>, xin <b>refund</b> hoặc <b>replacement</b>. Học từ theo câu chuyện này nhớ lâu hơn học theo bảng chữ cái.`],
@@ -109,7 +109,7 @@ M:Nếu chị đặt ba mươi, giá mỗi thùng sẽ giảm. Giấy không b�
 F:Hay quá. Được, vậy lấy ba mươi. Anh giao một nửa trong tuần này được không?
 M:Được chứ. Sáng thứ Năm nhé?`],
   x: [
-    [`Vì sao luôn có đổi ý?`, `Nếu người mua nói một con số từ đầu tới cuối thì ai cũng trả lời được. Đề cho “twenty” trước, rồi “thirty” để kiểm tra bạn có nghe hết không. Trong bảng, 20 thùng là 11 USD, 30 thùng là 10 USD, và cả hai đều nằm trong lựa chọn.`],
+    [`Vì sao luôn có đổi ý?`, `Nếu người mua nói một con số từ đầu tới cuối thì ai cũng trả lời được. Đề cho “twenty” trước, rồi “thirty” để kiểm tra bạn có nghe hết không. Trong bảng, 20 thùng là 11 USD mỗi thùng, 30 thùng là 10 USD mỗi thùng, và cả hai đều nằm trong lựa chọn.`],
     [`Câu chốt`, `Hãy nghe các cụm “All right, let’s do…”, “I’ll take…”, “That works”. Đó là lúc quyết định được chốt. Mọi con số trước đó chỉ là đề xuất.`]
   ]
 });

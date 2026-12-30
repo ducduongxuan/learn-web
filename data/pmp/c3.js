@@ -9,12 +9,12 @@ L('pmp-16', {
     ['cmp', ['OPA: tài sản quy trình của tổ chức', ['Quy trình, mẫu biểu, kho bài học', 'Nằm trong tầm kiểm soát nội bộ']], ['EEF: yếu tố môi trường', ['Luật, thị trường, văn hóa, hạ tầng', 'Dự án phải chấp nhận']]],
     ['terms', [
       ['governance', 'quản trị', 'Khung ra quyết định và giám sát.'],
-      ['threshold', 'ngưỡng', 'Mức lệch mà khi chạm tới thì phải báo lên.'],
+      ['threshold', 'ngưỡng', 'Mức mà khi đạt tới hoặc vượt qua thì phải thực hiện hành động đã định, thường là báo lên.'],
       ['phase gate', 'cổng giai đoạn', 'Điểm dừng để quyết định đi tiếp, chỉnh hay dừng.'],
       ['PMO', 'văn phòng quản lý dự án', 'Ba kiểu: supportive, controlling, directive.']]]
   ],
   q: [
-    ['be1', 'Quy định: lệch chi phí trên 10% phải trình ban chỉ đạo. Dự báo hiện tại vượt 12%. Bạn nên làm gì?', ['Trình ban chỉ đạo kèm phân tích và phương án xử lý', 'Tìm cách cắt giảm trước, nếu không được mới báo cáo', 'Dùng quỹ dự phòng quản lý để bù phần vượt', 'Điều chỉnh baseline chi phí rồi thông báo sau'], 'Đã vượt ngưỡng thì phải theo đường leo thang. Quỹ dự phòng quản lý không thuộc quyền quản lý dự án.'],
+    ['be1', 'Quy định: lệch chi phí trên 10% phải trình ban chỉ đạo. Dự báo hiện tại vượt 12%. Bạn nên làm gì?', ['Trình ban chỉ đạo kèm phân tích và phương án xử lý', 'Tìm cách cắt giảm trước, nếu không được mới báo cáo', 'Dùng quỹ dự phòng quản lý để bù phần vượt', 'Điều chỉnh baseline chi phí rồi thông báo sau'], 'Đã vượt ngưỡng thì phải theo đường leo thang. Quản lý dự án không được tự dùng quỹ dự phòng quản lý khi chưa được cấp có thẩm quyền duyệt.'],
     ['be1', 'PMO của công ty cung cấp biểu mẫu và tư vấn, nhưng không bắt buộc dự án phải dùng. Đây là kiểu PMO nào?', ['Supportive', 'Controlling', 'Directive', 'Matrix'], 'Supportive hỗ trợ và ít kiểm soát. Controlling yêu cầu tuân thủ, directive trực tiếp quản lý.'],
     ['be1', 'Đâu là yếu tố môi trường doanh nghiệp (EEF)?', ['Luật lao động của nước sở tại', 'Mẫu biên bản họp của công ty', 'Kho bài học kinh nghiệm', 'Quy trình mua sắm nội bộ'], 'EEF nằm ngoài tầm kiểm soát của dự án. Ba lựa chọn kia là OPA.'],
     ['be1', 'Mục đích chính của cổng giai đoạn (phase gate) là gì?', ['Quyết định dự án đi tiếp, điều chỉnh hay dừng', 'Ăn mừng việc hoàn thành một giai đoạn', 'Thay quản lý dự án nếu bị chậm tiến độ', 'Nghỉ giữa hai giai đoạn cho nhóm hồi sức'], 'Đó là điểm kiểm soát của governance: còn đáng đầu tư tiếp hay không.'],
@@ -48,15 +48,15 @@ L('pmp-18', {
   t: 'Kiểm soát thay đổi trong predictive',
   g: ['Thuộc trình tự xử lý một yêu cầu thay đổi', 'Phân biệt hành động khắc phục, phòng ngừa và sửa lỗi'],
   k: [
-    ['flow', ['Ghi vào change log', 'Đánh giá tác động', 'Trình CCB quyết', 'Cập nhật kế hoạch, baseline', 'Thông báo và thực hiện']],
+    ['flow', ['Ghi vào change log', 'Đánh giá tác động', 'Trình người có thẩm quyền (CCB)', 'Duyệt: cập nhật phần bị ảnh hưởng', 'Thông báo và thực hiện']],
     ['table', ['Loại', 'Nhằm', 'Ví dụ'], [
       ['Corrective action', 'Đưa kết quả trở lại đúng kế hoạch', 'Thêm người để bù tiến độ đang trễ'],
       ['Preventive action', 'Tránh lệch trong tương lai', 'Đào tạo trước khi dùng thiết bị mới'],
       ['Defect repair', 'Sửa sản phẩm lỗi', 'Đổ lại phần bê tông không đạt'],
       ['Updates', 'Cập nhật tài liệu, kế hoạch', 'Sửa bản vẽ theo ý kiến mới']]],
-    ['ul', ['Mọi thay đổi chạm tới <b>baseline</b> đều phải qua kiểm soát thay đổi.', 'Yêu cầu nào cũng được ghi lại, kể cả khi <b>bị từ chối</b>.', 'Ai cũng có thể đề xuất; nên có văn bản.']],
+    ['ul', ['Mọi thay đổi chạm tới <b>baseline</b> đều phải qua kiểm soát thay đổi.', 'Yêu cầu nào cũng được ghi lại, kể cả khi <b>bị từ chối</b>.', 'Ai cũng có thể đề xuất, kể cả bằng lời; nhưng phải được ghi nhận chính thức.']],
     ['terms', [
-      ['CCB (change control board)', 'ban kiểm soát thay đổi', 'Nhóm có quyền duyệt hoặc từ chối thay đổi.'],
+      ['CCB (change control board)', 'ban kiểm soát thay đổi', 'Nhóm duyệt hoặc từ chối các thay đổi thuộc thẩm quyền của mình. Thay đổi nhỏ có thể được giao cho quản lý dự án quyết.'],
       ['change log', 'sổ thay đổi', 'Ghi mọi yêu cầu và trạng thái của nó.'],
       ['baseline', 'đường cơ sở', 'Bản đã duyệt của phạm vi, tiến độ, chi phí, dùng để so sánh.']]]
   ],
@@ -76,16 +76,16 @@ L('pmp-19', {
     ['cmp', ['Agile', ['Yêu cầu mới vào product backlog', 'Product owner sắp thứ tự', 'Không đổi mục tiêu của vòng lặp đang chạy']], ['Predictive', ['Yêu cầu thay đổi chính thức', 'CCB quyết', 'Cập nhật baseline']], ['Hybrid', ['Phần nào theo cơ chế của phần đó', 'Thay đổi chạm mốc, hợp đồng, baseline thì qua kiểm soát']]],
     ['p', 'Agile cố định <b>thời gian và chi phí</b>, để <b>phạm vi</b> linh hoạt. Predictive thường cố định phạm vi, rồi ước lượng thời gian và chi phí. Nhớ điều này sẽ chọn đúng đáp án "cắt gì khi bị trễ".'],
     ['terms', [
-      ['product backlog', 'danh sách việc của sản phẩm', 'Nơi tiếp nhận mọi yêu cầu mới trong agile.'],
+      ['product backlog', 'danh sách việc của sản phẩm', 'Danh sách được sắp thứ tự, nơi tiếp nhận yêu cầu mới trong Scrum và nhiều nhóm agile.'],
       ['iteration goal', 'mục tiêu vòng lặp', 'Được giữ ổn định khi vòng lặp đang chạy.'],
       ['scope creep', 'phạm vi phình ngoài kiểm soát', 'Thêm việc mà không điều chỉnh thời gian, chi phí, nguồn lực.']]]
   ],
   q: [
     ['be3', 'Dự án hybrid: phần mềm làm agile, phần cứng đã chốt baseline. Một yêu cầu mới làm lùi mốc giao phần cứng. Xử lý thế nào?', ['Đưa qua quy trình kiểm soát thay đổi', 'Thêm vào product backlog của nhóm phần mềm', 'Để nhóm phần cứng tự quyết định', 'Chờ tới buổi review cuối vòng lặp'], 'Thay đổi chạm tới baseline phần cứng nên đi theo cơ chế của phần predictive.'],
     ['be3', 'Backlog cứ tăng đều trong khi ngày phát hành cố định. Hành động nào hợp lý nhất?', ['Cùng product owner sắp lại thứ tự và bỏ mục ít giá trị', 'Tăng số giờ làm mỗi ngày cho đến khi kịp hạn', 'Khóa backlog, không nhận thêm yêu cầu nào nữa', 'Xin lùi ngày phát hành mỗi khi có mục mới'], 'Thời gian cố định thì phạm vi phải linh hoạt. Khóa backlog trái với tinh thần đón nhận thay đổi.'],
-    ['be3', 'Giữa vòng lặp, khách hàng nói mục tiêu của vòng lặp này không còn ý nghĩa vì thị trường đã đổi. Ai nên quyết định bước tiếp?', ['Product owner, sau khi trao đổi với nhóm', 'Ban kiểm soát thay đổi của công ty', 'Lập trình viên trưởng của nhóm', 'Không ai, vì vòng lặp không được đổi'], 'Mục tiêu mất ý nghĩa thì product owner có thể dừng vòng lặp để lập kế hoạch lại.'],
+    ['be3', 'Nhóm dùng Scrum. Giữa Sprint, khách hàng nói Sprint Goal không còn ý nghĩa vì thị trường đã đổi. Ai nên quyết định bước tiếp?', ['Product owner, sau khi trao đổi với nhóm', 'Ban kiểm soát thay đổi của công ty', 'Lập trình viên trưởng của nhóm', 'Không ai, vì Sprint không được đổi'], 'Trong Scrum, chỉ Product Owner có quyền hủy Sprint khi Sprint Goal lỗi thời.'],
     ['be3', 'Nhóm agile bực mình vì khách đổi ý sau mỗi buổi review. Người dẫn dắt nên nói gì?', ['Thay đổi sau review là phản hồi có ích và nằm trong dự tính', 'Từ nay khách chỉ được đổi ý tối đa hai lần', 'Nhóm nên chốt yêu cầu bằng chữ ký của khách', 'Nhóm nên bớt cho khách xem sản phẩm dở dang'], 'Phản hồi sớm là lý do chọn agile. Có thể cải thiện thêm bằng cách tinh chỉnh backlog cùng khách.'],
-    ['be3', 'Trong agile, tình trạng của các thay đổi được cho mọi người biết bằng cách nào phù hợp nhất?', ['Backlog và bảng công việc mà ai cũng xem được', 'Biên bản họp ban kiểm soát thay đổi hằng tháng', 'Thư riêng gửi cho từng người yêu cầu', 'Không cần cho biết vì thay đổi là bình thường'], 'Minh bạch qua công cụ chung là đủ, không cần thêm tầng báo cáo.']
+    ['be3', 'Trong agile, tình trạng của các thay đổi được cho mọi người biết bằng cách nào phù hợp nhất?', ['Backlog và bảng công việc mà ai cũng xem được', 'Biên bản họp ban kiểm soát thay đổi hằng tháng', 'Thư riêng gửi cho từng người yêu cầu', 'Không cần cho biết vì thay đổi là bình thường'], 'Công cụ chung giúp ai cũng thấy tình trạng. Báo cáo nào đã thỏa thuận trong hợp đồng thì vẫn phải làm.']
   ]
 });
 
@@ -96,7 +96,7 @@ L('pmp-20', {
     ['table', ['', 'Risk', 'Issue', 'Impediment'], [
       ['Đã xảy ra?', 'Chưa', 'Rồi', 'Đang chặn việc'], ['Ghi ở đâu', 'Risk register', 'Issue log', 'Bảng trở ngại, bảng công việc'], ['Ai xử lý', 'Risk owner', 'Người được giao, có hạn', 'Nhóm, người dẫn dắt nhóm']]],
     ['flow', ['Đánh giá tác động', 'Xếp ưu tiên', 'Chọn cách gỡ', 'Giao người và hạn', 'Kiểm tra lại']],
-    ['p', 'Khi rủi ro xảy ra, nó trở thành vấn đề: chuyển sang issue log và <b>kích hoạt kế hoạch ứng phó</b> đã chuẩn bị. Trở ngại lặp lại nhiều lần cần tìm <b>nguyên nhân gốc</b>, không xử lý từng lần.'],
+    ['p', 'Khi một mối đe dọa xảy ra, nó trở thành vấn đề: ghi vào issue log, cập nhật trạng thái trong risk register và <b>kích hoạt kế hoạch ứng phó</b> đã chuẩn bị. Trở ngại lặp lại nhiều lần cần tìm <b>nguyên nhân gốc</b>, không xử lý từng lần.'],
     ['terms', [
       ['issue log', 'sổ vấn đề', 'Ghi vấn đề, mức ưu tiên, người phụ trách, hạn xử lý, trạng thái.'],
       ['blocker', 'thứ chặn hẳn công việc', 'Phải gỡ thì việc mới đi tiếp.'],
@@ -143,7 +143,7 @@ L('pmp-22', {
       ['Transfer', 'Share', 'Đưa cho hoặc chia với bên thứ ba'],
       ['Mitigate', 'Enhance', 'Giảm / tăng xác suất hoặc tác động'],
       ['Accept', 'Accept', 'Chấp nhận, có thể kèm quỹ dự phòng']]],
-    ['p', '<b>EMV = xác suất × tác động bằng tiền</b>. Đe dọa mang dấu âm, cơ hội mang dấu dương. Cộng lại để biết mức dự phòng nên có.'],
+    ['p', '<b>EMV = xác suất × tác động bằng tiền</b>. Đe dọa mang dấu âm, cơ hội mang dấu dương. Cộng lại để ước tính mức dự phòng; con số cuối còn tùy mức rủi ro mà tổ chức chấp nhận.'],
     ['cmp', ['Contingency reserve', ['Cho rủi ro <b>đã biết</b>', 'Nằm trong cost baseline', 'Quản lý dự án dùng']], ['Management reserve', ['Cho rủi ro <b>chưa biết</b>', 'Nằm ngoài cost baseline', 'Phải xin lãnh đạo duyệt']]],
     ['terms', [
       ['EMV', 'giá trị tiền kỳ vọng', 'Xác suất nhân với tác động bằng tiền.'],
@@ -156,7 +156,7 @@ L('pmp-22', {
     ['be5', 'Dự án mua bảo hiểm cho lô hàng vận chuyển qua vùng bão. Đây là chiến lược nào?', ['Transfer', 'Avoid', 'Mitigate', 'Accept'], 'Hậu quả tài chính được chuyển cho công ty bảo hiểm. Rủi ro bão vẫn còn đó.'],
     ['be5', 'Nhóm đổi thiết kế để không phải dùng vật liệu chưa kiểm chứng nữa. Đây là chiến lược nào?', ['Avoid', 'Transfer', 'Mitigate', 'Escalate'], 'Nguyên nhân bị loại bỏ hẳn nên rủi ro không thể xảy ra. Mitigate chỉ làm giảm.'],
     ['be5', 'Tự làm: 70 triệu, 50% khả năng phải sửa thêm 60 triệu. Mua ngoài: 100 triệu, 20% khả năng phải sửa thêm 60 triệu. Theo EMV nên chọn gì?', ['Tự làm, chi phí kỳ vọng 100 triệu', 'Mua ngoài, chi phí kỳ vọng 112 triệu', 'Tự làm, chi phí kỳ vọng 130 triệu', 'Mua ngoài, chi phí kỳ vọng 100 triệu'], 'Tự làm: 70 + 0,5×60 = 100. Mua ngoài: 100 + 0,2×60 = 112. Chọn chi phí kỳ vọng thấp hơn.'],
-    ['be5', 'Một sự cố hoàn toàn không ai lường tới vừa xảy ra và cần thêm tiền. Nguồn nào phù hợp?', ['Management reserve, sau khi được lãnh đạo duyệt', 'Contingency reserve, quản lý dự án tự dùng', 'Ngân sách của dự án khác còn dư', 'Lợi nhuận dự kiến của năm sau'], 'Rủi ro chưa biết thuộc management reserve, nằm ngoài cost baseline nên phải xin duyệt.'],
+    ['be5', 'Một sự cố không ai lường tới làm phát sinh thêm việc trong phạm vi dự án và cần thêm tiền. Nguồn nào phù hợp?', ['Management reserve, sau khi được lãnh đạo duyệt', 'Contingency reserve, quản lý dự án tự dùng', 'Ngân sách của dự án khác còn dư', 'Lợi nhuận dự kiến của năm sau'], 'Rủi ro chưa biết thuộc management reserve, nằm ngoài cost baseline nên phải xin duyệt.'],
     ['be5', 'Thuê thêm nhà cung cấp dự phòng để tránh thiếu hàng, nhưng nảy sinh nguy cơ hai nguồn hàng không đồng nhất. Nguy cơ mới này gọi là gì?', ['Secondary risk', 'Residual risk', 'Issue', 'Opportunity'], 'Nó sinh ra trực tiếp từ cách ứng phó. Residual risk là phần còn lại của rủi ro ban đầu.']
   ]
 });
@@ -175,13 +175,13 @@ L('pmp-23', {
     ['terms', [
       ['spike', 'thử nghiệm ngắn có giới hạn thời gian', 'Đổi một ít thời gian lấy hiểu biết.'],
       ['workaround', 'cách chữa cháy', 'Ứng phó không có trong kế hoạch.'],
-      ['risk owner', 'người phụ trách rủi ro', 'Theo dõi và thực hiện ứng phó.']]]
+      ['risk owner', 'người phụ trách rủi ro', 'Theo dõi rủi ro và bảo đảm biện pháp ứng phó được thực hiện; có thể giao hành động cụ thể cho người khác.']]]
   ],
   q: [
     ['be5', 'Nhóm agile chưa chắc một thư viện mới có chịu được tải lớn không. Nên làm gì trước khi cam kết dùng nó?', ['Làm một spike để thử tải', 'Dùng luôn rồi sửa nếu có lỗi', 'Chờ nhà sản xuất ra bản mới', 'Bỏ tính năng cần tới thư viện đó'], 'Spike là vòng thử ngắn, có giới hạn thời gian, để giảm điều chưa biết.'],
     ['be5', 'Dấu hiệu báo trước của một rủi ro vừa xuất hiện. Quản lý dự án nên làm gì?', ['Báo risk owner để chuẩn bị thực hiện kế hoạch ứng phó', 'Chờ rủi ro thật sự xảy ra rồi mới có hành động', 'Lập một kế hoạch ứng phó mới từ đầu cho chắc chắn', 'Xóa rủi ro khỏi sổ vì nó sắp trở thành vấn đề'], 'Trigger tồn tại để hành động kịp lúc. Kế hoạch đã có thì dùng.'],
     ['be5', 'Sắp xếp backlog thế nào để giảm rủi ro sớm nhất?', ['Đưa hạng mục giá trị cao và rủi ro cao lên trước', 'Làm hết hạng mục dễ trước để lấy đà', 'Để hạng mục rủi ro cao vào vòng lặp cuối', 'Sắp theo thứ tự yêu cầu được gửi đến'], 'Làm sớm phần khó thì còn thời gian đổi hướng. Để cuối là lúc thay đổi đắt nhất.'],
-    ['be5', 'Kiểm tra bảo mật phát hiện máy chủ thử nghiệm đang dùng mật khẩu mặc định. Dự án chưa bị ảnh hưởng gì. Nên làm gì?', ['Ghi vào risk register, đánh giá và xử lý ngay', 'Bỏ qua vì đó chỉ là máy chủ thử nghiệm', 'Ghi vào bài học kinh nghiệm cho dự án sau', 'Chờ phòng công nghệ thông tin tự phát hiện'], 'Chưa bị ảnh hưởng thì vẫn là rủi ro. Rủi ro bảo mật cần xử lý sớm dù ở môi trường thử.'],
+    ['be5', 'Kiểm tra bảo mật phát hiện máy chủ thử nghiệm đang dùng mật khẩu mặc định. Dự án chưa bị ảnh hưởng gì. Nên làm gì?', ['Ghi nhận, đánh giá nguy cơ và cho khắc phục ngay', 'Bỏ qua vì đó chỉ là máy chủ thử nghiệm', 'Ghi vào bài học kinh nghiệm cho dự án sau', 'Chờ phòng công nghệ thông tin tự phát hiện'], 'Mật khẩu mặc định là điểm yếu có thật, phải sửa ngay. Việc bị kẻ xấu truy cập là rủi ro, ghi vào risk register để đánh giá.'],
     ['be5', 'Một sự cố chưa từng được dự tính xảy ra, nhóm nghĩ ngay cách tạm để công việc không dừng. Cách đó gọi là gì?', ['Workaround', 'Contingency plan', 'Risk audit', 'Mitigation'], 'Contingency plan được lập sẵn. Workaround là ứng biến khi chưa có kế hoạch.']
   ]
 });
@@ -211,7 +211,7 @@ L('pmp-25', {
   t: 'Hỗ trợ thay đổi trong tổ chức',
   g: ['Phân biệt quản lý thay đổi dự án và thay đổi tổ chức', 'Dùng ADKAR để tìm chỗ đang kẹt'],
   k: [
-    ['cmp', ['Kiểm soát thay đổi (change control)', ['Đổi phạm vi, tiến độ, chi phí', 'Qua CCB']], ['Quản lý thay đổi tổ chức', ['Đổi thói quen, cách làm của con người', 'Qua truyền thông, đào tạo, đồng hành']]],
+    ['cmp', ['Kiểm soát thay đổi (change control)', ['Đổi phạm vi, tiến độ, chi phí và những gì đã duyệt', 'Qua người có thẩm quyền, thường là CCB']], ['Quản lý thay đổi tổ chức', ['Đổi thói quen, cách làm của con người', 'Qua truyền thông, đào tạo, đồng hành']]],
     ['table', ['ADKAR', 'Câu hỏi', 'Nếu thiếu thì'], [
       ['Awareness', 'Họ biết vì sao phải đổi chưa?', 'Truyền đạt lý do'],
       ['Desire', 'Họ có muốn đổi không?', 'Tìm lợi ích với họ, xử lý lo ngại'],
@@ -225,7 +225,7 @@ L('pmp-25', {
       ['change readiness', 'mức sẵn sàng thay đổi', 'Đánh giá trước khi triển khai.']]]
   ],
   q: [
-    ['be7', 'Hệ thống mới đã sẵn sàng, nhân viên được đào tạo đầy đủ nhưng vẫn dùng bảng tính cũ. Họ nói "cách cũ vẫn tốt mà". Theo ADKAR, đang kẹt ở đâu?', ['Desire', 'Knowledge', 'Ability', 'Reinforcement'], 'Họ biết cách dùng nhưng không muốn. Đào tạo thêm không giải quyết được, cần cho thấy lợi ích và xử lý lo ngại.'],
+    ['be7', 'Nhân viên hiểu vì sao phải đổi hệ thống và đã dùng thử thành thạo, nhưng vẫn dùng bảng tính cũ. Họ nói "tôi không muốn đổi". Theo ADKAR, đang kẹt ở đâu?', ['Desire', 'Knowledge', 'Ability', 'Reinforcement'], 'Họ biết cách dùng nhưng không muốn. Đào tạo thêm không giải quyết được, cần cho thấy lợi ích và xử lý lo ngại.'],
     ['be7', 'Dự án của bạn sẽ gộp hai phòng ban. Trước khi lập kế hoạch triển khai nên làm gì?', ['Đánh giá văn hóa và mức sẵn sàng của hai phòng', 'Công bố sơ đồ tổ chức mới ngay hôm nay', 'Tổ chức đào tạo phần mềm chung cho cả hai', 'Chờ hai trưởng phòng tự thống nhất cách làm'], 'Hiểu văn hóa trước rồi mới chọn cách triển khai phù hợp.'],
     ['be7', 'Công ty tái cơ cấu giữa chừng, hai người quan trọng của dự án bị chuyển bộ phận. Việc đầu tiên?', ['Đánh giá tác động lên dự án và các phương án', 'Từ chối cho hai người đó chuyển đi', 'Đề nghị đóng dự án', 'Giữ nguyên kế hoạch và làm thêm giờ'], 'ECO: đánh giá tác động của thay đổi tổ chức và xác định hành động cần làm.'],
     ['be7', 'Cách nào giúp thay đổi được duy trì sau khi dự án kết thúc? (Chọn 2)', ['Đo mức sử dụng và ghi nhận người làm tốt', 'Đưa cách làm mới vào quy trình chính thức', 'Xóa hết tài liệu về cách làm cũ và không nhắc lại', 'Kết thúc hỗ trợ ngay ngày đầu để mọi người tự lập', 'Giảm lương những người chậm thích nghi'], 'Đó là phần Reinforcement. Cắt hỗ trợ sớm hoặc phạt dễ làm người ta quay lại cách cũ.', { m: 2 }],
@@ -265,7 +265,7 @@ L('pmp-27', {
     ['be1', 'Hai giám đốc đưa ra hai chỉ đạo trái nhau cho dự án. Tài liệu nào nên xem đầu tiên?', ['Quy định quản trị và đường leo thang của dự án', 'WBS và WBS dictionary của dự án', 'Risk register mới nhất', 'Kế hoạch quản lý chất lượng'], 'Governance xác định ai có quyền quyết điều gì và khi bất đồng thì đưa lên đâu.'],
     ['be3', 'Khách hàng hài lòng và đề nghị đổi màu giao diện, dự án predictive, việc rất nhỏ. Cách xử lý đúng?', ['Ghi nhận và đưa qua quy trình thay đổi đã định', 'Làm luôn vì việc quá nhỏ', 'Từ chối vì phạm vi đã chốt', 'Đợi tích đủ mười thay đổi rồi mới trình'], 'Nhỏ hay lớn đều qua quy trình. Kế hoạch thay đổi có thể cho quản lý dự án tự duyệt mức nhỏ.'],
     ['be4', 'Một vấn đề đã đóng tháng trước nay quay lại nặng hơn. Điều gì có thể đã bị bỏ qua?', ['Xác minh cách xử lý có thật sự hiệu quả', 'Báo cáo vấn đề cho nhà tài trợ', 'Mua bảo hiểm cho vấn đề', 'Lập lại điều lệ dự án'], 'Đóng vấn đề cần kiểm tra lại, và cần xử lý nguyên nhân gốc.'],
-    ['be2', 'Đoàn kiểm tra sẽ đến sau hai ngày. Nhóm đề nghị ký bù các biểu mẫu an toàn còn thiếu. Bạn nên làm gì?', ['Không ký bù; báo đúng thực trạng và khắc phục', 'Ký bù, vì công việc thực tế đã được làm', 'Ký bù một nửa, phần còn lại để trống', 'Xin hoãn kiểm tra mà không nêu lý do'], 'Ký bù là làm sai lệch hồ sơ. Minh bạch và kế hoạch khắc phục mới là hướng đúng.'],
+    ['be2', 'Đoàn kiểm tra sẽ đến sau hai ngày. Nhóm đề nghị ký lùi ngày các biểu mẫu an toàn còn thiếu. Bạn nên làm gì?', ['Không ký lùi; báo đúng thực trạng và khắc phục', 'Ký lùi, vì công việc thực tế đã được làm', 'Ký lùi một nửa, phần còn lại để trống', 'Xin hoãn kiểm tra mà không nêu lý do'], 'Ký lùi ngày là làm sai lệch hồ sơ. Minh bạch và kế hoạch khắc phục mới là hướng đúng.'],
     ['be5', 'Hợp tác với một công ty khác để cùng khai thác cơ hội mà một mình không đủ sức. Đây là chiến lược nào?', ['Share', 'Exploit', 'Enhance', 'Transfer'], 'Chia sẻ cơ hội với bên có khả năng tốt hơn là share. Transfer dành cho đe dọa.'],
     ['be7', 'Người dùng than phiền không ai giải thích vì sao phải đổi hệ thống. Thiếu bước nào của ADKAR?', ['Awareness', 'Knowledge', 'Ability', 'Reinforcement'], 'Awareness là biết lý do cần thay đổi. Nên làm trước cả đào tạo.'],
     ['be6', 'Phân tích 200 lỗi cho thấy hai nguyên nhân gây ra 80% số lỗi. Nên làm gì?', ['Tập trung xử lý hai nguyên nhân đó trước', 'Chia đều công sức cho mọi nguyên nhân', 'Xử lý nguyên nhân hiếm gặp nhất trước', 'Tăng số người kiểm tra ở khâu cuối'], 'Nguyên lý Pareto: ưu tiên nhóm nhỏ nguyên nhân tạo ra phần lớn tác động.'],

@@ -3,12 +3,12 @@ M('toeic-49', {
   s: [`Launch: ra mắt. Conduct a survey: làm khảo sát. Meet demand: đáp ứng nhu cầu.`, `Demand <b>for</b> something (danh từ), nhưng demand something (động từ).`, `Additional = thêm; valued customer = khách hàng quý mến.`],
   v: [`<b>Email.</b> Kính gửi quý khách, để mừng sinh nhật mười năm, nhà sách Fable tổ chức một sự kiện đặc biệt vào thứ Bảy 14/3. Giá mọi mặt hàng trong tiệm (1) ______ 20 phần trăm chỉ trong một ngày. Thành viên câu lạc bộ đọc sách được giảm (2) ______ 5 phần trăm. Tác giả nổi tiếng Irene Mott sẽ đọc trích đoạn tiểu thuyết mới nhất lúc 2 giờ chiều. (3) ______ Chỗ ngồi có hạn, xin quý khách giữ chỗ (4) ______ có thể.`],
   x: [
-    [`Vì sao có “for” rồi lại không có?`, `Danh từ cần giới từ để nối với danh từ khác: “the demand for organic food”. Động từ thì tác động thẳng: “customers demand fast delivery”. Quy tắc này đúng với nhiều từ khác: “a request for help” nhưng “request help”.`],
+    [`Vì sao có “for” rồi lại không có?`, `Danh từ demand cần “for” để nói nhu cầu về thứ gì: “the demand for organic food”. Động từ thì tác động thẳng: “customers demand fast delivery”. Quy tắc này đúng với nhiều từ khác: “a request for help” nhưng “request help”.`],
     [`Attract, attach, attain`, `Ba từ nhìn giống nhau nên hay nằm chung bốn lựa chọn. Attract khách hàng (thu hút), attach a file (đính kèm), attain a goal (đạt được). Nhìn danh từ phía sau là đủ để chọn.`]
   ]
 });
 M('toeic-50', {
-  s: [`Ghi nhớ <b>ai</b> nói gì, không chỉ nội dung.`, `Đề xuất của người kia luôn là đáp án gài.`, `Khảo sát: con số lớn nhất và nhỏ nhất hay được hỏi.`],
+  s: [`Ghi nhớ <b>ai</b> nói gì, không chỉ nội dung.`, `Đề xuất của người kia hay được dùng làm đáp án gài.`, `Khảo sát: con số lớn nhất và nhỏ nhất hay được hỏi.`],
   v: [`F:Có kết quả khảo sát rồi. Hơn một nửa khách hàng biết tới mình lần đầu nhờ bạn bè.
 M:Thật à? Phần lớn ngân sách của mình đang dồn vào quảng cáo tạp chí.
 F:Đúng thế. Chỉ bốn phần trăm nhắc tới tạp chí. Tôi nghĩ nên dùng số tiền đó cho chương trình giới thiệu bạn.
@@ -34,7 +34,7 @@ M('toeic-51', {
   ]
 });
 M('toeic-52', {
-  s: [`Đánh giá sản phẩm: tách khen và chê, ranh giới thường là however.`, `Phản hồi của công ty: xin lỗi → nguyên nhân → cách bù → việc khách cần làm.`, `Ghép thời gian mua với thời gian lỗi sản xuất.`],
+  s: [`Đánh giá sản phẩm: tách khen và chê, ranh giới thường là however.`, `Phản hồi của công ty: xin lỗi → nguyên nhân → cách bù → việc khách cần làm.`, `Ghép chi tiết hỏng khóa kéo với thông báo lô hàng lỗi của nhà sản xuất.`],
   v: [`<b>Ba lô du lịch Nimbus 2: 3 trên 5 sao.</b> Gavin L. viết ngày 8/2. Tôi mua ba lô này cho chuyến đi ba tuần. Nó nhẹ và các ngăn bố trí hợp lý. Máy tính của tôi vừa khít. Chất liệu giữ mọi thứ khô ráo, kể cả khi có bão. Tuy nhiên, khóa kéo ngăn trước hỏng vào ngày thứ năm. Với một chiếc ba lô 120 USD, tôi mong đợi hơn thế. Tôi vẫn giới thiệu nó cho người đi ngắn ngày.
 <b>Phản hồi của Nimbus Gear ngày 10/2.</b> Cảm ơn Gavin đã đánh giá. Chúng tôi xin lỗi về khóa kéo. Hồi tháng Một, chúng tôi phát hiện một số ba lô làm từ mùa thu năm ngoái có một chi tiết yếu, và sau đó đã đổi nhà cung cấp.
 Mọi ba lô Nimbus được bảo hành hai năm, nên chúng tôi muốn gửi bạn cái mới. Xin gửi ảnh khóa kéo và hóa đơn tới care@nimbus.example. Bạn không cần trả lại ba lô cũ.`],
@@ -48,7 +48,7 @@ M('toeic-53', {
   v: [`<b>Bản tin: Công viên Riverside cần bạn.</b> Hội công viên Riverside đang tìm tình nguyện viên giúp dọn dẹp mùa xuân vào Chủ nhật 19/4. Năm ngoái, hơn chín mươi người (1) ______ chúng tôi, và cùng nhau gom được hai tấn rác. Năm nay, chúng tôi còn dự định (2) ______ năm mươi cây dọc bờ sông. Găng tay và túi có sẵn. (3) ______ Công việc bắt đầu lúc 9 giờ sáng và kết thúc buổi trưa, (4) ______ sẽ có bữa trưa miễn phí.`],
   x: [
     [`Admission, permission, commission`, `Admission là được vào: vé, nhập học. Permission là được phép làm. Commission là tiền hoa hồng. Cả ba đều có “-mission” nên đề thích để cạnh nhau. Gắn mỗi từ với một cảnh: cổng rạp, tờ đơn xin phép, người bán hàng.`],
-    [`Raise và rise`, `Raise cần tân ngữ: raise money, raise prices. Rise tự tăng: prices rise. Nhìn sau chỗ trống có danh từ hay không là chọn được.`]
+    [`Raise và rise`, `Raise cần tân ngữ: raise money, raise prices. Rise tự tăng: prices rise. Nhìn xem câu có nói nâng <i>cái gì</i> không: có tân ngữ, hoặc ở thể bị động, thì raise. “Prices rose ten percent” vẫn là rise, vì ten percent chỉ mức tăng.`]
   ]
 });
 M('toeic-54', {
@@ -108,7 +108,7 @@ F:À đúng rồi. Tôi mới đổi chỗ làm, tuần trước nhận thẻ m�
 M:Không sao. Chị đọc số cho tôi bây giờ thì khi chị tới, mọi thứ sẽ sẵn sàng.
 F:Tuyệt. Anh giữ máy nhé, ví của tôi ở phòng bên.`],
   x: [
-    [`Vấn đề thật nằm sau câu “nhưng”`, `Người đàn ông nói không ngại cầu thang, rồi “but I have a piano”. Mối lo thật là chuyển đàn lên tầng bốn. Câu hỏi “What is the man concerned about?” hướng vào piano, trong khi “stairs” là đáp án gài.`],
+    [`Vấn đề thật nằm sau câu “nhưng”`, `Người đàn ông nói không ngại cầu thang, rồi “but I have a piano”. Mối lo thật là chuyển đàn lên tầng bốn. Nếu đề hỏi “What is the man concerned about?” thì đáp án là cây piano, còn “stairs” chỉ là lý do.`],
     [`Hold on`, `“Hold on, my purse is in the other room” nghĩa là đợi máy, tôi đi lấy ví để đọc số thẻ. Việc sắp làm là lấy thẻ. Cụm “hold on” xuất hiện nhiều trong hội thoại điện thoại và không liên quan tới cầm nắm.`]
   ]
 });
@@ -116,7 +116,7 @@ M('toeic-59', {
   s: [`Tin nhắn thường có một thông tin phụ ở cuối: “Also,…”.`, `Chương trình radio: khách mời, chủ đề, cách người nghe tham gia.`, `“You don’t have to” là không cần, khác với “must not”.`],
   v: [`F:Chào mừng trở lại với Healthy at Work. Khách mời hôm nay là tiến sĩ Paul Winters, chuyên gia về giấc ngủ. Nhiều thính giả nói họ mệt vào buổi chiều dù đã ngủ tám tiếng. Theo tiến sĩ Winters, nguyên nhân thường là ánh sáng từ điện thoại. Vài phút nữa, ông sẽ chia sẻ ba thói quen dễ làm mà bạn có thể bắt đầu ngay tối nay. Nếu muốn hỏi ông, hãy nhắn qua trang web của chúng tôi. Chúng tôi sẽ trả lời nhiều nhất có thể trước bản tin trưa.`, `M:Chào cô Lindholm. Tôi là Frank, quản lý tòa nhà Elm Court. Cô có báo đèn phòng tắm trong căn hộ không sáng. Thợ điện tới được vào thứ Tư, từ một tới ba giờ. Cô không cần có ở nhà. Tôi có thể dùng chìa khóa của tôi mở cửa cho thợ. Nhưng nếu cô muốn giờ khác, xin gọi tôi trước tối mai. Ngoài ra, thùng rác tái chế mới đã về. Chúng ở cạnh nhà để xe đạp. Cảm ơn cô.`],
   x: [
-    [`Don’t have to và must not`, `“You don’t have to be at home”: cô ở nhà hay không đều được. “You must not be at home”: cấm ở nhà. Tiếng Việt đều có chữ “không”, nên dễ hiểu nhầm. Đáp án “cô Lindholm phải ở nhà vào thứ Tư” là bẫy của câu này.`],
+    [`Don’t have to và must not`, `“You don’t have to be at home”: cô ở nhà hay không đều được. “You must not be at home”: cấm ở nhà. Tiếng Việt đều có chữ “không”, nên dễ hiểu nhầm. Nếu có lựa chọn “cô Lindholm phải ở nhà vào thứ Tư” thì đó là bẫy.`],
     [`Nghe tới giây cuối`, `Người nghe hay thả lỏng khi đã biết lý do gọi. Đề biết điều đó nên đặt câu hỏi thứ ba vào phần “Also”. Thùng rác mới ở đâu? Cạnh nhà để xe đạp. Chỉ ai còn nghe mới trả lời được.`]
   ]
 });

@@ -19,7 +19,7 @@ M('pmp-09', {
   s: [`Forming → Storming → Norming → Performing → Adjourning.`, `Nhóm càng trưởng thành, người dẫn dắt càng bớt chỉ dẫn và tăng trao quyền.`, `Thêm, bớt người có thể kéo nhóm về giai đoạn trước.`, `RACI: mỗi việc chỉ có <b>một</b> người Accountable.`],
   x: [
     [`Vì sao phải đổi phong cách?`, `Giống dạy lái xe. Buổi đầu phải chỉ từng động tác. Tuần sau để họ tự lái và chỉ nhắc khi cần. Người đã lái giỏi mà bạn vẫn nhắc từng chỗ rẽ thì họ bực. Ngược lại, bỏ mặc người mới học thì nguy hiểm.`],
-    [`Storming không phải dấu hiệu nhóm hỏng`, `Tranh cãi xuất hiện khi mọi người bớt giữ kẽ. Đây là bước cần đi qua. Người dẫn dắt giúp họ tranh luận đúng cách và làm rõ vai trò. Dập tắt mọi bất đồng chỉ khiến nhóm kẹt lại lâu hơn.`],
+    [`Storming không phải dấu hiệu nhóm hỏng`, `Tranh cãi xuất hiện khi mọi người bớt giữ kẽ. Đây là giai đoạn thường gặp, dù không phải nhóm nào cũng trải qua đủ hoặc theo đúng thứ tự. Người dẫn dắt giúp họ tranh luận đúng cách và làm rõ vai trò. Dập tắt mọi bất đồng chỉ khiến nhóm kẹt lại lâu hơn.`],
     [`R và A khác nhau thế nào?`, `Ba người cùng viết báo cáo đều là R. Người ký tên và trả lời khi báo cáo sai là A. Nếu có hai A, mỗi người sẽ nghĩ người kia đã xem. Vì vậy đáp án có hai người A cho một việc là sai.`]
   ]
 });
@@ -43,7 +43,7 @@ M('pmp-12', {
   s: [`Kỳ vọng ngầm phải chủ động hỏi mới biết.`, `Kỳ vọng lệch kế hoạch: nói sớm, kèm dữ kiện và phương án.`, `<b>Gold plating</b> luôn sai, kể cả khi khách thích.`, `Đo mức hài lòng định kỳ, không đợi lúc bàn giao.`],
   x: [
     [`Vì sao tặng thêm cho khách lại sai?`, `Phần làm thêm tốn giờ công chưa ai duyệt, có thể gây lỗi, phải bảo trì sau này, và tạo tiền lệ. Nếu ý tưởng thật sự tốt, hãy đưa nó vào quy trình thay đổi hoặc backlog để người có quyền cân nhắc.`],
-    [`Hai nhóm khách muốn trái ngược nhau`, `Đừng tự chọn một bên. Quay về mục tiêu và giá trị của dự án, đưa hai nhóm vào cùng một buổi, trình bày tác động của từng phương án. Trong agile, product owner là người quyết cuối cùng.`],
+    [`Hai nhóm khách muốn trái ngược nhau`, `Đừng tự chọn một bên. Quay về mục tiêu và giá trị của dự án, đưa hai nhóm vào cùng một buổi, trình bày tác động của từng phương án. Trong Scrum, product owner quyết thứ tự Product Backlog; việc vượt thẩm quyền của họ thì theo cơ chế quản trị đã thống nhất.`],
     [`Báo tin xấu thế nào?`, `Báo sớm, kèm tác động và lựa chọn: “Theo tiến độ này sẽ trễ hai tuần. Có ba phương án, tôi đề nghị phương án B vì…”. Báo “sẽ trễ” mà không có phương án, hoặc im lặng chờ tình hình khá hơn, đều kém.`]
   ]
 });
@@ -58,7 +58,7 @@ M('pmp-13', {
 M('pmp-14', {
   s: [`Số kênh = n(n − 1) ÷ 2.`, `Phức tạp, nhạy cảm → interactive. Cần gửi đúng người → push. Nhiều người tự xem → pull.`, `Gửi rồi chưa phải là hiểu rồi; cần vòng phản hồi.`],
   x: [
-    [`Công thức số kênh từ đâu ra?`, `Mỗi người bắt tay với n − 1 người còn lại, nên có n(n − 1) cái bắt tay. Nhưng A bắt B và B bắt A là một, nên chia đôi. Đề hay hỏi <b>tăng thêm bao nhiêu kênh</b>: từ 6 lên 8 người là 28 − 15 = 13, không phải 28. Cũng nhớ tính cả quản lý dự án nếu đề nói “thêm 2 người vào nhóm của bạn gồm 6 người”.`],
+    [`Công thức số kênh từ đâu ra?`, `Mỗi người bắt tay với n − 1 người còn lại, nên có n(n − 1) cái bắt tay. Nhưng A bắt B và B bắt A là một, nên chia đôi. Đề hay hỏi <b>tăng thêm bao nhiêu kênh</b>: từ 6 lên 8 người là 28 − 15 = 13, không phải 28. Đọc kỹ xem con số 6 đã gồm quản lý dự án chưa. Nếu là 6 người chưa kể bạn thì tính từ 7 lên 9: 36 − 21 = 15.`],
     [`Chọn kênh theo mục đích`, `Báo cho một người rằng vai trò của họ thay đổi: gặp trực tiếp. Gửi biên bản họp: push. Chỗ để xem lịch dự án mới nhất: pull. Sai lầm hay gặp là gửi email cho chuyện nhạy cảm vì ngại nói chuyện.`],
     [`Người nhận nói “không ai báo tôi”`, `Đừng gửi thêm email. Hãy xem lại kế hoạch giao tiếp: người đó cần gì, qua kênh nào, bao lâu một lần, rồi chỉnh kế hoạch.`]
   ]

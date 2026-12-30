@@ -13,7 +13,7 @@ L('toeic-13', {
     ['p5form', 'Mr. Tran prepared the entire report ______.', ['himself', 'him', 'his', 'he'], 'Nhấn mạnh tự mình làm.'],
     ['p5form', 'Employees should keep ______ ID cards with them at all times.', ['their', 'them', 'theirs', 'themselves'], 'Trước danh từ “ID cards”.'],
     ['p5form', 'Our prices are lower than ______ of our competitors.', ['those', 'that', 'them', 'this'], '“Those” thay cho “prices” (số nhiều).'],
-    ['p5form', '______ who register early will receive a discount.', ['Those', 'They', 'That', 'Them'], '“Those who”: những người mà.'],
+    ['p5form', '______ who register early will receive a discount.', ['Those', 'Their', 'That', 'Them'], '“Those who”: những người mà.'],
     ['p5form', 'Ms. Ito designed the logo on her ______.', ['own', 'self', 'herself', 'hers'], '“On her own”: tự mình.'],
     ['p5form', 'We have two printers. One is broken, and ______ is out of ink.', ['the other', 'others', 'other', 'each other'], 'Trong hai cái, cái còn lại là “the other”.'],
     ['p5form', 'If you have any questions, please contact Mr. Diaz or ______.', ['me', 'I', 'myself', 'mine'], 'Tân ngữ của “contact”. Dùng “myself” ở đây là lỗi thường gặp.'],
@@ -76,7 +76,7 @@ L('toeic-16', {
   t: 'Part 7: quảng cáo và thông báo',
   g: ['Đọc câu hỏi trước, đoạn văn sau', 'Xử lý câu hỏi có chữ NOT'],
   k: [
-    ['ol', ['Đọc tiêu đề để biết loại văn bản.', 'Đọc câu hỏi, gạch chân từ khóa.', 'Quét tìm từ khóa hoặc <b>từ đồng nghĩa</b> của nó.', 'So từng lựa chọn với bài. Câu <b>NOT</b> thì loại ba ý có trong bài.']],
+    ['ol', ['Đọc tiêu đề để biết loại văn bản.', 'Đọc câu hỏi, nhớ từ khóa trong đầu (phòng thi TOEIC không cho viết vào đề).', 'Quét tìm từ khóa hoặc <b>từ đồng nghĩa</b> của nó.', 'So từng lựa chọn với bài. Câu <b>NOT</b> thì loại ba ý có trong bài.']],
     ['terms', [
       ['estimate', 'báo giá ước tính', 'a free estimate'],
       ['one-time', 'một lần', 'one-time cleaning'],
@@ -95,8 +95,8 @@ New customers who sign a six-month contract before May 31 receive the first mont
 Call 555-0142 or visit brightline.example.com.`,
       q: [
         ['p7', 'For whom is the advertisement most likely intended?', ['Business owners', 'Hotel guests', 'Cleaning staff', 'Home buyers'], 'Dịch vụ cho văn phòng, cửa hàng, phòng khám.'],
-        ['p7', 'How can new customers get a discount?', ['By signing a six-month contract', 'By ordering window cleaning', 'By calling within 24 hours', 'By visiting the main office'], '“Sign a six-month contract … first month at half price.”'],
-        ['p7', 'What is NOT included in the regular price?', ['Window cleaning', 'Weekend service', 'Safe products', 'An estimate'], 'Lau cửa kính tính thêm phí. Làm việc bảy ngày một tuần nên có cuối tuần.']
+        ['p7', 'How can new customers get a discount?', ['By signing a six-month contract in time', 'By ordering window cleaning', 'By calling within 24 hours', 'By visiting the main office'], 'Ký hợp đồng sáu tháng trước 31/5 thì tháng đầu nửa giá.'],
+        ['p7', 'Which service costs extra?', ['Window cleaning', 'Weekend service', 'Safe products', 'An estimate'], 'Bài chỉ nói lau cửa kính là tính thêm phí.']
       ] },
     { h: 'Notice', p: `<b>Notice to Residents</b>
 The water supply to Maple Court Apartments will be shut off on Thursday, June 12, from 9:00 A.M. to 1:00 P.M. so that a damaged pipe can be replaced. We recommend storing some water the night before. The laundry room will stay closed until Friday morning.
@@ -120,7 +120,7 @@ L('toeic-17', {
   q: [
     ['p5verb', 'The company plans ______ two more factories next year.', ['to build', 'building', 'build', 'built'], '“Plan to do”.'],
     ['p5verb', 'Ms. Lee suggested ______ the deadline by a week.', ['extending', 'to extend', 'extend', 'extended'], '“Suggest doing”.'],
-    ['p5verb', 'We look forward to ______ with you again.', ['working', 'work', 'worked', 'be working'], '“To” là giới từ nên theo sau là V-ing.'],
+    ['p5verb', 'We look forward to ______ closely with you again.', ['working', 'work', 'worked', 'be working'], '“To” là giới từ nên theo sau là V-ing.'],
     ['p5verb', 'The new software enables staff ______ orders more quickly.', ['to process', 'processing', 'process', 'processed'], '“Enable + người + to do”.'],
     ['p5verb', 'Before ______ the machine, read the instructions carefully.', ['operating', 'operate', 'operated', 'operation'], 'Sau giới từ dùng V-ing; có tân ngữ “the machine” nên không dùng danh từ.'],
     ['p5verb', 'Please remember ______ the lights when you leave.', ['to turn off', 'turning off', 'turn off', 'turned off'], '“Remember to do”: nhớ phải làm. “Remember doing”: nhớ là đã làm.'],
@@ -183,7 +183,7 @@ L('toeic-19', {
     ['p5form', 'The deliveries have been arriving ______, so customers are complaining.', ['late', 'lately', 'latest', 'lateness'], '“Arrive late”: tới muộn. “Lately” là gần đây.'],
     ['p5form', 'Applications must be received no ______ than April 30.', ['later', 'late', 'latest', 'lately'], '“No later than”: chậm nhất là.'],
     ['p5form', 'The second version is as ______ as the first, but much cheaper.', ['reliable', 'reliably', 'more reliable', 'reliability'], '“is as ___ as”: tính từ dạng gốc.'],
-    ['p5form', 'The seminar was ______ recommended by last year’s participants.', ['highly', 'high', 'higher', 'highest'], '“Highly recommended”: rất được khuyên.']
+    ['p5form', 'The seminar was ______ recommended by last year’s participants.', ['highly', 'high', 'higher', 'highest'], '“Highly recommended”: được nhiệt tình giới thiệu.']
   ]
 });
 
@@ -198,7 +198,7 @@ L('toeic-20', {
       ['Where does the sentence belong?', 'Tìm từ nối: this, however, also, he… phải có thứ để chỉ tới']]],
     ['terms', [
       ['in stock', 'còn hàng', 'These are in stock.'],
-      ['cover the cost', 'chi trả phần chi phí', 'We will cover the difference.'],
+      ['cover the cost', 'chi trả chi phí', 'We will cover the cost.'],
       ['premium', 'cao cấp', 'our premium line'],
       ['in time', 'kịp lúc', 'print the logo in time']]]
   ],
@@ -305,7 +305,7 @@ L('toeic-23', {
 L('toeic-24', {
   t: 'Kiểm tra 2: hết phần nền tảng', mode: 'test', lim: 20, pick: 6,
   g: ['Đạt từ 72%', 'Part 5 đúng ít nhất 3 trên 4 câu mới'],
-  k: [['p', 'Sau bài này TOEIC tạm nghỉ tới đầu tháng 7 để bạn dồn sức cho PMP và N1. Trong lúc nghỉ, ôn thẻ từ vựng 5 phút mỗi ngày là đủ giữ nhịp.']],
+  k: [['p', 'Sau bài này TOEIC tạm nghỉ tới đầu tháng 7 để bạn dồn sức cho PMP và N1. Trong lúc nghỉ, học kho từ TOEIC 5 phút mỗi ngày là đủ giữ nhịp.']],
   q: [
     ['p2', 'Whose turn is it to clean the kitchen?', ['I think it’s mine.', 'Turn it off, please.', 'Yes, it’s clean.'], '“Whose” cần sở hữu.'],
     ['p2', 'Shouldn’t we invite the new clients, too?', ['I’ve already sent the invitations.', 'Two o’clock is fine.', 'No, it isn’t new.'], '“Too” và “two” là bẫy âm. Đáp gián tiếp: đã mời rồi.'],
@@ -317,7 +317,7 @@ L('toeic-24', {
       ] },
     ['p5link', 'The chef, ______ restaurant won an award, will teach a class.', ['whose', 'who', 'whom', 'which'], 'Theo sau là danh từ “restaurant”: sở hữu.'],
     ['p5verb', 'The board agreed ______ the project for another year.', ['to fund', 'funding', 'fund', 'funded'], '“Agree to do”.'],
-    ['p5form', 'The instructions were so ______ that nobody could follow them.', ['confusing', 'confused', 'confuse', 'confusedly'], 'Hướng dẫn gây rối: -ing.'],
+    ['p5form', 'The instructions were so ______ that nobody could follow them.', ['confusing', 'confusion', 'confuse', 'confusedly'], 'Hướng dẫn gây khó hiểu: tính từ -ing sau “so”.'],
     ['p5form', 'Our factory is much ______ than it was ten years ago.', ['cleaner', 'clean', 'cleanest', 'cleanly'], '“Much … than”: so sánh hơn.'],
     { h: 'Text messages', p: `<b>Nora Blake (9:12 A.M.)</b> Hi, Victor. I’m at the client’s office, but I left the sample tiles on my desk.
 <b>Victor Cho (9:14 A.M.)</b> The small box next to your phone?

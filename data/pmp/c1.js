@@ -6,8 +6,8 @@ L('pmp-01', {
     ['fig', '<svg viewBox="0 0 400 172" role="img" aria-label="Tỷ trọng ba miền. Đề 2026: People 33, Process 41, Business Environment 26 phần trăm. Đề cũ: 42, 50, 8."><g font-size="13"><text x="0" y="14" font-weight="700">Đề 2026</text><text x="0" y="102" font-weight="700">Đề cũ</text></g><g fill="var(--pmp)"><rect x="0" y="42" width="131" height="24" rx="4"/><rect x="133" y="42" width="163" height="24" rx="4" opacity=".65"/><rect x="298" y="42" width="102" height="24" rx="4" opacity=".35"/><rect x="0" y="130" width="167" height="24" rx="4"/><rect x="169" y="130" width="198" height="24" rx="4" opacity=".65"/><rect x="369" y="130" width="31" height="24" rx="4" opacity=".35"/></g><g font-size="12"><text x="0" y="36">People 33%</text><text x="133" y="36">Process 41%</text><text x="298" y="36">Business 26%</text><text x="0" y="124">42%</text><text x="169" y="124">50%</text><text x="400" y="124" text-anchor="end">8%</text></g></svg>', 'Tỷ trọng câu hỏi theo miền, trước và sau 09/07/2026.'],
     ['ul', ['Đề có 26 nhiệm vụ: People 8, Process 10, Business Environment 8.', 'Khoảng 40% tình huống predictive, 60% agile và hybrid, trộn trong cả ba miền.', 'Có hai dạng mới: <b>case</b> (một tình huống dài, nhiều câu hỏi) và <b>graphic-based</b> (đọc biểu đồ rồi trả lời).', 'Đề không theo sát một cuốn sách. PMBOK Guide chỉ là tài liệu tham khảo.']],
     ['table', ['Việc phải có', 'Ghi chú'], [
-      ['35 giờ đào tạo', 'Khóa trực tuyến tự học cũng được nếu có bài đánh giá cuối khóa. Sách và đề luyện không được tính.'],
-      ['Kinh nghiệm dẫn dắt dự án', '36 tháng với bằng đại học, trong 10 năm gần nhất, không tính trùng tháng.'],
+      ['35 giờ đào tạo', 'Khóa trực tuyến tự học cũng được nếu có bài đánh giá cuối khóa. Sách và đề luyện không được tính. Người có CAPM còn hiệu lực được miễn mục này.'],
+      ['Kinh nghiệm dẫn dắt dự án', '36 tháng với bằng đại học (24 tháng nếu chương trình học được PMI GAC công nhận), trong 10 năm gần nhất, không tính trùng tháng.'],
       ['Đề thi thử trọn 240 phút', 'Ít nhất 2–3 lần trước ngày thi.']]],
     ['terms', [
       ['ECO (Examination Content Outline)', 'đề cương nội dung thi', 'Văn bản gốc quyết định đề hỏi gì.'],
@@ -27,7 +27,7 @@ L('pmp-02', {
   t: 'Dự án, giá trị và 6 nguyên tắc',
   g: ['Định nghĩa dự án thành công theo cách mới của PMI', 'Dùng 6 nguyên tắc để loại đáp án sai'],
   k: [
-    ['p', 'PMBOK Guide bản 8 định nghĩa dự án là một <b>nỗ lực tạm thời, trong bối cảnh riêng, nhằm tạo ra giá trị</b>. Dự án thành công khi giá trị mang lại xứng đáng với công sức và chi phí. Đúng hạn, đúng ngân sách là cần nhưng chưa đủ.'],
+    ['p', 'PMBOK Guide bản 8 định nghĩa dự án là một <b>nỗ lực tạm thời, trong bối cảnh riêng, nhằm tạo ra giá trị</b>. Dự án thành công khi giá trị mang lại xứng đáng với công sức và chi phí. Đúng hạn, đúng ngân sách vẫn quan trọng, nhưng tự nó chưa nói lên dự án có thành công hay không.'],
     ['table', ['Nguyên tắc', 'Hiểu nhanh', 'Đáp án tốt thường…'], [
       ['Adopt a holistic view', 'Nhìn cả hệ thống', 'xét tác động lên các phần khác trước khi làm'],
       ['Focus on value', 'Bám giá trị', 'hỏi lại mục tiêu kinh doanh'],
@@ -42,7 +42,7 @@ L('pmp-02', {
       ['stewardship', 'sự chăm lo có trách nhiệm', 'Giữ gìn nguồn lực và lòng tin được giao.']]]
   ],
   q: [
-    ['pe0', 'Dự án bàn giao đúng hạn, đúng ngân sách nhưng người dùng gần như không dùng sản phẩm. Theo cách nhìn hiện nay của PMI, đánh giá nào hợp lý nhất?', ['Chưa thành công trọn vẹn vì chưa tạo ra giá trị', 'Thành công vì đã đạt cả thời hạn lẫn ngân sách', 'Thất bại vì khâu quản lý chi phí làm chưa tốt', 'Không thể đánh giá vì dự án đã được đóng lại'], 'PMI đặt giá trị cảm nhận lên trên bộ ba ràng buộc. Đúng hạn và đúng ngân sách là thành công về quản lý, chưa phải thành công của dự án.'],
+    ['pe0', 'Dự án bàn giao đúng hạn, đúng ngân sách nhưng người dùng gần như không dùng sản phẩm. Theo cách nhìn hiện nay của PMI, đánh giá nào hợp lý nhất?', ['Chưa thành công trọn vẹn vì lợi ích mong đợi chưa đạt', 'Thành công vì đã đạt cả thời hạn lẫn ngân sách', 'Thất bại vì khâu quản lý chi phí làm chưa tốt', 'Không thể đánh giá vì dự án đã được đóng lại'], 'PMI đặt giá trị cảm nhận lên trên bộ ba ràng buộc. Đúng hạn và đúng ngân sách là thành công về quản lý, chưa phải thành công của dự án.'],
     ['pe0', 'Đâu là outcome chứ không phải output?', ['Thời gian xử lý đơn hàng giảm 40%', 'Ứng dụng đặt hàng phiên bản 1.0', 'Tài liệu hướng dẫn sử dụng', 'Khóa đào tạo cho 50 nhân viên'], 'Outcome là sự thay đổi do đầu ra mang lại. Ba lựa chọn còn lại đều là thứ được làm ra.'],
     ['pe0', 'Một thành viên đề xuất kiểm thử dồn vào cuối dự án để kịp mốc trước mắt. Nguyên tắc nào bị vi phạm rõ nhất?', ['Embed quality into processes and deliverables', 'Integrate sustainability within all project areas', 'Build an empowered culture', 'Adopt a holistic view'], 'Chất lượng phải được đưa vào trong quá trình làm. Dồn kiểm thử về cuối khiến lỗi bị phát hiện muộn và tốn kém.'],
     ['pe0', 'Quản lý dự án phát hiện mình báo sai số liệu tiến độ tháng trước. Hành động nào thể hiện nguyên tắc accountable leader?', ['Báo ngay sai sót, đưa số liệu đúng và tác động của nó', 'Sửa âm thầm trong báo cáo tháng này', 'Chờ xem có ai phát hiện không', 'Yêu cầu người tổng hợp số liệu nhận lỗi'], 'Chịu trách nhiệm gồm cả minh bạch về sai sót của mình. Che giấu hoặc đổ lỗi luôn là đáp án sai trong đề PMP.'],
@@ -69,7 +69,7 @@ L('pmp-03', {
       ['project charter', 'điều lệ dự án', 'Cho phép dự án tồn tại và trao quyền cho quản lý dự án.']]]
   ],
   q: [
-    ['pe0', 'Mục nào KHÔNG phải miền hiệu suất trong PMBOK Guide bản 8?', ['Procurement', 'Governance', 'Finance', 'Stakeholders'], 'Bảy miền là Governance, Scope, Schedule, Finance, Stakeholders, Resources, Risk. Mua sắm không còn là miền riêng.'],
+    ['pe0', 'Mục nào KHÔNG phải miền hiệu suất trong PMBOK Guide bản 8?', ['Procurement', 'Governance', 'Finance', 'Stakeholders'], 'Bảy miền là Governance, Scope, Schedule, Finance, Stakeholders, Resources, Risk. Mua sắm từng là một lĩnh vực kiến thức trong bản 6, còn ở bản 8 không phải một miền.'],
     ['pe0', 'Nhận định nào đúng về các vùng trọng tâm (focus areas)?', ['Chúng chồng lấn và lặp lại trong suốt dự án', 'Chúng là năm giai đoạn phải làm tuần tự', 'Chỉ dùng cho dự án predictive', 'Monitoring and Controlling chỉ bắt đầu khi Executing kết thúc'], 'Focus area mô tả loại hoạt động, không phải giai đoạn. Ngay cả agile cũng có khởi động, lập kế hoạch, thực hiện, kiểm soát và khép lại.'],
     ['pe0', 'Tài liệu nào chính thức cho phép dự án bắt đầu và trao quyền cho quản lý dự án sử dụng nguồn lực?', ['Project charter', 'Project management plan', 'Business case', 'Scope baseline'], 'Charter do nhà tài trợ phê duyệt. Business case giải thích vì sao nên làm, còn kế hoạch quản lý dự án mô tả sẽ làm thế nào.'],
     ['pe0', 'Bạn vừa được giao một dự án đang chạy và muốn hiểu vì sao tổ chức đầu tư vào nó. Nên xem tài liệu nào trước?', ['Business case', 'Risk register', 'Issue log', 'WBS dictionary'], 'Business case nêu vấn đề, phương án và lợi ích kỳ vọng. Ba tài liệu kia phục vụ việc điều hành hằng ngày.'],
@@ -111,7 +111,7 @@ L('pmp-05', {
     ['flow', ['Đang ở đâu?<small>predictive hay agile, giai đoạn nào</small>', 'Vấn đề thật là gì?<small>gạch chân câu cuối</small>', 'Đã hiểu đủ chưa?<small>chưa thì phân tích trước</small>', 'Ai có quyền?<small>nhóm, PM, sponsor, PO</small>']],
     ['cmp', ['Thường đúng', ['Tìm hiểu, phân tích nguyên nhân trước khi hành động', 'Trao đổi trực tiếp với người liên quan', 'Theo quy trình đã thống nhất', 'Trao quyền cho nhóm, gỡ trở ngại', 'Đánh giá tác động rồi mới trình thay đổi']], ['Thường sai', ['Báo cấp trên ngay khi chưa thử xử lý', 'Bỏ qua quy trình vì gấp', 'Không làm gì, chờ xem', 'Thay người ngay khi có xung đột', 'Tự ý thêm việc ngoài phạm vi', 'Đổ lỗi hoặc che thông tin']]],
     ['p', 'Chú ý từ khóa trong câu hỏi: <b>first / next</b> hỏi bước kế tiếp, <b>best</b> hỏi cách tốt nhất, <b>should have done</b> hỏi việc đáng lẽ phải làm từ trước.'],
-    ['trap', 'Khi hai đáp án đều đúng, chọn đáp án xảy ra <b>trước</b> nếu đề hỏi "first". Ví dụ "đánh giá tác động" luôn đứng trước "trình yêu cầu thay đổi".'],
+    ['trap', 'Khi hai đáp án đều đúng, chọn đáp án xảy ra <b>trước</b> nếu đề hỏi "first". Ví dụ: ghi nhận yêu cầu, rồi "đánh giá tác động", sau đó mới "trình người có thẩm quyền duyệt".'],
     ['terms', [
       ['servant leadership', 'lãnh đạo phục vụ', 'Đặt nhu cầu của nhóm lên trước để nhóm làm tốt.'],
       ['escalate', 'đưa lên cấp cao hơn', 'Chỉ khi vượt quyền hạn hoặc đã thử xử lý.'],
@@ -119,8 +119,8 @@ L('pmp-05', {
   ],
   q: [
     ['pe0', 'Một thành viên chủ chốt liên tục trễ hạn. Quản lý dự án nên làm gì đầu tiên?', ['Gặp riêng để tìm hiểu nguyên nhân', 'Báo cho quản lý trực tiếp của người đó', 'Chuyển việc cho người khác', 'Ghi vào biên bản đánh giá'], 'Đề hỏi việc đầu tiên: phải hiểu nguyên nhân. Ba lựa chọn kia là hành động khi chưa có thông tin.'],
-    ['pe0', 'Khách hàng nhờ thêm một tính năng nhỏ, "chỉ mất hai giờ". Dự án theo predictive. Nên làm gì tiếp theo?', ['Đánh giá tác động của yêu cầu', 'Làm luôn để giữ quan hệ', 'Từ chối vì ngoài phạm vi', 'Trình ngay lên ban kiểm soát thay đổi'], 'Mọi thay đổi phạm vi đều qua quy trình, và bước đầu là đánh giá tác động. Trình ban kiểm soát là bước sau đó.'],
-    ['pe0', 'Trong dự án agile, một bên liên quan muốn thêm tính năng mới giữa vòng lặp. Cách xử lý phù hợp nhất?', ['Mời họ gặp product owner để đưa vào backlog', 'Lập yêu cầu thay đổi trình ban kiểm soát', 'Thêm ngay vào vòng lặp nhóm đang làm', 'Giải thích rằng agile không nhận thay đổi'], 'Trong agile, yêu cầu mới vào product backlog và product owner sắp thứ tự. Ban kiểm soát thay đổi là cơ chế của predictive.'],
+    ['pe0', 'Khách hàng nhờ thêm một tính năng nhỏ, "chỉ mất hai giờ". Dự án theo predictive. Nên làm gì tiếp theo?', ['Đánh giá tác động của yêu cầu', 'Làm luôn để giữ quan hệ', 'Từ chối vì ngoài phạm vi', 'Trình ngay lên ban kiểm soát thay đổi'], 'Thay đổi phạm vi phải qua quy trình. Trong bốn lựa chọn, đánh giá tác động là việc làm trước nhất; trình người có thẩm quyền duyệt là bước sau đó.'],
+    ['pe0', 'Trong dự án agile, một bên liên quan muốn thêm tính năng mới giữa vòng lặp. Cách xử lý phù hợp nhất?', ['Mời họ gặp product owner để đưa vào backlog', 'Lập yêu cầu thay đổi trình ban kiểm soát', 'Thêm ngay vào vòng lặp nhóm đang làm', 'Giải thích rằng agile không nhận thay đổi'], 'Yêu cầu mới vào product backlog và product owner sắp thứ tự. Chỉ khi thay đổi vượt thẩm quyền của nhóm, như đổi ngân sách đã duyệt, mới cần tới quy trình kiểm soát của tổ chức.'],
     ['pe0', 'Nhà cung cấp mời bạn đi du lịch trước khi bạn chọn nhà thầu. Bạn nên làm gì?', ['Từ chối và báo theo quy định của tổ chức', 'Nhận, nhưng vẫn chấm thầu công bằng', 'Nhận nếu cả nhóm cùng đi', 'Từ chối và loại nhà cung cấp mà không báo ai'], 'Câu đạo đức: tránh xung đột lợi ích và minh bạch theo quy định. Tự ý loại nhà cung cấp cũng là bỏ qua quy trình.'],
     ['pe0', 'Lúc nào quản lý dự án nên đưa vấn đề lên nhà tài trợ?', ['Khi vấn đề vượt quyền hạn hoặc ngưỡng đã định', 'Mỗi khi trong nhóm phát sinh một xung đột', 'Khi kết quả có thể ảnh hưởng uy tín của mình', 'Ngay khi phát hiện bất kỳ rủi ro nào'], 'Leo thang có ngưỡng rõ ràng. Báo mọi việc lên trên cho thấy quản lý dự án chưa làm phần việc của mình.']
   ]
@@ -136,6 +136,6 @@ L('pmp-06', {
     ['pe0', 'Ngày cuối trước khi bàn giao, bạn phát hiện một lỗi an toàn nhỏ mà khách hàng chưa biết. Nên làm gì?', ['Thông báo cho khách hàng và đề xuất cách xử lý', 'Bàn giao đúng hạn rồi sửa trong bảo hành', 'Ghi vào bài học kinh nghiệm', 'Chờ khách hàng tự phát hiện'], 'Trung thực và an toàn đứng trước tiến độ. Che thông tin luôn là đáp án sai.'],
     ['pe0', 'Tài liệu nào mô tả cách dự án sẽ được thực hiện, theo dõi và kết thúc?', ['Project management plan', 'Project charter', 'Business case', 'Benefits management plan'], 'Charter cho phép dự án, business case giải thích lý do đầu tư, benefits management plan nói khi nào và bằng cách nào lợi ích được thu về.'],
     ['pe0', 'Phát biểu nào thể hiện nguyên tắc "holistic view"?', ['Xét xem rút tiến độ tác động gì đến đội vận hành', 'Giao toàn bộ quyết định cho nhà tài trợ dự án', 'Tối ưu thật tốt riêng phần việc của nhóm mình', 'Kiểm tra sản phẩm kỹ hơn ở giai đoạn cuối'], 'Nhìn toàn hệ thống là xét tác động qua lại giữa các phần, kể cả phần ngoài dự án.'],
-    ['pr1', 'Nhóm mới lập cho dự án hybrid hỏi nên dùng những tài liệu nào. Câu trả lời tốt nhất?', ['Chỉ giữ tài liệu có ích cho chính dự án này', 'Dùng toàn bộ mẫu biểu mà PMO cung cấp', 'Không lập tài liệu vì dự án có phần agile', 'Dùng đúng bộ tài liệu của dự án trước đó'], 'Đó là tailoring: đủ để phối hợp và kiểm soát, không thừa.']
+    ['pr1', 'Nhóm mới lập cho dự án hybrid hỏi nên dùng những tài liệu nào. Câu trả lời tốt nhất?', ['Giữ tài liệu bắt buộc và tài liệu dự án thật sự cần', 'Dùng toàn bộ mẫu biểu mà PMO cung cấp', 'Không lập tài liệu vì dự án có phần agile', 'Dùng đúng bộ tài liệu của dự án trước đó'], 'Đó là tailoring: đủ để phối hợp và kiểm soát, không thừa.']
   ]
 });

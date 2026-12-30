@@ -30,7 +30,7 @@ L('n1-06-2', {
   k: [
     ['gram', [
       ['〜べく', 'nhằm, để', 'Vる ＋ べく（する → すべく）', 'Văn viết. Vế sau là hành động có chủ đích của người nói tới (đã, đang hoặc sẽ làm), không phải nhờ vả hay mệnh lệnh.', '留学の費用をためるべく、夜も働いた。', 'Để dành tiền du học, tôi làm cả buổi tối.'],
-      ['〜んがため（に）', 'cốt để, chỉ vì muốn', 'Vない ＋ んがため（する → せんがため）', 'Mạnh hơn べく: bằng mọi giá phải đạt mục đích.', '生きんがために、どんな仕事もした。', 'Để sống, tôi đã làm đủ mọi nghề.'],
+      ['〜んがため（に）', 'cốt để, chỉ vì muốn', 'Vない (bỏ ない) ＋ んがため（する → せんがため）', 'Mạnh hơn べく: bằng mọi giá phải đạt mục đích.', '生きんがために、どんな仕事もした。', 'Để sống, tôi đã làm đủ mọi nghề.'],
       ['〜ことなしに', 'nếu không… thì không', 'Vる ＋ ことなしに', 'Vế sau thường là phủ định khả năng.', '努力することなしに、成功は望めない。', 'Không nỗ lực thì không mong gì thành công.'],
       ['〜なくして（は）', 'không có… thì không', 'N ＋ なくして', 'Danh từ thường là điều quý: 協力, 信頼, 愛.', '信頼なくして、友情は成り立たない。', 'Không có lòng tin thì không có tình bạn.']]],
     ['tip', 'Đứng trước chỗ trống là <b>danh từ</b> → なくして. Là <b>động từ thể từ điển</b> → ことなしに hoặc べく. Là <b>gốc ない</b> (勝た, 生き) → んがため.']
@@ -104,7 +104,7 @@ L('n1-06-5', {
 「捨てるのは簡単でした。でも、全部に番号をつけて残しておいたんです」と社長は言う。ある日、古い失敗作を見直していた若手が、わずかな溝の違いに気づいた。それが完成への糸口［２］。
 成功した一本だけを見て、人は「ひらめき」と呼ぶ。しかし、二千本の失敗［３］、そのひらめきは生まれなかったはずだ。`,
       q: [
-        ['cloze', '［１］', ['べく', 'べからず', 'ことなしに', 'とあって'], 'Mục đích của việc làm thử nhiều lần: 作るべく.'],
+        ['cloze', '［１］', ['べく', 'べからず', 'ことなしに', 'に至らず'], 'Mục đích của việc làm thử nhiều lần: 作るべく.'],
         ['cloze', '［２］', ['となった', 'にすぎない', 'とは限らない', 'を失った'], 'Phát hiện khác biệt ở rãnh dẫn tới thành công: それが糸口となった. Các lựa chọn kia làm mạch truyện đứt đoạn.'],
         ['cloze', '［３］', ['なくして', 'をよそに', 'とあって', 'を限りに'], '〜なくして…なかったはずだ: không có 2.000 lần thất bại thì đã không có ý tưởng lóe lên.']
       ] },

@@ -4,7 +4,7 @@ M('n1-05-1', {
   x: [
     [`是正 khác 改善 và 修正`, `<b>改善</b>: làm cho tốt hơn. <b>修正</b>: sửa chi tiết sai, như câu chữ, số liệu. <b>是正</b>: đưa điều bất công, lệch lạc về đúng, giọng hành chính: 格差を是正する, 不均衡を是正する. Thấy 格差 là nghĩ tới 是正.`],
     [`風潮 thường mang ý phê phán`, `Khi tác giả viết 〜という風潮がある, họ thường sắp nói “tôi không đồng ý”. Từ này giúp bạn đoán hướng bài đọc ngay từ đầu.`],
-    [`浸透 và 普及`, `普及 là lan rộng về số lượng: スマホが普及する. 浸透 là thấm vào suy nghĩ, thói quen: 考え方が浸透する. Đồ vật thì 普及, ý thức thì 浸透.`]
+    [`浸透 và 普及`, `普及 là lan rộng về số lượng: スマホが普及する. 浸透 là thấm vào suy nghĩ, thói quen: 考え方が浸透する. 普及 nhấn mạnh lan rộng (スマホの普及, 知識の普及), 浸透 nhấn mạnh thấm sâu vào đời sống, suy nghĩ.`]
   ]
 });
 M('n1-05-2', {
@@ -16,7 +16,7 @@ M('n1-05-2', {
   ]
 });
 M('n1-05-3', {
-  s: [`Đọc điều kiện của nhân vật trước, rồi mới dò bảng.`, `Phần ghi chú chứa phí, hạn và ngoại lệ (〜を除く).`, `必着: phải tới nơi trong ngày đó, không tính ngày gửi.`],
+  s: [`Đọc điều kiện của nhân vật trước, rồi mới dò bảng.`, `Phần ghi chú chứa phí, hạn và ngoại lệ (〜を除く).`, `必着: phải tới nơi chậm nhất vào ngày đó, không tính ngày gửi.`],
   v: [`<b>Lớp học mùa xuân cho người dân: tuyển học viên.</b>
 A. Làm gốm nhập môn: các thứ Bảy 10:00–12:00 (4 buổi), người sống trong thành phố, 6.000 yên gồm tiền nguyên liệu.
 B. Cách nói chuyện hữu ích cho công việc: các thứ Tư 19:00–20:30 (5 buổi), người sống hoặc làm việc trong thành phố, 4.000 yên.
@@ -43,7 +43,7 @@ M:À, vì không phải toàn người sống ở đây từ xưa nữa nhỉ.
 F:Đúng thế. So với chuyện đó thì lo thời tiết chẳng đáng gì.`],
   x: [
     [`Ba lần đoán, ba lần sai`, `Người nam đoán: thiếu người, thiếu tiền, rồi “suôn sẻ rồi”. Mỗi lần người nữ đều lật lại bằng それが hoặc その分. Điều cô tự nói ra, có kèm これが…のよ, mới là đáp án: đi giải thích từng nhà.`],
-    [`これが骨が折れるのよ`, `Trợ từ が sau これ chỉ đích danh: “chính cái này mới mệt”. Nếu là これは thì chỉ là nói về nó. Trong câu hỏi “cái nào nhất”, が là dấu hiệu mạnh.`]
+    [`これが骨が折れるのよ`, `Trợ từ が sau これ chỉ đích danh: “chính cái này mới mệt”. Nếu là これは thì chỉ là nói về nó. Muốn chắc đây là việc vất vả nhất, dựa vào lời so sánh ở câu gần đó.`]
   ]
 });
 M('n1-05-5', {
@@ -57,7 +57,7 @@ M('n1-05-5', {
 M('n1-05-6', {
   s: [`Bài mở bằng ý phổ biến rồi phản bác bằng しかし.`, `Vấn đề là <b>cách tổ chức</b>, không phải thiếu quan tâm.`, `〜とは限らない: chưa chắc là vậy.`],
   v: [`Ở những buổi họp tổ dân phố, ta hay nghe than rằng “người trẻ dạo này không quan tâm tới địa phương”. Nhưng thế hệ trẻ không tới chưa chắc đã vì họ không quan tâm. Những cuộc họp mở vào trưa ngày thường, bảng tin giấy chuyền tay, những việc của ban điều hành khó rút ra giữa chừng: chính cách tổ chức mới là thứ không còn hợp với cuộc sống của thế hệ đang đi làm. Thực tế, có nơi sau khi điện tử hóa liên lạc và chia vai trò thành những việc nhỏ làm một lần, số người tham gia tăng gấp ba. Thứ còn thiếu có lẽ không phải là tấm lòng của con người, mà là một hình thức để họ tham gia được.`],
-  x: [[`Câu không có động từ giữa đoạn`, `<b>平日の昼に開かれる会合、紙の回覧板、途中で抜けにくい役員の仕事。</b> Tác giả chỉ liệt kê danh từ rồi chấm câu. Ý là “hãy nhìn những thứ này đi”. Câu kế 仕組みのほうが… giải thích chúng là gì. Gặp câu cụt như vậy, đừng tìm động từ, hãy đọc câu ngay sau.`]]
+  x: [[`Câu không có vị ngữ chính giữa đoạn`, `<b>平日の昼に開かれる会合、紙の回覧板、途中で抜けにくい役員の仕事。</b> Tác giả chỉ liệt kê danh từ rồi chấm câu. Ý là “hãy nhìn những thứ này đi”. Câu kế 仕組みのほうが… giải thích chúng là gì. Gặp câu cụt như vậy, đừng tìm động từ, hãy đọc câu ngay sau.`]]
 });
 M('n1-05-7', {
   s: [`Nhượng bộ: とはいえ, といえども, ながらも, と思いきや.`, `ものを tiếc điều chưa làm, たところで coi việc sắp làm là vô ích.`, `Tìm thông tin: ghi chú cuối bảng trước khi chốt đáp án.`],

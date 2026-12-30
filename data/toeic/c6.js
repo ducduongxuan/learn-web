@@ -8,14 +8,14 @@ L('toeic-61', {
   q: [
     ['p5form', 'The director spoke ______ about the company’s plans for next year.', ['enthusiastically', 'enthusiastic', 'enthusiasm', 'enthusiast'], 'Bổ nghĩa cho “spoke”: trạng từ.'],
     ['p5verb', 'If you ______ any problems with the software, contact the help desk.', ['experience', 'will experience', 'experiences', 'experiencing'], 'Sau “if” dùng hiện tại, chủ ngữ “you”.'],
-    ['p5link', 'The library will be closed ______ Monday because of a public holiday.', ['on', 'at', 'in', 'by'], '“On” đi với ngày trong tuần.'],
+    ['p5link', 'The library will be closed ______ Monday because of a public holiday.', ['on', 'at', 'in', 'of'], '“On” đi với ngày trong tuần.'],
     ['p5vocab', 'Mr. Ahmed has extensive ______ in international trade law.', ['experience', 'experiment', 'expense', 'expectation'], '“Experience in”: kinh nghiệm về.'],
     ['p5form', 'The two companies have reached an ______ on the price.', ['agreement', 'agree', 'agreeable', 'agreeing'], '“Reach an agreement”: đạt thỏa thuận.'],
     ['p5verb', 'The report, along with the charts, ______ to the board yesterday.', ['was sent', 'were sent', 'sent', 'has sent'], 'Chủ ngữ thật là “the report”; “along with” không tính.'],
     ['p5link', '______ you have completed the form, hand it to the receptionist.', ['Once', 'Despite', 'During', 'Neither'], '“Once + mệnh đề”: ngay khi.'],
     ['p5vocab', 'Due to the storm, the outdoor event was ______ at the last minute.', ['called off', 'called for', 'called on', 'called in'], '“Call off”: hủy.'],
     ['p5form', 'Of all the applicants, Ms. Rao was by far the ______ qualified.', ['most', 'more', 'much', 'very'], '“Of all … the”: so sánh nhất.'],
-    ['p5verb', 'The manager requested that every employee ______ the survey by noon.', ['complete', 'completes', 'completed', 'completing'], 'Sau “request that” động từ ở dạng nguyên mẫu.'],
+    ['p5verb', 'The manager requested that every employee ______ the survey by noon.', ['complete', 'to complete', 'completed', 'completing'], 'Sau “request that” động từ ở dạng nguyên mẫu.'],
     ['p5link', 'The new branch is located ______ the post office and the bank.', ['between', 'among', 'into', 'during'], '“Between A and B”.'],
     ['p5form', 'Because of high demand, delivery may take longer than ______.', ['usual', 'usually', 'use', 'useful'], '“Than usual”: hơn bình thường.']
   ]
@@ -67,11 +67,11 @@ Kenton Airport opened a five-level parking garage on Monday. The garage, which t
       ] },
     { h: 'Memo and survey results', p: `<b>To:</b> All staff, Corley Design · <b>From:</b> Beth Rowan, Office Manager · <b>Date:</b> May 6
 <b>Subject:</b> Cafeteria survey
-Thank you to the 120 people who completed the cafeteria survey. The results are below. Starting in June, we will make two changes. First, we will act on the request that received the most votes. Second, the cafeteria will open at 7:30 instead of 8:30, since many of you asked for breakfast before work.
+Thank you to the 120 people who completed the cafeteria survey. The results are below. Starting in June, we will make three changes. First, we will act on the request that received the most votes. Second, the cafeteria will open at 7:30 instead of 8:30, since many of you asked for breakfast before work.
 Unfortunately, we cannot lower prices this year, because food costs have gone up. Instead, we will introduce a card that gives you every tenth lunch for free.
 <table><thead><tr><th>What would you like most?</th><th>Votes</th></tr></thead><tbody><tr><td>More vegetarian dishes</td><td>46</td></tr><tr><td>Earlier opening hours</td><td>31</td></tr><tr><td>Lower prices</td><td>28</td></tr><tr><td>Outdoor seating</td><td>15</td></tr></tbody></table>`,
       q: [
-        ['p7', 'What is the purpose of the memo?', ['To announce upcoming changes', 'To ask staff to take a survey', 'To introduce a new manager', 'To explain a cafeteria closing'], 'Khảo sát đã xong; bài báo hai thay đổi từ tháng 6.'],
+        ['p7', 'What is the purpose of the memo?', ['To announce upcoming changes', 'To ask staff to take a survey', 'To introduce a new manager', 'To explain a cafeteria closing'], 'Khảo sát đã xong; bài báo các thay đổi từ tháng 6.'],
         ['p7', 'What will most likely be added in June?', ['Vegetarian dishes', 'Cheaper lunches', 'Free coffee', 'Outdoor tables'], 'Yêu cầu nhiều phiếu nhất trong bảng: 46 phiếu.'],
         ['p7', 'At what time will the cafeteria open in June?', ['At 7:30', 'At 8:30', 'At 6:30', 'At 9:30'], '“At 7:30 instead of 8:30”.'],
         ['p7', 'How many people made the request that was refused?', ['28', '46', '31', '15'], 'Giảm giá bị từ chối, trong bảng là 28 phiếu.'],
@@ -90,7 +90,7 @@ L('toeic-64', {
       ['Part 5: từ loại', 'Nhìn một từ trước, một từ sau'],
       ['Part 5: từ vựng', 'Học theo cụm, ôn thẻ mỗi ngày'],
       ['Part 7: thiếu giờ', 'Đọc câu hỏi trước, bỏ câu quá 90 giây']]],
-    ['p', 'Trong tuần này hãy làm <b>một đề đủ 200 câu trong 2 giờ</b>, tô đáp án như thật.']
+    ['p', 'Chủ nhật này hãy làm <b>một đề đủ 200 câu trong 2 giờ</b>, tô đáp án như thật.']
   ]
 });
 
@@ -99,7 +99,7 @@ L('toeic-65', {
   g: ['12 câu mới trong 5 phút', 'Đúng từ 10 câu trở lên'],
   k: [['p', 'So với bài 61: hôm nay bạn nhanh hơn bao nhiêu giây một câu? Nếu nhanh hơn mà sai nhiều hơn, hãy chậm lại ở câu từ vựng.']],
   q: [
-    ['p5form', 'Please handle these glass bottles with ______.', ['care', 'careful', 'carefully', 'cared'], '“With + danh từ” = carefully.'],
+    ['p5form', 'Please handle these glass bottles with ______.', ['care', 'careful', 'carefully', 'cared'], 'Sau giới từ “with” cần danh từ: “with care” = carefully.'],
     ['p5verb', 'The sales figures ______ carefully before the meeting started.', ['had been checked', 'had checked', 'have checked', 'checking'], 'Được kiểm tra trước một mốc quá khứ.'],
     ['p5link', 'The contract will not be valid ______ both parties have signed it.', ['until', 'by', 'since', 'during'], '“Not … until”: chỉ khi … mới.'],
     ['p5vocab', 'The factory was forced to ______ production after the power failure.', ['halt', 'hire', 'host', 'haul'], '“Halt production”: ngừng sản xuất.'],
@@ -117,7 +117,7 @@ L('toeic-65', {
 L('toeic-66', {
   t: 'Luyện đề: Listening 2', mode: 'test', lim: 18, pick: 4,
   g: ['Theo kịp bài ba người và bài có bảng', 'Đúng từ 9 trên 11 câu mới'],
-  k: [['tip', 'Bài có bảng và có <b>thay đổi lịch</b>: ghi lại “A đổi với B” trước, rồi mới nhìn bảng.']],
+  k: [['tip', 'Bài có bảng và có <b>thay đổi lịch</b>: nhớ trong đầu “A đổi với B” trước, rồi mới nhìn bảng.']],
   q: [
     ['p1', 'Ảnh: quán cà phê ngoài trời, ô che nắng mở, các bàn đều trống.', ['Umbrellas have been opened over the tables.', 'Customers are ordering at a counter.', 'Tables are being carried indoors.', 'A waiter is pouring some coffee.'], 'Không có người; tả trạng thái bằng “have been opened”.'],
     ['p2', 'Where did you put the signed contract?', ['Isn’t it on your desk?', 'At the end of the year.', 'Yes, I signed up.'], 'Đáp bằng câu hỏi ngược.'],
@@ -190,13 +190,13 @@ L('toeic-68', {
 L('toeic-69', {
   t: 'Thi thử rút gọn 1', mode: 'test', lim: 26, pick: 32, m: 26,
   g: ['32 câu trong 26 phút', 'Đạt từ 78%'],
-  k: [['p', 'Câu hỏi lấy từ mọi phần bạn đã học, ưu tiên câu từng sai. Đeo tai nghe, làm liền một mạch.']]
+  k: [['p', 'Câu hỏi lấy từ mọi phần bạn đã học, ưu tiên câu từng sai. Làm liền một mạch, nghe qua loa như phòng thi trên giấy.']]
 });
 
 L('toeic-70', {
   t: 'Đọc nhanh: hai bài Part 7', mode: 'test', lim: 12, pick: 4,
   g: ['8 câu mới trong 8 phút', 'Đúng từ 7 câu trở lên'],
-  k: [['tip', 'Ba ngày cuối, đọc để <b>giữ tốc độ</b>, không học thêm từ khó mới.']],
+  k: [['tip', 'Năm ngày cuối, đọc để <b>giữ tốc độ</b>, không học thêm từ khó mới.']],
   q: [
     { h: 'Article', p: `<b>From Kitchen Table to 40 Stores</b>
 When Marta Lopes lost her job at a bank in 2016, she began selling homemade soap at a weekend market. Her first customers liked the smell, but they often asked the same question: could they bring back the empty bottle and have it filled again?

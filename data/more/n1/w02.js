@@ -28,7 +28,7 @@ Hạ giá thì hàng bán được. Đó là sự thật. Nhưng giảm giá kh�
 M('n1-02-4', {
   s: [`それもありますが、実は…: thừa nhận một phần rồi nêu lý do thật.`, `大きかったのは…, 何といっても…: chỗ của đáp án.`, `Việc xảy ra <b>sau</b> kết quả không thể là nguyên nhân.`],
   v: [`F:Khu phố mua sắm này dạo gần đây nhộn nhịp quá. Có phải nhờ mở rộng bãi đỗ xe không ạ?
-M:Cũng có phần đó, nhưng thật ra bãi đỗ xe có từ hai năm trước, và lúc đó hầu như chẳng thay đổi gì.
+M:Cũng có phần đó, nhưng thật ra bãi đỗ xe được mở rộng từ hai năm trước, và lúc đó hầu như chẳng thay đổi gì.
 F:Vậy là nhờ phiếu giảm giá bắt đầu từ tháng trước ạ?
 M:Phiếu giảm giá thì chỉ tuần phát là khách tăng thôi, không kéo dài được.
 F:Vậy ạ.
@@ -36,7 +36,7 @@ M:Điều có tác động lớn là cho học sinh cấp ba mượn cửa hàng
 F:Ra là thế. Khu phố cũng từng được giới thiệu trên tivi nhỉ.
 M:Vâng, nhưng chuyện đó là sau khi khách đã tăng rồi.`],
   x: [
-    [`Bốn lý do, ba lý do bị gạt`, `Bãi đỗ xe: có hai năm rồi mà không đổi. Phiếu giảm giá: không kéo dài. Tivi: đến sau. Còn lại là cho học sinh mượn cửa hàng. Người nói bác từng ý bằng một lý do cụ thể, không nói thẳng “không phải”.`],
+    [`Bốn lý do, ba lý do bị gạt`, `Bãi đỗ xe: mở rộng hai năm trước mà lượng khách gần như không đổi. Phiếu giảm giá: không kéo dài. Tivi: đến sau. Còn lại là cho học sinh mượn cửa hàng. Người nói bác từng ý bằng một lý do cụ thể, không nói thẳng “không phải”.`],
     [`Nghe thái độ qua đuôi câu`, `〜んですよね ở cuối câu về phiếu giảm giá mang ý tiếc: “có điều là không bền”. 〜けどね ở câu cuối nhẹ nhàng đính chính. Tiếng Nhật thường từ chối bằng đuôi câu, nên đừng thả lỏng tai khi câu sắp hết.`]
   ]
 });

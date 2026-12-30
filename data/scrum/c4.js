@@ -35,7 +35,7 @@ L('scrum-23', {
     ['terms', [
       ['facilitation', 'điều phối', 'Giúp nhóm đạt mục đích cuộc họp, giữ trung lập về nội dung.'],
       ['coaching', 'khai vấn', 'Đặt câu hỏi để người khác tự tìm lời giải.'],
-      ['self-management', 'tự quản', 'Quyết định gần nơi công việc diễn ra nhất.']]]
+      ['self-management', 'tự quản', 'Scrum Team tự quyết ai làm gì, khi nào và làm thế nào.']]]
   ],
   q: [
     ['sco', 'Trong Sprint Planning, hai người giàu kinh nghiệm nói hết phần người khác. Scrum Master nên làm gì?', ['Đổi hình thức để ai cũng viết ý kiến trước khi bàn', 'Yêu cầu hai người đó rời phòng trong một lúc', 'Tự tổng hợp ý kiến rồi quyết định cho nhanh', 'Để yên, vì nhóm tự quản thì tự xử lý được'], 'Điều phối là tạo điều kiện để mọi người đóng góp. Đuổi người hay quyết thay đều phá tự quản.'],
@@ -62,7 +62,7 @@ L('scrum-24', {
     ['sco', 'Hai Developer không chịu nói chuyện với nhau sau một lần cãi vã. Bước đầu tiên phù hợp là gì?', ['Khuyến khích và giúp họ nói chuyện trực tiếp với nhau', 'Báo phòng nhân sự để xử lý theo quy định', 'Chuyển một người sang nhóm khác ngay', 'Lờ đi, vì chuyện cá nhân không thuộc Scrum'], 'Bắt đầu ở cấp thấp nhất. Chỉ đưa lên cao khi các bước trước không hiệu quả.'],
     ['sco', 'Trở ngại nào nên có Scrum Master giúp nhất?', ['Quy trình duyệt của công ty làm nhóm chờ 5 ngày mỗi lần', 'Hai Developer chưa thống nhất cách đặt tên biến', 'Một hạng mục cần hỏi thêm Product Owner', 'Một Developer muốn học thêm công cụ mới'], 'Rào cản ở cấp tổ chức vượt quá tầm tự xử lý của nhóm. Các việc kia nhóm tự làm được.'],
     ['sco', 'Scrum Master có trách nhiệm tự tay giải quyết mọi trở ngại của nhóm.', 'S', 'Scrum Guide dùng "causing the removal of impediments". Trở ngại nhóm tự gỡ được thì để nhóm tự gỡ.'],
-    ['sco', 'Trong Daily Scrum, một người nói bị chặn từ ba ngày nay. Điều gì đáng lo nhất?', ['Nhóm chưa minh bạch và chưa thích ứng kịp thời', 'Người đó chưa đủ năng lực kỹ thuật', 'Daily Scrum đã quá 15 phút', 'Product Owner không có mặt'], 'Trở ngại nên được nêu ngay khi phát hiện, không cần chờ và không nên giấu.'],
+    ['sco', 'Trong Daily Scrum hôm nay, một Developer lần đầu cho biết mình đã bị chặn từ ba ngày trước. Điều gì đáng lo nhất?', ['Nhóm chưa minh bạch và chưa thích ứng kịp thời', 'Người đó chưa đủ năng lực kỹ thuật', 'Daily Scrum đã quá 15 phút', 'Product Owner không có mặt'], 'Trở ngại nên được nêu ngay khi phát hiện, không cần chờ và không nên giấu.'],
     ['sco', 'Product Owner và Developers bất đồng về lượng việc của Sprint. Scrum Master nên làm gì?', ['Điều phối để hai bên hiểu mục tiêu, năng lực và đánh đổi', 'Đứng về phía Product Owner vì đó là người quyết định', 'Chia đôi khoảng cách giữa hai con số đề xuất', 'Hoãn Sprint Planning tới khi hai bên thống nhất'], 'Developers quyết định lượng việc, nhưng nên sau khi trao đổi. Scrum Master giúp cuộc trao đổi có ích.']
   ]
 });
@@ -75,7 +75,7 @@ L('scrum-25', {
     ['ul', ['<b>Burndown</b>: việc còn lại theo thời gian. <b>Burnup</b>: việc đã xong so với tổng phạm vi, nên thấy được cả phạm vi tăng.', '<b>Velocity</b>: lượng việc nhóm đưa tới Done trong một Sprint. Dùng để nhóm tự dự báo.', 'Các công cụ này hữu ích nhưng <b>không thay thế</b> chủ nghĩa thực nghiệm. Trong môi trường phức tạp, chỉ những gì <b>đã xảy ra</b> mới được dùng để quyết định cho tương lai.']],
     ['trap', 'So sánh velocity giữa hai nhóm, hoặc đặt chỉ tiêu tăng velocity, là dùng sai: mỗi nhóm có thang điểm riêng, và ép điểm chỉ làm điểm bị thổi phồng.'],
     ['terms', [
-      ['burndown chart', 'biểu đồ việc còn lại', 'Đi xuống theo thời gian.'],
+      ['burndown chart', 'biểu đồ việc còn lại', 'Thường đi xuống theo thời gian; đi lên khi có thêm việc.'],
       ['burnup chart', 'biểu đồ việc đã xong', 'Đi lên, kèm đường tổng phạm vi.'],
       ['velocity', 'tốc độ của nhóm', 'Không có trong Scrum Guide, là thực hành bổ sung.']]]
   ],
@@ -107,7 +107,7 @@ L('scrum-26', {
   q: [
     ['spr', 'Chỉ số nào cho thấy giá trị rõ nhất?', ['Thời gian người dùng cần để hoàn tất đơn hàng giảm một nửa', 'Nhóm hoàn thành 45 điểm, cao nhất từ trước đến nay', 'Product Backlog có thêm 30 hạng mục trong tháng', 'Mọi Developer đều làm đủ 8 giờ mỗi ngày'], 'Chỉ lựa chọn đầu là kết quả với người dùng. Ba cái kia đo sản lượng hoặc mức bận rộn.'],
     ['spr', 'Khi nào Product Owner biết chắc nhất một tính năng có giá trị?', ['Khi người dùng thật đã sử dụng và có số liệu', 'Khi các bên liên quan khen ở Sprint Review', 'Khi Developers ước lượng xong', 'Khi tính năng đạt Definition of Done'], 'Đạt DoD nghĩa là đủ chất lượng để dùng. Có giá trị hay không thì phải chờ người dùng thật.'],
-    ['spr', 'Sáu tháng qua nhóm giao rất nhiều tính năng nhưng số người dùng không tăng. Product Owner nên làm gì?', ['Xem lại Product Goal và giả định về nhu cầu người dùng', 'Yêu cầu nhóm giao nhiều tính năng hơn nữa', 'Thuê thêm Developer để tăng velocity', 'Kéo dài Sprint để làm kỹ hơn'], 'Vấn đề ở outcome, không ở output. Làm nhiều hơn theo hướng sai chỉ tốn thêm.'],
+    ['spr', 'Product Goal là tăng số người dùng. Sáu tháng qua nhóm giao rất nhiều tính năng nhưng con số này không tăng. Product Owner nên làm gì?', ['Xem lại Product Goal và giả định về nhu cầu người dùng', 'Yêu cầu nhóm giao nhiều tính năng hơn nữa', 'Thuê thêm Developer để tăng velocity', 'Kéo dài Sprint để làm kỹ hơn'], 'Vấn đề ở outcome, không ở output. Làm nhiều hơn theo hướng sai chỉ tốn thêm.'],
     ['spr', 'Nhiều bên liên quan gửi yêu cầu trái ngược nhau. Product Owner nên làm gì?', ['Cân nhắc theo giá trị và Product Goal rồi tự quyết thứ tự', 'Làm theo đúng thứ tự thời gian các yêu cầu được gửi đến', 'Chia đều số hạng mục cho mỗi bên để không ai phàn nàn', 'Để Developers chọn yêu cầu nào dễ làm nhất thì làm trước'], 'Product Owner đại diện nhu cầu của nhiều bên, nhưng là một người quyết định và phải minh bạch lý do.'],
     ['spr', 'Yếu tố nào Product Owner nên cân nhắc khi sắp thứ tự? (Chọn 3)', ['Giá trị với người dùng', 'Rủi ro và điều cần học sớm', 'Sự phụ thuộc giữa các hạng mục', 'Sở thích riêng của từng Developer', 'Thứ tự bảng chữ cái'], 'Không có công thức bắt buộc. Giá trị, rủi ro, chi phí, phụ thuộc là các yếu tố thường dùng.', { m: 3 }]
   ]
@@ -117,17 +117,17 @@ L('scrum-27', {
   t: 'Nợ kỹ thuật và chất lượng',
   g: ['Hiểu nợ kỹ thuật ảnh hưởng thế nào tới minh bạch', 'Chọn cách trả nợ mà vẫn giữ giá trị mỗi Sprint'],
   k: [
-    ['p', '<b>Nợ kỹ thuật</b> (technical debt) là phần việc phải làm lại sau này vì đã chọn cách nhanh thay cho cách tốt. Giống nợ tiền, nó có "lãi": mỗi thay đổi về sau đều chậm hơn.'],
+    ['p', '<b>Nợ kỹ thuật</b> (technical debt) là chi phí phải trả sau này vì những hạn chế trong cách làm hiện tại, do cố ý chọn cách nhanh hoặc do lúc đầu chưa biết cách tốt hơn. Giống nợ tiền, nó có "lãi": mỗi thay đổi về sau đều chậm hơn.'],
     ['flow', ['Đi tắt để kịp', 'Mã khó sửa hơn', 'Sprint sau chậm hơn', 'Áp lực tăng, lại đi tắt']],
     ['ul', ['Nợ bị giấu làm <b>mất minh bạch</b>: Product Owner tưởng sản phẩm tốt hơn thực tế.', 'Cách trả tốt nhất: <b>trả dần mỗi Sprint</b>, song song với làm tính năng, và siết DoD để không vay thêm.', 'Nợ lớn thì đưa thành hạng mục trong Product Backlog để cân nhắc như mọi việc khác.']],
     ['terms', [
-      ['technical debt', 'nợ kỹ thuật', 'Chi phí phải trả sau vì chọn lối tắt.'],
+      ['technical debt', 'nợ kỹ thuật', 'Chi phí phải trả sau vì hạn chế của cách làm hiện tại.'],
       ['refactoring', 'cải tổ mã', 'Sửa cấu trúc bên trong mà không đổi hành vi bên ngoài.'],
       ['sustainable pace', 'nhịp làm bền vững', 'Tốc độ nhóm giữ được lâu dài.']]]
   ],
   q: [
     ['sdn', 'Hậu quả nào của nợ kỹ thuật đáng lo nhất với Product Owner?', ['Khả năng giao giá trị ngày càng chậm và khó đoán', 'Developers phải học thêm công cụ mới', 'Daily Scrum kéo dài hơn 15 phút', 'Số hạng mục trong Product Backlog giảm'], 'Nợ tích lại khiến mỗi thay đổi tốn hơn, dự báo kém tin cậy hơn.'],
-    ['sdn', 'Cách xử lý nợ kỹ thuật nào phù hợp nhất với Scrum?', ['Trả dần trong mỗi Sprint, vẫn tạo Increment dùng được', 'Dành trọn ba Sprint chỉ để dọn dẹp', 'Để tới trước khi phát hành rồi xử lý một lần', 'Giấu đi để khỏi làm Product Owner lo'], 'Sprint nào cũng phải có Increment có giá trị. Dồn lại hoặc giấu đi đều làm tăng rủi ro.'],
+    ['sdn', 'Cách xử lý nợ kỹ thuật nào phù hợp nhất với Scrum?', ['Trả dần trong mỗi Sprint, vẫn tạo Increment dùng được', 'Dọn dẹp trọn ba Sprint, không có Increment nào', 'Để tới trước khi phát hành rồi xử lý một lần', 'Giấu đi để khỏi làm Product Owner lo'], 'Sprint nào cũng phải có Increment có giá trị. Dồn lại hoặc giấu đi đều làm tăng rủi ro.'],
     ['sdn', 'Ai chịu trách nhiệm giữ chất lượng bằng cách tuân thủ Definition of Done?', ['Developers', 'Phòng kiểm thử độc lập', 'Scrum Master', 'Khách hàng'], 'Đây là một trong bốn trách nhiệm của Developers ("instilling quality by adhering to a Definition of Done").'],
     ['sdn', 'Phát hành bản chưa đủ kiểm thử giúp Scrum Team nhanh hơn về lâu dài.', 'S', 'Nhanh lúc đầu nhưng lỗi và nợ quay lại làm chậm các Sprint sau. Chất lượng không được giảm trong Sprint.'],
     ['sdn', 'Sau nhiều Sprint, lỗi cũ liên tục quay lại. Hành động nào giải quyết gốc rễ? (Chọn 2)', ['Bổ sung kiểm thử tự động vào Definition of Done', 'Bàn nguyên nhân trong Sprint Retrospective', 'Thêm một Sprint chỉ để sửa lỗi mỗi quý', 'Yêu cầu Developers làm thêm giờ', 'Không báo lỗi ở Sprint Review'], 'Siết DoD và soi nguyên nhân ngăn lỗi sinh ra. Ba cách kia chỉ xử lý phần ngọn hoặc che giấu.', { m: 2 }]
@@ -141,8 +141,8 @@ L('scrum-28', {
     ['table', ['Thuật ngữ', 'Xếp loại', 'Ghi chú'], [
       ['User story, story point, planning poker', 'Bổ sung', 'Được dùng, không bắt buộc'],
       ['Velocity, burn-down, Definition of Ready', 'Bổ sung', 'Công cụ hỗ trợ, không thay empiricism. Riêng burn-down, burn-up, cumulative flow được Scrum Guide nhắc tên làm ví dụ, vẫn không bắt buộc'],
-      ['Sprint 0, hardening Sprint, release Sprint', 'Trái Scrum', 'Sprint nào cũng phải có Increment dùng được'],
-      ['Project Manager trong nhóm', 'Trái Scrum', 'Chỉ có 3 trách nhiệm'],
+      ['Sprint 0, hardening Sprint không tạo ra gì dùng được', 'Trái Scrum', 'Sprint nào cũng phải có Increment dùng được'],
+      ['Thêm Project Manager làm trách nhiệm thứ tư', 'Trái Scrum', 'Chỉ có 3 trách nhiệm'],
       ['Development Team, role, 3 câu hỏi hằng ngày', 'Bản cũ', 'Bản 2020 bỏ hoặc đổi cách gọi'],
       ['Backlog grooming', 'Tên cũ', 'Nay gọi là refinement']]],
     ['cmp', ['Bản 2020 thêm', ['Product Goal', 'Ba cam kết gắn với tạo tác', 'Chủ đề "Why" trong Sprint Planning', 'Self-managing']], ['Bản 2020 bớt', ['Development Team riêng', 'Ba câu hỏi Daily Scrum', 'Bắt buộc đưa cải tiến vào Sprint Backlog']]],
@@ -152,7 +152,7 @@ L('scrum-28', {
     ['sar', 'Thuật ngữ nào có trong Scrum Guide 2020?', ['Product Goal', 'Story point', 'Velocity', 'Definition of Ready'], 'Product Goal được thêm từ bản 2020. Ba thuật ngữ kia là thực hành bổ sung.'],
     ['sth', 'Dùng user story và planning poker là vi phạm Scrum.', 'S', 'Scrum cho phép dùng kỹ thuật khác bên trong khung. Chỉ sai khi nói chúng bắt buộc.'],
     ['stm', 'Bản Scrum Guide 2020 thay đổi gì về nhóm?', ['Bỏ Development Team, chỉ còn một Scrum Team', 'Thêm trách nhiệm Project Manager', 'Tăng cỡ nhóm lên 15 người', 'Tách nhóm kiểm thử thành nhóm riêng'], 'Mục đích là bỏ cảm giác "nhóm trong nhóm" gây chia rẽ giữa Product Owner và Developers.'],
-    ['sev', 'Khái niệm nào trái với Scrum? (Chọn 2)', ['Hardening Sprint', 'Sprint 0 không tạo ra gì dùng được', 'Refinement giữa Sprint', 'Mời chuyên gia tới Sprint Planning', 'Giao Increment trước Sprint Review'], 'Mỗi Sprint phải tạo Increment dùng được, nên không có Sprint chỉ để dọn dẹp hay chuẩn bị. Ba việc kia đều hợp lệ.', { m: 2 }],
+    ['sev', 'Khái niệm nào trái với Scrum? (Chọn 2)', ['Sprint riêng để kiểm thử nốt việc đã gọi là Done', 'Sprint 0 không tạo ra gì dùng được', 'Refinement giữa Sprint', 'Mời chuyên gia tới Sprint Planning', 'Giao Increment trước Sprint Review'], 'Mỗi Sprint phải tạo Increment dùng được, nên không có Sprint chỉ để dọn dẹp hay chuẩn bị. Ba việc kia đều hợp lệ.', { m: 2 }],
     ['sth', 'Một công ty chỉ dùng Daily Scrum và bảng công việc, rồi nói "chúng tôi làm Scrum". Nhận xét nào đúng?', ['Họ dùng vài phần của Scrum, nhưng kết quả không phải là Scrum', 'Đúng, vì Scrum cho phép chọn phần nào hợp với mình', 'Đúng, nếu họ có người mang danh Scrum Master', 'Sai, vì bảng công việc bị cấm trong Scrum'], 'Scrum Guide: có thể áp dụng một phần, nhưng "the result is not Scrum".']
   ]
 });

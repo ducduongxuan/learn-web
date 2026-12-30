@@ -41,6 +41,6 @@ Bạn tôi trở lại Tokyo, trước hết treo rèm dày lên cửa sổ. Tô
   x: [[`Câu kết không giải thích`, `店に走った: chạy tới cửa hàng. Mua gì? Câu trước nói bạn treo rèm dày, và 私も cho biết mình cũng làm như vậy. Đáp án: tác giả đi mua đồ chống lạnh vì nhận ra mình chưa chuẩn bị. Luôn tìm chữ も khi câu cuối quá ngắn.`]]
 });
 M('n1-22-7', {
-  s: [`Mốc: từ vựng ngữ pháp 75%, đọc 65%, nghe 65%.`, `Phần nào dưới 50% thì ưu tiên trước: mỗi phần cần từ 19/60.`, `Làm trọn một đề mẫu chính thức có bấm giờ.`],
+  s: [`Mốc: từ vựng ngữ pháp 75%, đọc 65%, nghe 65%.`, `Phần nào dưới 50% thì ưu tiên trước: mỗi phần cần từ 19/60.`, `Ghi điểm từng phần của đề đầy đủ gần nhất để so với hai đề tháng 6.`],
   x: [[`Vì sao ưu tiên phần yếu nhất?`, `N1 có hai điều kiện đỗ: tổng từ 100 và mỗi phần từ 19. Từ vựng ngữ pháp 50 điểm, đọc 40 điểm mà nghe chỉ 18 điểm thì tổng 108 vẫn trượt. Nâng phần yếu qua mức an toàn trước, rồi mới kiếm thêm điểm ở phần mạnh.`]]
 });

@@ -3,7 +3,7 @@ M('n1-09-1', {
   s: [`Đường đi của một luật: 審議 → 可決 → 施行.`, `措置を取る/講じる: đưa ra biện pháp.`, `撤回 rút lại lời, quyết định; 侵害 xâm phạm quyền.`],
   x: [
     [`Vài chữ dễ đọc sai`, `施行 thường đọc しこう trong tin tức. 審議 là しんぎ. 措置 là そち, ngắn cả hai âm. 撤回 là てっかい, có âm ngắt. Câu 漢字読み hay đánh vào độ dài ngắn của âm, nên đọc to từng từ.`],
-    [`規制 và 規則`, `規則 là điều luật viết ra: 規則を守る. 規制 là hành động hạn chế: 交通を規制する. Động từ する gắn được với 規制 nhưng không gắn với 規則.`],
+    [`規制 và 規則`, `規則 là quy tắc, nội quy phải tuân theo: 規則を守る. 規制 là hành động hạn chế: 交通を規制する. Động từ する gắn được với 規制 nhưng không gắn với 規則.`],
     [`侵害 đi với quyền`, `権利, 自由, プライバシー を侵害する. Xâm phạm lãnh thổ là 侵犯, xâm nhập nhà là 侵入. Cả ba có chữ 侵, phân biệt bằng danh từ đi trước.`]
   ]
 });

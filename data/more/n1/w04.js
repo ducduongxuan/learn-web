@@ -16,18 +16,18 @@ M('n1-04-2', {
   ]
 });
 M('n1-04-3', {
-  s: [`Tản văn: vật cụ thể (quán ăn) là hình ảnh của điều trừu tượng (thời gian đã qua).`, `入れ物 là cái vỏ, 中身 là kỷ niệm.`, `Thông báo: số sách tăng, thời gian mượn giảm; gia hạn một lần nếu không ai đặt trước.`],
+  s: [`Tản văn: vật cụ thể (quán ăn) là hình ảnh của điều trừu tượng (thời gian đã qua).`, `入れ物 là cái vỏ, 中身 là quãng thời gian đã sống ở đó.`, `Thông báo: số sách tăng, thời gian mượn giảm; gia hạn một lần nếu không ai đặt trước.`],
   v: [`Lâu lắm mới xuống ga quê, tôi thấy quán ăn trước ga đã thành bãi đỗ xe. Đó không phải quán ngon đặc biệt, và lần cuối vào là bao giờ tôi cũng không nhớ nổi. Vậy mà trong lồng ngực tôi như thắt lại.
 Nghĩ kỹ thì thứ tôi mất không phải là quán ăn, mà là quãng thời gian cùng đám bạn chia nhau một đĩa sau giờ tập câu lạc bộ. Một nơi chốn có lẽ là chiếc hộp đựng thời gian ta đã sống ở đó. Dù biết bên trong đã trống từ lâu, nhưng khi cả chiếc hộp cũng biến mất, con người mới lần đầu nhận ra mình không thể quay lại nữa.`, `<b>Thông báo của thư viện.</b> Từ ngày 1/4, thư viện thay đổi số sách mượn tối đa từ 10 lên 15 cuốn mỗi người. Đồng thời, thời gian mượn rút ngắn từ ba tuần xuống hai tuần. Đây là do thời gian chờ đặt trước các sách được ưa chuộng ngày càng dài.
 Riêng với sách chưa có người đặt trước kế tiếp, có thể gia hạn thêm hai tuần, tối đa một lần. Thủ tục gia hạn nhận tại quầy, qua điện thoại và trang web. Sách mượn tới hết ngày 31/3 vẫn được dùng theo thời hạn như trước.`],
   x: [
-    [`Mổ xẻ câu khó`, `<b>中身はとうに空になっていると知っていても、入れ物まで消えてしまうと…</b> とうに là “từ lâu rồi”. まで là “đến cả”: mất kỷ niệm đã đành, đến cái vỏ cũng mất. <b>初めて</b> đi với nó tạo ý “phải tới lúc ấy mới”.`],
+    [`Mổ xẻ câu khó`, `<b>中身はとうに空になっていると知っていても、入れ物まで消えてしまうと…</b> とうに là “từ lâu rồi”. まで là “đến cả”: quãng thời gian ấy đã qua từ lâu, giờ đến cả nơi chốn cũng mất. <b>初めて</b> đi với nó tạo ý “phải tới lúc ấy mới”.`],
     [`Đọc ẩn dụ`, `Khi tác giả nói A là B mà hai thứ không giống nhau (nơi chốn là chiếc hộp), hãy lập bảng nhỏ: hộp = quán, đồ bên trong = thời gian với bạn. Câu hỏi 「入れ物」とは何か sẽ tự có lời giải.`],
     [`Hai cột cho thông báo`, `Cũ: 10 cuốn, 3 tuần. Mới: 15 cuốn, 2 tuần, gia hạn 2 tuần nếu không ai đặt. Ngoại lệ: sách mượn đến hết ngày 31/3 theo luật cũ (までに tính cả ngày đó). Câu hỏi gần như chắc chắn nhắm vào ngoại lệ, sau なお và に限り.`]
   ]
 });
 M('n1-04-4', {
-  s: [`Ghi hạn của từng giấy tờ: hôm nay, trong tuần, sau khi được duyệt.`, `まず: chọn thứ có hạn gần nhất mà chưa xong.`, `〜てからで大丈夫です loại việc đó khỏi hôm nay.`],
+  s: [`Ghi hạn của từng giấy tờ: hôm nay, trong tuần, sau khi được duyệt.`, `まず: chọn thứ có hạn gần nhất mà chưa xong.`, `〜てからで大丈夫です: đợi xong việc trước rồi làm cũng được.`],
   v: [`M:Xin lỗi, tôi muốn nộp đơn xin học bổng, hôm nay là hạn chót phải không ạ?
 F:Vâng, tới năm giờ. Giấy tờ đủ chưa ạ?
 M:Tôi có đơn và bảng điểm. À, cả thư giới thiệu của thầy tôi cũng lấy rồi.
@@ -55,7 +55,7 @@ M('n1-04-5', {
 M('n1-04-6', {
   s: [`寄り添う là ở bên, không phải cố thay đổi cảm xúc của người ta.`, `かえって: trái lại, ngược với mong đợi.`, `〜だけが…ではない: tác giả sắp nêu cách khác.`],
   v: [`Nói “vui lên đi” với người đang buồn hẳn là xuất phát từ lòng tốt. Nhưng người được nói lại hiểu thành “mình không vui như thế này là không được”, và có khi gượng cười. Nhiều người nói rằng nghe nhạc buồn thì lòng lại nhẹ hơn, có lẽ vì bản nhạc thừa nhận cho họ rằng “cứ như vậy cũng được”. Động viên không phải là cách duy nhất để ở bên ai đó. Không tìm cách thay đổi cảm xúc của người kia, mà ngồi cạnh và cùng mang một sức nặng ấy trong chốc lát. Có khi như thế người ta lại bước tiếp được sớm hơn.`],
-  x: [[`Vì sao đáp án “nên cho nghe nhạc buồn” sai?`, `Nhạc buồn chỉ là ví dụ để giải thích, không phải lời khuyên. Lời khuyên nằm ở câu 相手の気持ちを変えようとせず…. Với mỗi lựa chọn, hãy hỏi: đây là <b>ví dụ</b> hay <b>chủ trương</b>? Lẫn hai thứ này là lỗi đọc phổ biến nhất ở N1.`]]
+  x: [[`Vì sao đáp án “nên tránh nhạc buồn” sai?`, `Bài viết ngược lại: nhiều người nghe nhạc buồn lại thấy nhẹ lòng. Hơn nữa, nhạc buồn chỉ là ví dụ, không phải lời khuyên. Lời khuyên nằm ở câu 相手の気持ちを変えようとせず…. Với mỗi lựa chọn, hãy hỏi: đây là <b>ví dụ</b> hay <b>chủ trương</b>? Lẫn hai thứ này là lỗi đọc phổ biến nhất ở N1.`]]
 });
 M('n1-04-7', {
   s: [`を禁じ得ない (danh từ), てやまない (thể て), 極まりない (tính từ な), の至り (cụm cố định).`, `といったらない và とは đều thể hiện cảm xúc mạnh.`, `Đọc: tách ví dụ khỏi chủ trương.`],

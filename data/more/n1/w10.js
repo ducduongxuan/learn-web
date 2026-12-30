@@ -3,7 +3,7 @@ M('n1-10-1', {
   s: [`育む: tình cảm, ước mơ. 養う: gia đình, thể lực, óc phán đoán. 培う: kinh nghiệm, lòng tin tích lâu ngày.`, `素質 bẩm sinh có; 習得 học mà có.`, `意欲 ý muốn làm; 啓発 mở mang nhận thức.`],
   x: [
     [`Ba cách nuôi`, `<b>育む</b> gốc là chim mẹ ấp con dưới cánh: nhẹ nhàng, có tình thương. <b>養う</b> là cho ăn để sống, rồi mở rộng thành rèn cho có sức. <b>培う</b> là vun đất quanh gốc cây: lâu, đều, từng chút. Nghĩ tới hình ảnh rồi mới chọn.`],
-    [`習得 và 修得`, `Cả hai đọc しゅうとく. 習得 là nắm được kỹ năng, ngôn ngữ. 修得 là hoàn thành môn học, lấy tín chỉ (単位を修得する). Bài đọc về đại học hay dùng chữ thứ hai.`],
+    [`習得 và 修得`, `Cả hai đọc しゅうとく. 習得 là nắm được kỹ năng, ngôn ngữ. 修得 là học và nắm được qua một khóa đào tạo, hay gặp trong 単位を修得する (lấy tín chỉ). Bài đọc về đại học hay dùng chữ thứ hai.`],
     [`啓発`, `自己啓発 là phát triển bản thân, 啓発活動 là hoạt động nâng cao nhận thức. Chủ thể mở mang hiểu biết cho người khác hoặc cho chính mình.`]
   ]
 });
@@ -16,7 +16,7 @@ M('n1-10-2', {
   ]
 });
 M('n1-10-3', {
-  s: [`Liệt kê điều kiện → đọc ghi chú → loại dần.`, `Sống ngoài thành phố nhưng làm trong thành phố: được học, đắt hơn 500 yên.`, `Lần đầu: giảm nửa giá cho một khóa.`, `必着 là phải tới nơi trước hạn.`],
+  s: [`Liệt kê điều kiện → đọc ghi chú → loại dần.`, `Sống ngoài thành phố nhưng làm trong thành phố: được học, đắt hơn 500 yên.`, `Lần đầu: giảm nửa giá cho một khóa.`, `必着 là phải tới nơi chậm nhất vào ngày ghi.`],
   v: [`<b>Đại học công dân thành phố Midoriyama: các khóa mùa xuân.</b>
 A. Đọc thư cổ: thứ Ba 13:30–15:00, 8 buổi, 4.000 yên. B. Nhập môn phân tích dữ liệu: thứ Tư 19:00–20:30, 6 buổi, 6.000 yên. C. Luật trong đời sống: thứ Năm 18:30–20:00, 5 buổi, 3.000 yên. D. Đọc truyện tranh cho trẻ: thứ Bảy 10:00–11:30, 4 buổi, 2.000 yên. E. Ngắm sao: thứ Bảy 19:00–20:30, 3 buổi, 4.500 yên.
 • Dành cho người sống, làm việc hoặc học trong thành phố. Người sống ngoài thành phố trả thêm 500 yên mỗi khóa.

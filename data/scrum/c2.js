@@ -24,7 +24,7 @@ L('scrum-09', {
 
 L('scrum-10', {
   t: 'Sprint Planning: vì sao, cái gì, thế nào',
-  g: ['Thuộc 3 chủ đề theo đúng thứ tự', 'Biết ai quyết định gì trong Sprint Planning'],
+  g: ['Thuộc 3 chủ đề theo thứ tự Scrum Guide nêu', 'Biết ai quyết định gì trong Sprint Planning'],
   k: [
     ['flow', ['Why<small>Vì sao Sprint này có giá trị? → Sprint Goal</small>', 'What<small>Làm được gì trong Sprint này? → hạng mục được chọn</small>', 'How<small>Làm thế nào? → kế hoạch</small>']],
     ['table', ['Việc', 'Ai'], [
@@ -39,10 +39,10 @@ L('scrum-10', {
       ['capacity', 'năng lực sắp tới', 'Số người, ngày nghỉ, thời gian thực có trong Sprint.']]]
   ],
   q: [
-    ['sev', 'Ba chủ đề của Sprint Planning theo đúng thứ tự là gì?', ['Vì sao có giá trị – Làm được gì – Làm thế nào', 'Làm được gì – Làm thế nào – Ai làm', 'Làm thế nào – Làm được gì – Vì sao có giá trị', 'Ai làm – Khi nào xong – Chi phí bao nhiêu'], 'Bản 2020 thêm chủ đề "Why" lên đầu. Scrum không phân công "ai làm" trong Sprint Planning.'],
+    ['sev', 'Scrum Guide 2020 nêu ba chủ đề của Sprint Planning theo thứ tự nào?', ['Vì sao có giá trị – Làm được gì – Làm thế nào', 'Làm được gì – Làm thế nào – Ai làm', 'Làm thế nào – Làm được gì – Vì sao có giá trị', 'Ai làm – Khi nào xong – Chi phí bao nhiêu'], 'Bản 2020 thêm chủ đề "Why" lên đầu. "Ai làm" không nằm trong ba chủ đề; Developers tự thống nhất với nhau.'],
     ['sev', 'Ai xác định Sprint Goal?', ['Cả Scrum Team cùng cộng tác', 'Một mình Product Owner', 'Một mình Developers', 'Scrum Master sau khi hỏi các bên'], 'Product Owner đề xuất hướng tăng giá trị, rồi "the whole Scrum Team then collaborates to define a Sprint Goal".'],
     ['sev', 'Sprint hai tuần thì Sprint Planning dài bao lâu?', ['Thường ngắn hơn mức 8 giờ', 'Bắt buộc đúng 4 giờ', 'Luôn là 8 giờ', 'Tối đa 15 phút'], 'Scrum Guide chỉ đặt mức tối đa 8 giờ cho Sprint một tháng và nói Sprint ngắn hơn thì "usually shorter", không quy định tỷ lệ.'],
-    ['sev', 'Khi Sprint Planning kết thúc, cần có gì? (Chọn 2)', ['Sprint Goal đã chốt', 'Hạng mục được chọn và kế hoạch đủ để bắt đầu', 'Bảng phân công từng người cho cả Sprint', 'Mọi tác vụ của Sprint đã được chia nhỏ hết', 'Chữ ký đồng ý của các bên liên quan'], 'Kế hoạch chỉ cần đủ để bắt đầu; Developers bổ sung chi tiết trong suốt Sprint.', { m: 2 }],
+    ['sev', 'Khi Sprint Planning kết thúc, cần có gì? (Chọn 2)', ['Sprint Goal đã chốt', 'Hạng mục được chọn và kế hoạch thực hiện chúng', 'Bảng phân công từng người cho cả Sprint', 'Mọi tác vụ của Sprint đã được chia nhỏ hết', 'Chữ ký đồng ý của các bên liên quan'], 'Kế hoạch cho các hạng mục đã chọn cần đủ rõ để kiểm tra tiến độ hằng ngày; Developers bổ sung chi tiết trong suốt Sprint.', { m: 2 }],
     ['sev', 'Điều gì giúp Developers tự tin hơn với dự báo của mình? (Chọn 3)', ['Hiệu suất trong các Sprint trước', 'Năng lực sắp tới của nhóm', 'Definition of Done', 'Mức thưởng nếu làm vượt', 'Hạn chót do ban giám đốc đặt'], 'Đây là ba yếu tố Scrum Guide nêu. Áp lực hay tiền thưởng không làm dự báo chính xác hơn.', { m: 3 }]
   ]
 });
@@ -52,7 +52,7 @@ L('scrum-11', {
   g: ['Nói đúng mục đích của Daily Scrum', 'Nhận ra các kiểu Daily Scrum bị biến dạng'],
   k: [
     ['p', 'Mục đích: <b>kiểm tra tiến độ tới Sprint Goal</b> và <b>điều chỉnh Sprint Backlog</b>. Kết quả là một kế hoạch hành động cho ngày làm việc tiếp theo.'],
-    ['ul', ['15 phút, mọi ngày làm việc, <b>cùng giờ, cùng chỗ</b> cho đỡ phức tạp.', 'Dành cho Developers. Product Owner, Scrum Master chỉ tham gia với tư cách Developer nếu đang trực tiếp làm hạng mục.', 'Developers tự chọn hình thức. Ba câu hỏi quen thuộc <b>không còn</b> trong bản 2020.', 'Không phải dịp duy nhất để đổi kế hoạch. Cần thì gặp nhau bất cứ lúc nào trong ngày.']],
+    ['ul', ['15 phút, mọi ngày làm việc, <b>cùng giờ, cùng chỗ</b> cho đỡ phức tạp.', 'Dành cho Developers. Product Owner, Scrum Master chỉ tham gia với tư cách Developer nếu đang trực tiếp làm hạng mục.', 'Developers tự chọn hình thức. Ba câu hỏi quen thuộc chỉ là ví dụ ở bản 2017 và <b>không còn</b> trong bản 2020.', 'Không phải dịp duy nhất để đổi kế hoạch. Cần thì gặp nhau bất cứ lúc nào trong ngày.']],
     ['cmp', ['Đúng tinh thần', ['Nói với nhau về Sprint Goal', 'Đổi kế hoạch ngay khi thấy lệch', 'Nêu trở ngại']], ['Bị biến dạng', ['Lần lượt báo cáo cho Scrum Master', 'Giải kỹ thuật chi tiết suốt 45 phút', 'Quản lý đến chấm công']]],
     ['terms', [
       ['Daily Scrum', 'sự kiện 15 phút mỗi ngày', 'Của Developers, để soi tiến độ tới Sprint Goal.'],
@@ -93,7 +93,7 @@ L('scrum-13', {
   g: ['Phân biệt Retrospective với Review', 'Biết cải tiến được xử lý ra sao sau buổi này'],
   k: [
     ['p', 'Mục đích: <b>lên kế hoạch tăng chất lượng và hiệu quả</b>. Đây là sự kiện <b>khép lại</b> Sprint, timebox tối đa <b>3 giờ</b> cho Sprint một tháng.'],
-    ['cmp', ['Sprint Review', ['Soi <b>sản phẩm</b>', 'Có các bên liên quan', 'Đầu ra: Product Backlog điều chỉnh']], ['Sprint Retrospective', ['Soi <b>cách làm việc</b>', 'Chỉ Scrum Team', 'Đầu ra: cải tiến sẽ làm sớm nhất']]],
+    ['cmp', ['Sprint Review', ['Soi <b>sản phẩm</b>', 'Có các bên liên quan', 'Đầu ra: hướng đi tiếp, Product Backlog có thể được điều chỉnh']], ['Sprint Retrospective', ['Soi <b>cách làm việc</b>', 'Dành cho cả Scrum Team', 'Đầu ra: cải tiến sẽ làm sớm nhất']]],
     ['ul', ['Soi: con người, tương tác, quy trình, công cụ và <b>Definition of Done</b>.', 'Bàn điều gì tốt, vấn đề nào gặp phải, đã giải quyết ra sao.', 'Cải tiến tác động lớn nhất làm <b>sớm nhất có thể</b>, có thể đưa vào Sprint Backlog kế tiếp.']],
     ['terms', [
       ['Sprint Retrospective', 'buổi nhìn lại cách làm việc', 'Sự kiện cuối cùng của Sprint.'],

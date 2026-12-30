@@ -2,7 +2,7 @@
 M('n1-08-1', {
   s: [`発症 phát bệnh, 慢性 mãn tính, 免疫 miễn dịch, 副作用 tác dụng phụ.`, `処置: xử trí vết thương, tình huống. 処理: xử lý việc, dữ liệu, rác.`, `衰える là yếu <b>dần</b>, 弱い là yếu sẵn.`],
   x: [
-    [`処置, 処理, 治療`, `Bị đứt tay, sát trùng ngay là <b>処置</b> (応急処置). Chữa bệnh trong thời gian dài là <b>治療</b>. Giải quyết giấy tờ, rác, dữ liệu là <b>処理</b>. Thấy 応急 đi trước thì gần như chắc là 処置.`],
+    [`処置, 処理, 治療`, `Bị đứt tay, sát trùng ngay là <b>処置</b> (応急処置). Điều trị để người bệnh hồi phục là <b>治療</b>. Giải quyết giấy tờ, rác, dữ liệu là <b>処理</b>. Thấy 応急 đi trước thì gần như chắc là 処置.`],
     [`衰える là động từ chỉ thay đổi`, `体力が衰える: thể lực trước đây tốt, nay giảm. Vì là quá trình nên hay đi với 年とともに, 次第に. Trái nghĩa trong văn viết là 勢いを増す.`],
     [`克服 dùng cho gì?`, `Cho thứ mình phải vượt qua bằng nỗ lực: 病気を克服する, 弱点を克服する. Đánh bại đối thủ trong trận đấu thì dùng 勝つ, 破る.`]
   ]
@@ -11,14 +11,14 @@ M('n1-08-2', {
   s: [`に足る: đáng, đủ để (信頼, 尊敬).`, `に堪えない: tệ tới mức không chịu nổi khi nghe, xem; với 感謝 là vô cùng.`, `にかたくない: dễ hình dung (想像, 察する).`, `にはあたらない: không đáng phải (驚く, 責める).`],
   x: [
     [`Học theo bạn đồng hành`, `Bốn mẫu này mỗi mẫu chỉ đi với vài động từ. Thấy 想像 thì nối ngay にかたくない, thấy 信頼 thì に足る. Hiểu nghĩa cũng tốt, nhưng thuộc cặp thì làm nhanh gấp đôi.`],
-    [`Hai mặt của に堪えない`, `聞くに<b>堪えない</b>悪口: lời nói xấu nghe không nổi, chê. 感謝に<b>堪えない</b>: biết ơn tới mức không giữ nổi trong lòng, rất trang trọng. Trước là động từ giác quan thì chê, trước là danh từ cảm xúc thì nhấn mạnh.`],
+    [`Hai mặt của に堪えない`, `聞くに<b>堪えない</b>悪口: lời nói xấu nghe không nổi, chê. 感謝に<b>堪えない</b>: biết ơn tới mức không giữ nổi trong lòng, rất trang trọng. Trước là 見る, 聞く, 読む thì nói điều quá tệ hoặc quá đau lòng; trước là danh từ cảm xúc thì nhấn mạnh.`],
     [`あたらない: không trúng tới mức đó`, `驚くにはあたらない: chuyện này chưa tới mức phải ngạc nhiên. Thường kèm lý do phía trước: “anh ấy đã tập mười năm, nên…”. Tìm lý do đó để chắc đáp án.`]
   ]
 });
 M('n1-08-3', {
-  s: [`妙なこと: lo mất kỷ lục hơn lo cơ thể đang mệt.`, `Con số cho biết “bao nhiêu”, không cho biết “thế nào”.`, `Tác giả không bỏ hẳn, chỉ xem mỗi tuần một lần.`],
+  s: [`妙なこと: lo chuỗi ngày ghi bị đứt hơn lo cơ thể đang mệt.`, `Con số cho biết “bao nhiêu”, không cho biết “thế nào”.`, `Tác giả không bỏ hẳn, chỉ xem mỗi tuần một lần.`],
   v: [`Tôi bắt đầu ghi số bước mỗi ngày vì sức khỏe, tới nay đã nửa năm. Ngày nào vượt mười nghìn bước, pháo hoa bắn lên trên màn hình. Lúc đầu tôi vui lắm, có hôm chín giờ tối còn đi ba vòng quanh nhà.
-Thế nhưng tháng trước, khi sốt nằm liệt ba ngày, một chuyện lạ xảy ra. So với việc cơ thể khó chịu, tôi lại bận tâm hơn tới việc kỷ lục đang nối dài sẽ bị đứt. Tôi ngồi dậy định đi lại trong phòng thì bị gia đình mắng thật sự. Vừa quay về giường, tôi vừa nhận ra mình không còn biết mình đi bộ để làm gì nữa.
+Thế nhưng tháng trước, khi sốt nằm liệt ba ngày, một chuyện lạ xảy ra. So với việc cơ thể khó chịu, tôi lại bận tâm hơn tới việc chuỗi ngày ghi đang nối dài sẽ bị đứt. Tôi ngồi dậy định đi lại trong phòng thì bị gia đình mắng thật sự. Vừa quay về giường, tôi vừa nhận ra mình không còn biết mình đi bộ để làm gì nữa.
 Con số thì tiện. So được với mình hôm qua, lại kìm được tính lười. Nhưng điều con số cho biết là “bao nhiêu” chứ không phải “thế nào”. Gió chiều dễ chịu, lòng bàn chân nặng trĩu, những điều đó không được ghi ở đấy. Tiếng nói của cơ thể hình như nghe được ở bên ngoài con số.
 Bây giờ tôi vẫn đếm bước. Chỉ có điều, mỗi tuần tôi chỉ xem một lần.`],
   x: [
@@ -52,7 +52,7 @@ Nghĩ về mặt vệ sinh, tôi từng cho rằng （2） vứt đi. Nhưng t�
   ]
 });
 M('n1-08-6', {
-  s: [`Khám sức khỏe: tự chọn trong 12 bệnh viện và tự đặt lịch.`, `Trong giờ làm, dưới nửa ngày thì không cần xin nghỉ.`, `なお báo trường hợp ngoại lệ: người đã khám riêng.`],
+  s: [`Khám sức khỏe: tự chọn trong 12 bệnh viện và tự đặt lịch.`, `Trong giờ làm, không quá nửa ngày (kể cả đi lại) thì không cần xin nghỉ.`, `なお báo trường hợp ngoại lệ: người đã khám riêng.`],
   v: [`<b>Email của công ty.</b> Kính gửi toàn thể nhân viên. Đợt khám sức khỏe năm nay tổ chức vào tháng Mười. Mọi người khám trong giờ làm việc, và nếu kể cả đi lại không quá nửa ngày thì không cần xin nghỉ.
 Tới năm ngoái, chúng ta khám đồng loạt tại bệnh viện chỉ định. Từ năm nay, mỗi người tự chọn một trong mười hai bệnh viện liên kết và đặt lịch trực tiếp. Đặt xong, xin báo ngày giờ cho phòng tổng vụ.
 Ngoài ra, ai đã tự khám tổng quát riêng thì nộp bản sao kết quả là có thể thay cho đợt khám của công ty.`],

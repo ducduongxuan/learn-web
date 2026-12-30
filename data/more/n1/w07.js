@@ -39,7 +39,7 @@ M('n1-07-5', {
   x: [
     [`Hai mẫu có まで`, `まで là “tới mức”. <b>説明するまでもない</b>: chưa tới mức phải giải thích. <b>歩いて帰るまでのことだ</b>: cùng lắm là tới mức đi bộ về, có gì ghê gớm. Mẫu sau hay đứng sau một điều kiện xấu: 〜なら, 〜たら.`],
     [`Vた + までのことだ`, `「聞かれたから答えたまでのことだ」: được hỏi thì trả lời, thế thôi, không có ý gì khác. Thì quá khứ biến nghĩa quyết tâm thành thanh minh.`],
-    [`損なう và 壊す`, `Vật vỡ thì 壊す. Thứ không cầm nắm được bị tổn hại thì 損なう: 健康を損なう, 信用を損なう, 景観を損なう.`]
+    [`損なう và 壊す`, `壊す là làm hỏng, phá vỡ. 損なう là làm tổn hại giá trị hoặc trạng thái tốt sẵn có, hay đi với thứ không cầm nắm được: 健康を損なう, 信用を損なう, 景観を損なう.`]
   ]
 });
 M('n1-07-6', {

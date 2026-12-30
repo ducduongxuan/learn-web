@@ -22,12 +22,13 @@ L('toeic-37', {
     ['p5link', 'Both parties agreed ______ the terms of the contract.', ['to', 'at', 'for', 'by'], '“Agree to + điều khoản, đề nghị”.'],
     ['p5vocab', 'Thanks to strong demand, the company’s ______ rose by 12 percent last quarter.', ['revenue', 'receipt', 'resident', 'review'], '“Revenue”: doanh thu.'],
     ['p5verb', 'The contract may be ______ by either party with 60 days’ notice.', ['terminated', 'terminating', 'termination', 'terminates'], '“May be ___ by”: bị động.'],
-    { h: 'Letter', p: `Dear Ms. Quinn,
+    { h: 'Letter', p: `June 25
+Dear Ms. Quinn,
 Your business credit card ending in 2208 will expire on July 31. A new card <b>(1) ______</b> to you by mail in the second week of July. Your card number will stay the same, <b>(2) ______</b> the security code on the back will change. <b>(3) ______</b> When the new card arrives, please activate it by phone or through our app. For your <b>(4) ______</b>, cut the old card into pieces before throwing it away.`,
       q: [
         ['p6', '(1)', ['will be sent', 'was sent', 'will send', 'sending'], 'Thẻ được gửi, ở tương lai.'],
         ['p6', '(2)', ['but', 'because', 'so', 'unless'], 'Đối lập: số thẻ giữ nguyên, mã bảo mật đổi.'],
-        ['p6', '(3)', ['Remember to update any automatic payments.', 'We are sorry that your loan was refused.', 'You may now close your account.', 'The branch is open only in July.'], 'Mã thay đổi nên cần cập nhật các khoản trả tự động.'],
+        ['p6', '(3)', ['Remember to update any automatic payments.', 'We are sorry that your loan was refused.', 'You may now close your account.', 'The branch is open only in July.'], 'Thẻ mới có thông tin khác nên cần cập nhật các khoản trả tự động.'],
         ['p6', '(4)', ['protection', 'protect', 'protective', 'protected'], 'Sau “your” cần danh từ.']
       ] }
   ]
@@ -148,7 +149,7 @@ L('toeic-41', {
     ['p5form', 'Passengers may bring only one piece of hand ______ on board.', ['luggage', 'luggages', 'suitcases', 'packages'], '“Luggage” không đếm được nên không có -s; dùng “a piece of”.'],
     ['p5form', 'The hotel is ______ located near the convention center.', ['conveniently', 'convenient', 'convenience', 'conveniences'], '“is ___ located”: trạng từ.'],
     ['p5link', 'Please confirm your flight at least 24 hours ______ departure.', ['before', 'until', 'by', 'while'], '“24 hours before departure”.'],
-    ['p5verb', 'By the time we reached the airport, the flight ______.', ['had already left', 'has already left', 'already leaves', 'will already leave'], '“By the time + quá khứ” đi với quá khứ hoàn thành.'],
+    ['p5verb', 'By the time we reached the airport, the flight ______.', ['had already left', 'has already left', 'already leaves', 'will already leave'], 'Máy bay đi trước khi chúng tôi tới: “By the time + quá khứ”, vế kia dùng quá khứ hoàn thành.'],
     { h: 'Email', p: `Dear Mr. Farrow,
 Thank you for choosing the Seaview Hotel. This message <b>(1) ______</b> your reservation for two nights, from May 14 to May 16. Check-in begins at 3:00 P.M. If you arrive earlier, you are welcome <b>(2) ______</b> your bags at the front desk. <b>(3) ______</b> A free shuttle runs between the airport and the hotel every thirty minutes. Should your plans change, please let us know by May 12 to avoid a cancellation <b>(4) ______</b>.`,
       q: [
@@ -163,7 +164,7 @@ Thank you for choosing the Seaview Hotel. This message <b>(1) ______</b> your re
 L('toeic-42', {
   t: 'Đi công tác: Part 2 và Part 3',
   g: ['Nghe hội thoại khách sạn, sân bay', 'Ghép giờ nói với bảng chuyến bay'],
-  k: [['tip', 'Bảng chuyến bay: gạch ngay các chuyến <b>sai điểm đến</b> và <b>đã khởi hành</b>. Thường chỉ còn một hoặc hai dòng.'],
+  k: [['tip', 'Bảng chuyến bay: loại ngay trong đầu các chuyến <b>sai điểm đến</b> và <b>đã khởi hành</b>. Thường chỉ còn một hoặc hai dòng.'],
     ['terms', [
       ['under the name', 'đứng tên', 'a reservation under the name Becker'],
       ['pick up', 'đón; lấy', 'pick up the clients'],
@@ -288,13 +289,13 @@ Four packing machines will be installed in Hall 2 this weekend. They are faster 
 
 L('toeic-46', {
   t: 'Sản xuất: Part 2 và Part 3',
-  g: ['Hiểu hội thoại về sự cố máy', 'Bắt được lý do sau because, so'],
+  g: ['Hiểu hội thoại về sự cố máy', 'Bắt được nguyên nhân sau because và kết quả sau so'],
   k: [['tip', 'Câu hỏi “What does the woman say about X?” chỉ cần <b>một chi tiết về X</b>. Nghe tên X là tập trung vào câu ngay sau đó.'],
     ['terms', [
       ['conveyor belt', 'băng chuyền', 'The conveyor belt stopped.'],
       ['overheat', 'quá nóng', 'The motor is overheating.'],
       ['cart', 'xe đẩy', 'Let me get a cart.'],
-      ['on the market', 'đã bán ra thị trường', 'It isn’t on the market yet.']]]],
+      ['on the market', 'đang được bán, có mặt trên thị trường', 'It isn’t on the market yet.']]]],
   q: [
     ['p2', 'What’s wrong with the conveyor belt?', ['A part needs to be replaced.', 'It’s a leather belt.', 'To the second floor.'], '“What’s wrong with” hỏi hỏng gì.'],
     ['p2', 'Has the safety inspector arrived?', ['She’s parking her car.', 'Safety comes first.', 'Yes, five inspections.'], 'Gián tiếp: vừa tới.'],
@@ -320,7 +321,7 @@ M: Let me introduce you to Teresa. She’s been here since we opened.`,
       q: [
         ['p3', 'Who most likely is the woman?', ['A journalist', 'A customer', 'An engineer', 'A cleaner'], '“A great detail for my article”.'],
         ['p3', 'Why are photos not allowed in the next room?', ['It contains new equipment.', 'It is too dark for photos.', 'It is being cleaned.', 'It belongs to another company.'], '“Equipment there that isn’t on the market yet”.'],
-        ['p3', 'What does the man say about Teresa?', ['She has worked there a long time.', 'She writes for a magazine.', 'She is testing some baby food.', 'She owns the factory.'], '“She’s been here since we opened.”']
+        ['p3', 'What does the man say about Teresa?', ['She has worked there since it opened.', 'She writes for a magazine.', 'She is testing some baby food.', 'She owns the factory.'], '“She’s been here since we opened.”']
       ] }
   ]
 });
@@ -354,13 +355,13 @@ L('toeic-47', {
 
 L('toeic-48', {
   t: 'Sản xuất: Part 7 bài báo và kiểm tra tuần', mode: 'test', lim: 20, pick: 5,
-  g: ['Đọc bài báo 200 từ trong 3 phút', 'Đạt từ 75%'],
+  g: ['Đọc bài báo khoảng 150 từ trong 3 phút', 'Đạt từ 75%'],
   k: [['tip', 'Bài báo: đọc tiêu đề, câu đầu mỗi đoạn. Câu chèn thì xem từ nối: <b>however</b> cần một ý trái ngược đứng ngay trước.']],
   q: [
     { h: 'Article', p: `<b>Local Factory Turns Waste into Heat</b>
 DUNMORE (April 9) — For years, the Hollis Paper factory released hot air into the sky above the town. Starting this winter, that heat will warm 600 homes. — [1] —
 The project began two years ago, when an engineer named Ruth Adair noticed that the factory threw away enough energy every day to heat a small neighborhood. — [2] — She worked with the town council to design a system of pipes that carries hot water from the factory to nearby houses.
-The pipes cost $3 million, and the town paid for half of them. — [3] — Residents who join will pay about 20 percent less for heating than they do now.
+The pipes cost $3 million, and the town paid half of the total cost. — [3] — Residents who join will pay about 20 percent less for heating than they do now.
 Not everyone was happy at first. “People worried about noise and dug-up streets,” says council member Joel Finch. — [4] — The last pipe will be laid in September, and Hollis is already talking with two other towns.`,
       q: [
         ['p7', 'What is the article mainly about?', ['A new way to use wasted heat', 'A factory that is closing down', 'A plan to build 600 houses', 'A rise in the price of paper'], 'Tiêu đề và đoạn đầu.'],

@@ -10,22 +10,22 @@ M('pmp-16', {
 M('pmp-17', {
   s: [`Tuân thủ là bắt buộc, không đánh đổi với tiến độ hay chi phí.`, `Trình tự: xác định → phân loại → tìm mối đe dọa → chọn cách đáp ứng → đo.`, `Agile: đưa yêu cầu tuân thủ vào backlog và Definition of Done.`],
   x: [
-    [`Vì sao đưa vào Definition of Done?`, `Nếu để kiểm tra bảo mật ở cuối, phát hiện vấn đề nghĩa là sửa lại hàng tháng công việc. Đưa vào DoD thì mỗi phần nhỏ đều đạt chuẩn ngay khi xong, và cuối dự án không có bất ngờ.`],
+    [`Vì sao đưa vào Definition of Done?`, `Nếu để kiểm tra bảo mật ở cuối, phát hiện vấn đề nghĩa là sửa lại hàng tháng công việc. Đưa vào DoD thì mỗi phần nhỏ được kiểm tra ngay khi xong, nên sai lệch lộ ra sớm và cuối dự án ít bất ngờ hơn.`],
     [`Có quy định mới giữa chừng thì làm gì trước?`, `Đánh giá xem nó ảnh hưởng phần nào, cùng chuyên gia pháp lý hoặc tuân thủ. Sau đó mới đề xuất thay đổi theo đúng cơ chế: qua kiểm soát thay đổi nếu predictive, vào backlog nếu agile. “Dừng dự án ngay” và “làm tiếp vì đã duyệt từ trước” đều cực đoan.`],
-    [`Audit khác với kiểm tra sản phẩm`, `Audit hỏi: “Có làm đúng quy trình không?”. Kiểm tra sản phẩm hỏi: “Món này có đạt không?”. Sản phẩm đạt mà quy trình sai vẫn là không tuân thủ.`]
+    [`Audit khác với kiểm tra sản phẩm`, `Audit quy trình hỏi: “Có làm đúng quy trình không?”. Kiểm tra sản phẩm hỏi: “Món này có đạt không?”. Sản phẩm đạt mà quy trình sai vẫn là không tuân thủ.`]
   ]
 });
 M('pmp-18', {
-  s: [`Trình tự: ghi nhận → đánh giá tác động → CCB → cập nhật → thông báo, thực hiện.`, `Đánh giá <b>luôn trước</b> khi trình CCB.`, `Corrective đưa về đúng kế hoạch, preventive tránh lệch sau này, defect repair sửa sản phẩm.`, `Bị từ chối vẫn phải ghi vào change log.`],
+  s: [`Trình tự: ghi nhận → đánh giá tác động → người có thẩm quyền quyết (thường là CCB) → cập nhật → thông báo, thực hiện.`, `Đánh giá tác động <b>trước</b>, trình duyệt sau.`, `Corrective đưa về đúng kế hoạch, preventive tránh lệch sau này, defect repair sửa sản phẩm.`, `Bị từ chối vẫn phải ghi vào change log.`],
   x: [
     [`Vì sao không trình ngay lên CCB?`, `Hội đồng sẽ hỏi: tốn thêm bao nhiêu, trễ bao lâu, rủi ro gì? Không có câu trả lời thì họ không quyết được. Đánh giá tác động là chuẩn bị sẵn câu trả lời.`],
-    [`Khách hàng quan trọng gọi thẳng xin đổi`, `Dù là khách quan trọng hay thay đổi “nhỏ thôi”, bạn vẫn ghi lại và đánh giá. Đồng ý ngay gây phình phạm vi. Từ chối ngay cũng sai, vì bạn không có quyền từ chối thay cho CCB và ý tưởng có thể có giá trị.`],
+    [`Khách hàng quan trọng gọi thẳng xin đổi`, `Dù là khách quan trọng hay thay đổi “nhỏ thôi”, bạn vẫn ghi lại và đánh giá. Đồng ý ngay gây phình phạm vi. Từ chối ngay cũng sai, vì chưa biết tác động và ý tưởng có thể có giá trị. Ai được quyết thì xem kế hoạch quản lý thay đổi.`],
     [`Ba loại hành động`, `Xe đang chạy chậm so với lịch, bạn tăng tốc: <b>corrective</b>. Xe vẫn đúng giờ nhưng bạn thay lốp mòn: <b>preventive</b>. Đèn hỏng, bạn thay bóng: <b>defect repair</b>. Hỏi “đã lệch chưa?” để tách hai loại đầu.`],
-    [`Sau khi được duyệt`, `Đừng quên cập nhật baseline và kế hoạch trước khi làm. Nếu không, tháng sau bạn sẽ so kết quả mới với kế hoạch cũ và báo động nhầm.`]
+    [`Sau khi được duyệt`, `Đừng quên cập nhật những phần kế hoạch và baseline bị ảnh hưởng trước khi làm. Nếu không, tháng sau bạn sẽ so kết quả mới với kế hoạch cũ và báo động nhầm.`]
   ]
 });
 M('pmp-19', {
-  s: [`Agile: yêu cầu mới vào backlog, product owner sắp thứ tự.`, `Predictive: yêu cầu chính thức, CCB quyết.`, `Hybrid: phần nào theo cơ chế của phần đó.`, `Agile cố định thời gian, chi phí; <b>phạm vi</b> linh hoạt.`],
+  s: [`Agile: yêu cầu mới vào backlog, product owner sắp thứ tự.`, `Predictive: yêu cầu chính thức, CCB quyết.`, `Hybrid: phần nào theo cơ chế của phần đó.`, `Agile thường cố định độ dài vòng lặp hoặc ngân sách, còn <b>phạm vi</b> linh hoạt.`],
   x: [
     [`Tam giác lộn ngược`, `Làm nhà: phạm vi đã chốt, nếu khó hơn dự kiến thì thêm tiền, thêm ngày. Làm báo ra hằng ngày: giờ in và số trang đã chốt, bài nào chưa kịp thì để mai. Agile giống tòa soạn báo. Vì vậy khi trễ trong agile, đáp án là bớt hạng mục ít giá trị, không phải kéo dài vòng lặp.`],
     [`Yêu cầu gấp giữa vòng lặp`, `Mặc định: vào backlog, xét cho vòng lặp sau. Nếu thật sự khẩn, product owner và nhóm cùng bàn đổi lấy một việc có kích cỡ tương đương, miễn không phá mục tiêu. Quản lý dự án tự chèn thêm là sai.`],
@@ -44,7 +44,7 @@ M('pmp-21', {
   s: [`Câu rủi ro đủ ba phần: nguyên nhân, sự kiện, tác động.`, `Rủi ro có thể tốt (opportunity) hoặc xấu (threat).`, `Định tính trước để xếp ưu tiên, định lượng sau cho rủi ro lớn.`, `Rủi ro thấp để ở watch list, không xóa.`],
   x: [
     [`Vì sao cần đủ ba phần?`, `“Rủi ro: thời tiết” không giúp được gì. “Vì thi công vào mùa mưa, có thể ngập hố móng, dẫn tới chậm 10 ngày” cho ta ba chỗ để can thiệp: đổi mùa thi công, làm hệ thống thoát nước, hoặc chừa sẵn 10 ngày.`],
-    [`Định tính và định lượng`, `Định tính là chấm nhanh thấp, vừa, cao cho tất cả. Định lượng là tính bằng tiền hoặc ngày cho vài rủi ro lớn nhất, vì tính toán tốn công và cần số liệu. Dự án nhỏ có thể chỉ cần định tính.`],
+    [`Định tính và định lượng`, `Định tính là chấm nhanh thấp, vừa, cao cho tất cả. Định lượng là dùng số liệu để tính mức ảnh hưởng của các rủi ro tới chi phí và tiến độ chung, ví dụ khả năng xong đúng hạn là mấy phần trăm. Việc này tốn công nên thường tập trung vào rủi ro lớn. Dự án nhỏ có thể chỉ cần định tính.`],
     [`Vừa phát hiện một rủi ro mới, làm gì trước?`, `Ghi vào risk register, rồi phân tích, rồi mới chọn cách ứng phó. Đáp án nhảy thẳng tới “giảm thiểu rủi ro” hoặc “xin thêm dự phòng” là đi trước hai bước.`]
   ]
 });

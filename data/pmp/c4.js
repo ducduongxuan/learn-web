@@ -19,7 +19,7 @@ L('pmp-28', {
     ['pr1', 'Kế hoạch mua sắm cho biết thiết bị về tháng 8, còn tiến độ ghi lắp đặt tháng 7. Lỗi này cho thấy bước nào chưa làm tốt?', ['Rà soát sự khớp nhau giữa các kế hoạch thành phần', 'Phân tích định lượng rủi ro của các gói thiết bị', 'Lấy chữ ký nghiệm thu của khách hàng', 'Lập ma trận trách nhiệm cho nhóm lắp đặt'], 'Kế hoạch tích hợp phải được đánh giá về phụ thuộc và khoảng trống trước khi chốt.'],
     ['pr1', 'Dự án 18 tháng, chỉ ba tháng đầu là rõ. Cách lập kế hoạch nào hợp lý?', ['Chi tiết ba tháng đầu, phần sau để thô và làm rõ dần', 'Chi tiết toàn bộ 18 tháng ngay để có baseline chắc', 'Chỉ lập kế hoạch từng tuần, không nhìn xa hơn', 'Chờ đến khi cả 18 tháng đều rõ rồi mới bắt đầu'], 'Đây là rolling wave planning.'],
     ['pr1', 'Giữa dự án, bạn thấy một giả định quan trọng không còn đúng. Nên làm gì đầu tiên?', ['Cập nhật assumption log và đánh giá tác động', 'Giữ nguyên kế hoạch vì đã được phê duyệt', 'Sửa baseline ngay cho khớp với thực tế', 'Xóa giả định đó khỏi tài liệu của dự án'], 'Biết tác động rồi mới quyết có cần yêu cầu thay đổi hay không. Baseline không được tự ý sửa.'],
-    ['pr1', 'Cập nhật nào KHÔNG cần qua ban kiểm soát thay đổi?', ['Thêm một rủi ro mới vào risk register', 'Dời ngày kết thúc trong schedule baseline', 'Thêm một sản phẩm bàn giao vào WBS', 'Tăng cost baseline thêm 5%'], 'Tài liệu dự án được cập nhật liên tục. Baseline thì phải qua kiểm soát thay đổi.']
+    ['pr1', 'Cập nhật nào thường KHÔNG cần qua kiểm soát thay đổi chính thức?', ['Thêm một rủi ro mới vào risk register', 'Dời ngày kết thúc trong schedule baseline', 'Thêm một sản phẩm bàn giao vào WBS', 'Tăng cost baseline thêm 5%'], 'Tài liệu dự án được cập nhật liên tục. Baseline thì phải qua kiểm soát thay đổi.']
   ]
 });
 
@@ -51,7 +51,7 @@ L('pmp-30', {
     ['table', ['', 'Control quality', 'Validate scope', 'Control scope'], [
       ['Ai làm', 'Nhóm', 'Khách hàng, nhà tài trợ', 'Quản lý dự án, nhóm'], ['Hỏi gì', 'Làm có đúng không?', 'Có nhận không?', 'Có lệch phạm vi không?'], ['Kết quả', 'Sản phẩm đã kiểm tra', 'Sản phẩm được nghiệm thu', 'Yêu cầu thay đổi nếu lệch']]],
     ['p', 'Trình tự: <b>kiểm tra chất lượng trước, nghiệm thu sau</b>.'],
-    ['cmp', ['Predictive', ['Phạm vi trong WBS', 'Thay đổi qua CCB', 'Nghiệm thu ở mốc']], ['Agile', ['Phạm vi trong product backlog', 'Epic → feature → user story', 'Nghiệm thu ở review mỗi vòng lặp']]],
+    ['cmp', ['Predictive', ['Phạm vi trong WBS', 'Thay đổi qua CCB', 'Nghiệm thu ở mốc']], ['Agile', ['Phạm vi trong product backlog', 'Epic → feature → user story', 'Xem kết quả, nhận phản hồi mỗi vòng lặp']]],
     ['ul', ['User story: "Là <b>[ai]</b>, tôi muốn <b>[gì]</b> để <b>[lợi ích]</b>".', 'INVEST: độc lập, thương lượng được, có giá trị, ước lượng được, nhỏ, kiểm thử được.']],
     ['terms', [
       ['validate scope', 'nghiệm thu phạm vi', 'Khách hàng chính thức chấp nhận sản phẩm.'],
@@ -72,8 +72,8 @@ L('pmp-31', {
   g: ['So sánh dự án bằng NPV, IRR, BCR, thời gian hoàn vốn', 'Biết ai theo dõi lợi ích sau khi đóng dự án'],
   k: [
     ['table', ['Chỉ số', 'Nghĩa', 'Chọn cái nào'], [
-      ['NPV', 'Giá trị hiện tại ròng', 'Lớn hơn, và phải trên 0'], ['IRR', 'Tỷ suất hoàn vốn nội bộ', 'Cao hơn'], ['BCR', 'Lợi ích ÷ chi phí', 'Lớn hơn, và phải trên 1'], ['Payback period', 'Thời gian hoàn vốn', 'Ngắn hơn']]],
-    ['ul', ['<b>NPV đã tính cả yếu tố thời gian</b>, nên không cần xét thêm số năm khi so NPV.', '<b>Opportunity cost</b>: giá trị của phương án tốt nhất bị bỏ qua.', '<b>Sunk cost</b>: tiền đã chi, không đưa vào quyết định tiếp tục hay dừng.']],
+      ['NPV', 'Giá trị hiện tại ròng', 'Lớn hơn, và phải trên 0'], ['IRR', 'Tỷ suất hoàn vốn nội bộ', 'Cao hơn, và phải trên mức yêu cầu'], ['BCR', 'Lợi ích ÷ chi phí', 'Lớn hơn, và phải trên 1'], ['Payback period', 'Thời gian hoàn vốn', 'Ngắn hơn']]],
+    ['ul', ['<b>NPV đã quy tiền về hiện tại</b>, nên đề bảo “chỉ dựa vào NPV” thì chọn số lớn hơn, không xét thêm số năm.', '<b>Opportunity cost</b>: giá trị của phương án tốt nhất bị bỏ qua.', '<b>Sunk cost</b>: tiền đã chi, không đưa vào quyết định tiếp tục hay dừng.']],
     ['p', '<b>Benefits management plan</b> ghi lợi ích nào, đo ra sao, khi nào có, ai chịu trách nhiệm. Nhiều lợi ích chỉ xuất hiện <b>sau khi</b> dự án đóng, nên cần có người theo dõi tiếp.'],
     ['terms', [
       ['NPV', 'giá trị hiện tại ròng', 'Tổng giá trị hiện tại của tiền thu về trừ giá trị hiện tại của chi phí.'],
@@ -107,7 +107,7 @@ L('pmp-32', {
     ['pr3', 'Theo WSJF, hạng mục nào làm trước? A: chi phí trì hoãn 20, quy mô 5. B: 15, quy mô 3. C: 24, quy mô 8.', ['B', 'A', 'C', 'A và C ngang nhau'], 'A = 4, B = 5, C = 3. Số lớn nhất làm trước.'],
     ['pr3', 'Mục đích chính của MVP là gì?', ['Kiểm chứng giả định với người dùng thật càng sớm càng tốt','Giao toàn bộ tính năng với chi phí thấp nhất', 'Có bản nháp để trình bày với nhà tài trợ', 'Giảm bớt bước kiểm thử để ra mắt nhanh'], 'MVP nhỏ nhưng dùng được, nhằm học hỏi. Không phải bản cắt bớt chất lượng.'],
     ['pr3', 'Dự án một năm có thể giao từng phần. Lợi ích của việc giao phần đầu sau ba tháng là gì? (Chọn 2)', ['Thu được giá trị sớm hơn', 'Có phản hồi thật để chỉnh phần sau', 'Không cần kiểm thử các phần sau', 'Không còn rủi ro nào', 'Tổng chi phí chắc chắn giảm một nửa'], 'Giao tăng dần giúp có giá trị và phản hồi sớm, nhưng không xóa hết rủi ro.', { m: 2 }],
-    ['pr3', 'Theo Kano, khách sạn không có nước nóng thuộc loại nào?', ['Thiếu yếu tố cơ bản, gây bất mãn mạnh', 'Thiếu yếu tố gây thích thú, khách ít để ý', 'Yếu tố hiệu năng, càng nhiều càng tốt', 'Yếu tố trung tính, có hay không đều được'], 'Yếu tố cơ bản có thì khách coi là đương nhiên, thiếu thì rất khó chịu.'],
+    ['pr3', 'Khách coi nước nóng là chuyện đương nhiên phải có. Theo Kano, khách sạn không có nước nóng thuộc loại nào?', ['Thiếu yếu tố cơ bản, gây bất mãn mạnh', 'Thiếu yếu tố gây thích thú, khách ít để ý', 'Yếu tố hiệu năng, càng nhiều càng tốt', 'Yếu tố trung tính, có hay không đều được'], 'Yếu tố cơ bản có thì khách coi là đương nhiên, thiếu thì rất khó chịu.'],
     ['pr3', 'Product owner và nhóm bất đồng về thứ tự các tính năng. Căn cứ nào tốt nhất để quyết?', ['Giá trị mang lại và phản hồi của các bên liên quan', 'Tính năng nào nhóm phát triển thấy thú vị hơn', 'Tính năng nào được đề xuất sớm hơn các mục khác', 'Ý kiến của người có thâm niên nhất trong nhóm'], 'ECO: ưu tiên công việc theo giá trị và phản hồi của bên liên quan.']
   ]
 });
@@ -117,9 +117,9 @@ L('pmp-33', {
   g: ['Tính được ước lượng ba điểm', 'Phân biệt các loại phụ thuộc, lead và lag'],
   k: [
     ['table', ['Kỹ thuật', 'Cách làm', 'Khi nào'], [
-      ['Analogous', 'So với dự án tương tự', 'Đầu dự án, ít thông tin, nhanh'], ['Parametric', 'Đơn giá × khối lượng', 'Có số liệu tin cậy'], ['Bottom-up', 'Cộng từ chi tiết nhỏ', 'Cần chính xác, có thời gian'], ['Three-point (PERT)', '(O + 4M + P) ÷ 6', 'Có nhiều điều chưa chắc']]],
+      ['Analogous', 'So với dự án tương tự', 'Đầu dự án, ít thông tin, nhanh'], ['Parametric', 'Định mức cho một đơn vị × khối lượng', 'Có số liệu tin cậy'], ['Bottom-up', 'Cộng từ chi tiết nhỏ', 'Cần chính xác, có thời gian'], ['Three-point (PERT)', '(O + 4M + P) ÷ 6', 'Có nhiều điều chưa chắc']]],
     ['p', 'O là lạc quan, M là khả năng nhất, P là bi quan. Công thức tam giác: (O + M + P) ÷ 3. Agile dùng <b>story point</b> và planning poker để ước lượng tương đối.'],
-    ['cmp', ['Loại phụ thuộc', ['Mandatory: bắt buộc về vật lý, hợp đồng', 'Discretionary: do nhóm chọn, đổi được', 'External: phụ thuộc bên ngoài']], ['Quan hệ', ['FS: xong A mới bắt đầu B (hay gặp nhất)', 'SS, FF, SF', 'Lag: phải chờ thêm; lead: được làm chồng']]],
+    ['cmp', ['Loại phụ thuộc', ['Mandatory: bắt buộc về vật lý, hợp đồng', 'Discretionary: do nhóm chọn, đổi được', 'External hay internal: do bên ngoài hay trong dự án; ghép được với hai loại trên']], ['Quan hệ', ['FS: xong A mới bắt đầu B (hay gặp nhất)', 'SS, FF, SF', 'Lag: phải chờ thêm; lead: được làm chồng']]],
     ['terms', [
       ['PERT', 'ước lượng ba điểm có trọng số', '(O + 4M + P) ÷ 6.'],
       ['lag / lead', 'khoảng chờ / khoảng làm sớm', 'Chờ bê tông khô 7 ngày là lag.'],
@@ -127,7 +127,7 @@ L('pmp-33', {
   ],
   q: [
     ['pr8', 'Lạc quan 4 ngày, khả năng nhất 6 ngày, bi quan 14 ngày. Ước lượng theo PERT là bao nhiêu?', ['7 ngày', '8 ngày', '6 ngày', '9 ngày'], '(4 + 4×6 + 14) ÷ 6 = 42 ÷ 6 = 7. Công thức tam giác mới cho 8.'],
-    ['pr8', 'Sơn 200 m² tường, dữ liệu cũ cho thấy 0,5 giờ mỗi m². Bạn tính ra 100 giờ. Đây là kỹ thuật nào?', ['Parametric', 'Analogous', 'Bottom-up', 'Planning poker'], 'Đơn giá nhân khối lượng là ước lượng theo tham số.'],
+    ['pr8', 'Sơn 200 m² tường, dữ liệu cũ cho thấy 0,5 giờ mỗi m². Bạn tính ra 100 giờ. Đây là kỹ thuật nào?', ['Parametric', 'Analogous', 'Bottom-up', 'Planning poker'], 'Lấy định mức 0,5 giờ mỗi m² nhân 200 m² là ước lượng theo tham số.'],
     ['pr8', 'Đổ bê tông xong phải chờ 7 ngày mới được xây tường. 7 ngày đó gọi là gì?', ['Lag', 'Lead', 'Float', 'Milestone'], 'Khoảng chờ bắt buộc giữa hai hoạt động là lag. Float là độ trễ được phép.'],
     ['pr8', 'Trong planning poker, hai người đưa ra 3 và 13 điểm. Bước tiếp theo?', ['Hai người giải thích, sau đó cả nhóm ước lượng lại', 'Lấy trung bình là 8 rồi chuyển sang mục khác', 'Chọn 13 để an toàn cho tiến độ của nhóm', 'Product owner quyết định con số cuối cùng'], 'Chênh lệch lớn cho thấy hai bên hiểu khác nhau. Trao đổi mới là giá trị của kỹ thuật này.'],
     ['pr8', 'Muốn rút ngắn tiến độ bằng cách làm song song, nên xem loại phụ thuộc nào trước?', ['Discretionary', 'Mandatory', 'External', 'Quan hệ có lag bắt buộc'], 'Phụ thuộc do nhóm tự đặt thì nhóm tự thay đổi được. Phụ thuộc vật lý thì không.']
@@ -150,7 +150,7 @@ L('pmp-34', {
     ['pr8', 'Theo sơ đồ trong bài (A3, B5, D4, E2; nhánh C6), dự án cần ít nhất bao nhiêu ngày?', ['14', '20', '11', '12'], 'Đường dài nhất A–B–D–E: 3 + 5 + 4 + 2 = 14. Số 20 là cộng tất cả, sai vì B, D làm song song với C.'],
     ['pr8', 'Hai đường trong sơ đồ: A(3)–B(5)–D(4)–E(2) và A(3)–C(6)–E(2). Hoạt động C bị trễ 4 ngày. Dự án trễ bao nhiêu ngày?', ['1 ngày', '4 ngày', '3 ngày', 'Không trễ'], 'C có float 3 ngày. Trễ 4 thì vượt 1 ngày: đường A–C–E thành 15.'],
     ['pr8', 'Hai đường trong sơ đồ: A(3)–B(5)–D(4)–E(2) và A(3)–C(6)–E(2). Hoạt động B rút từ 5 xuống còn 2 ngày. Điều gì xảy ra?', ['Dự án còn 11 ngày và có hai đường găng', 'Dự án còn 11 ngày, chỉ có một đường găng', 'Dự án vẫn dài 14 ngày', 'Dự án còn 8 ngày'], 'A–B–D–E = 11 và A–C–E = 11. Có hai đường găng nên rủi ro trễ cao hơn.'],
-    ['pr8', 'Hai hoạt động cùng trễ hai ngày: một nằm trên đường găng, một có float 5 ngày. Ưu tiên xử lý cái nào?', ['Hoạt động trên đường găng', 'Hoạt động có float 5 ngày', 'Cả hai như nhau', 'Không cần xử lý cái nào'], 'Chỉ hoạt động găng đẩy lùi ngày kết thúc. Hoạt động kia vẫn còn 3 ngày float.'],
+    ['pr8', 'Hai hoạt động cùng trễ hai ngày: một nằm trên đường găng, một có float 5 ngày. Ưu tiên xử lý cái nào?', ['Hoạt động trên đường găng', 'Hoạt động có float 5 ngày', 'Cả hai như nhau', 'Không cần xử lý cái nào'], 'Trễ trên đường găng đẩy lùi ngày kết thúc. Hai ngày trễ của hoạt động kia vẫn nằm trong 5 ngày float ban đầu.'],
     ['pr8', 'Một dự án có thể có nhiều hơn một đường găng.', 'Đ', 'Khi hai đường cùng dài nhất. Càng nhiều đường găng, càng khó giữ tiến độ.']
   ]
 });
@@ -170,7 +170,7 @@ L('pmp-35', {
       ['release plan', 'kế hoạch phát hành', 'Dự kiến tính năng nào ra ở vòng lặp nào.']]]
   ],
   q: [
-    ['pr8', 'Cần rút 2 ngày. B (găng) tốn 3 triệu/ngày, D (găng) 2 triệu/ngày, C (có float) 1 triệu/ngày. Chọn gì?', ['Rút D', 'Rút C vì rẻ nhất', 'Rút B vì dài nhất', 'Rút cả ba, mỗi việc một ít'], 'Chỉ rút việc găng, chọn việc rẻ nhất trong số đó. Rút C không làm dự án ngắn hơn.'],
+    ['pr8', 'Cần rút 2 ngày với chi phí thấp nhất. Chỉ có một đường găng, chứa B và D; các đường khác ngắn hơn nhiều. Mỗi việc đều rút được 2 ngày: B 3 triệu/ngày, D 2 triệu/ngày, C (có float) 1 triệu/ngày. Chọn gì?', ['Rút D', 'Rút C vì rẻ nhất', 'Rút B vì dài nhất', 'Rút cả ba, mỗi việc một ít'], 'Chỉ rút việc găng, chọn việc rẻ nhất trong số đó. Rút C không làm dự án ngắn hơn.'],
     ['pr8', 'Dự án trễ, ngân sách đã hết, nhưng nhà tài trợ chấp nhận thêm rủi ro. Nên dùng cách nào?', ['Fast tracking', 'Crashing', 'Resource leveling', 'Thêm dự phòng tiến độ'], 'Fast tracking ít tốn tiền, đổi lại rủi ro làm lại tăng. Crashing cần thêm tiền.'],
     ['pr8', 'Backlog còn 120 điểm, velocity trung bình 24, mỗi vòng lặp hai tuần. Dự kiến còn bao lâu?', ['10 tuần', '5 tuần', '12 tuần', '24 tuần'], '120 ÷ 24 = 5 vòng lặp, mỗi vòng 2 tuần là 10 tuần.'],
     ['pr8', 'Hai hoạt động cùng cần một kỹ sư duy nhất trong cùng tuần, và cả hai đều nằm trên đường găng. Kết quả của resource leveling là gì?', ['Ngày kết thúc dự án có thể bị lùi', 'Ngày kết thúc chắc chắn không đổi', 'Chi phí tự động giảm một nửa', 'Kỹ sư phải làm gấp đôi thời gian'], 'Dời một việc găng thì đường găng dài ra. Smoothing mới giữ nguyên ngày kết thúc.'],
@@ -181,14 +181,14 @@ L('pmp-35', {
 L('pmp-36', {
   t: 'Kiểm tra 4: phạm vi, giá trị, tiến độ', mode: 'test', lim: 18, pick: 5,
   g: ['Đạt từ 75%', 'Làm nhanh các câu tính: mỗi câu không quá 90 giây'],
-  k: [['table', ['Công thức cần thuộc', ''], [['PERT', '(O + 4M + P) ÷ 6'], ['Float', 'Đường găng − đường đi qua hoạt động đó (sơ đồ đơn giản)'], ['BCR', 'Lợi ích ÷ chi phí'], ['Số vòng lặp', 'Điểm còn lại ÷ velocity']]]],
+  k: [['table', ['Công thức cần thuộc', ''], [['PERT', '(O + 4M + P) ÷ 6'], ['Float', 'LS − ES. Sơ đồ đơn giản, không có ràng buộc ngày: đường găng − đường dài nhất đi qua hoạt động đó'], ['BCR', 'Lợi ích ÷ chi phí'], ['Số vòng lặp', 'Điểm còn lại ÷ velocity']]]],
   q: [
     ['pr8', 'O = 5, M = 8, P = 17. Ước lượng PERT là bao nhiêu?', ['9', '10', '8', '11'], '(5 + 32 + 17) ÷ 6 = 54 ÷ 6 = 9. Tam giác: 30 ÷ 3 = 10.'],
     ['pr8', 'Đường đi: Bắt đầu – A(4) – B(6) – Kết thúc và Bắt đầu – C(7) – D(5) – Kết thúc. Float của A là bao nhiêu?', ['2', '0', '4', '12'], 'C–D dài 12, là đường găng. A–B dài 10, nên A có float 2.'],
     ['pr2', 'Một tổ thi công nội bộ hỏi việc dọn vệ sinh công trình có thuộc gói công việc của họ không. Nên xem tài liệu nào?', ['WBS dictionary', 'Risk register', 'Project charter', 'Lessons learned register'], 'WBS dictionary mô tả chi tiết từng gói: nội dung, tiêu chí nghiệm thu, người phụ trách.'],
     ['pr3', 'Nhà tài trợ hỏi vì sao nên tiếp tục dự án khi thị trường đã thay đổi. Nên dựa vào đâu để trả lời?', ['Business case và lợi ích dự kiến đã cập nhật', 'Số tiền đã chi cho tới thời điểm này', 'Công sức của nhóm trong sáu tháng qua', 'Phần trăm công việc đã hoàn thành'], 'Quyết định tiếp tục dựa trên giá trị phía trước. Tiền và công sức đã bỏ ra là chi phí chìm.'],
     ['pr1', 'Trong dự án hybrid, ai cũng có công cụ riêng nên không ai thấy toàn cảnh. Cách giải quyết tốt nhất?', ['Thống nhất một kế hoạch tổng hợp nối các phần', 'Bắt tất cả dùng biểu đồ Gantt chi tiết', 'Tách thành hai dự án hoàn toàn độc lập', 'Để mỗi nhóm tự báo cáo với nhà tài trợ'], 'Kế hoạch tích hợp cho thấy phụ thuộc giữa phần predictive và phần agile.'],
-    ['pr2', 'Trong review vòng lặp, khách hàng không chấp nhận một user story. Điều gì xảy ra với nó?', ['Trở lại backlog, làm rõ và sắp lại thứ tự', 'Vẫn tính là xong vì nhóm đã làm đủ', 'Bị xóa vĩnh viễn khỏi sản phẩm', 'Chuyển cho nhóm khác làm lại'], 'Product owner xem lại thứ tự; tiêu chí chấp nhận cần rõ hơn.'],
+    ['pr2', 'Cuối vòng lặp, một user story chưa đạt tiêu chí chấp nhận đã thống nhất. Điều gì xảy ra với nó?', ['Trở lại backlog, làm rõ và sắp lại thứ tự', 'Vẫn tính là xong vì nhóm đã làm đủ', 'Bị xóa vĩnh viễn khỏi sản phẩm', 'Chuyển cho nhóm khác làm lại'], 'Chưa đạt thì chưa xong. Story về backlog và product owner xem lại thứ tự.'],
     ['pr3', 'Theo MoSCoW, tính năng "thiếu thì sản phẩm không dùng được" xếp vào nhóm nào?', ['Must', 'Should', 'Could', 'Won\'t'], 'Must là bắt buộc. Should quan trọng nhưng vẫn có cách tạm thay thế.'],
     ['pr8', 'Thêm 3 người vào một hoạt động găng giúp xong sớm 4 ngày nhưng tốn thêm 30 triệu. Đây là gì?', ['Crashing', 'Fast tracking', 'Resource smoothing', 'Lead'], 'Đổi chi phí lấy thời gian là crashing.'],
     ['pr1', 'Việc nào nên làm trước khi chốt baseline của kế hoạch? (Chọn 2)', ['Kiểm tra phụ thuộc và khoảng trống giữa các phần', 'Lấy sự đồng ý của các bên liên quan chính', 'Nghiệm thu sản phẩm cuối cùng', 'Giải phóng nhóm dự án', 'Viết báo cáo đóng dự án'], 'Baseline là bản đã rà soát và được duyệt. Ba việc kia thuộc giai đoạn kết thúc.', { m: 2 }],

@@ -3,15 +3,15 @@ M('scrum-01', {
   s: [`Scrum là <b>khung làm việc</b>: chỉ quy định phần cốt lõi, còn cách làm cụ thể do nhóm tự chọn.`, `Scrum hợp với <b>vấn đề phức tạp</b>, nơi chưa ai biết trước lời giải.`, `Bộ khung gồm 3 trụ cột, 5 giá trị, 3 trách nhiệm, 5 sự kiện, 3 tạo tác kèm 3 cam kết.`, `Bỏ bớt một phần của khung thì kết quả không còn là Scrum.`],
   x: [
     [`Vì sao cần Scrum?`, `Hãy so hai việc: lắp tủ theo tờ hướng dẫn và làm một ứng dụng chưa ai từng làm. Việc đầu chỉ cần làm đúng từng bước. Việc sau thì lập kế hoạch kỹ đến đâu cũng có chỗ sai, vì bạn chưa biết người dùng thật sự cần gì.`, `Scrum giải bài toán thứ hai bằng cách chia việc thành những đoạn ngắn. Mỗi đoạn làm ra một thứ dùng được, đem cho người ta xem, rồi dựa vào phản ứng thật để quyết định đoạn tiếp theo.`],
-    [`Khung làm việc khác phương pháp luận ở đâu?`, `Phương pháp luận chỉ cho bạn từng bước phải làm. Khung làm việc giống luật bóng đá: có số người, thời gian, cách tính bàn thắng, nhưng không bảo bạn phải đá chiến thuật nào. Scrum nói phải có Daily Scrum 15 phút, nhưng không nói trong 15 phút đó phải hỏi câu gì.`, `Vì vậy, các câu có ý “Scrum bắt buộc dùng user story” hay “Scrum quy định cách kiểm thử” đều sai: đó là chiến thuật, không phải luật.`]
+    [`Khung làm việc khác phương pháp luận ở đâu?`, `Nhiều phương pháp luận hướng dẫn khá chi tiết cách làm. Khung làm việc giống luật bóng đá: có số người, thời gian, cách tính bàn thắng, nhưng không bảo bạn phải đá chiến thuật nào. Scrum nói phải có Daily Scrum 15 phút, nhưng không nói trong 15 phút đó phải hỏi câu gì.`, `Vì vậy, các câu có ý “Scrum bắt buộc dùng user story” hay “Scrum quy định cách kiểm thử” đều sai: đó là chiến thuật, không phải luật.`]
   ]
 });
 M('scrum-02', {
-  s: [`<b>Empiricism</b>: quyết định dựa trên điều đã thấy, không dựa trên phỏng đoán.`, `Ba trụ cột nối thành chuỗi: thấy đúng (Transparency), soi kỹ (Inspection), sửa sớm (Adaptation).`, `Transparency là nền. Thông tin sai thì kiểm tra và điều chỉnh đều sai theo.`, `Kiểm tra mà không thay đổi gì thì vô nghĩa.`],
+  s: [`<b>Empiricism</b>: quyết định dựa trên điều đã thấy, không dựa trên phỏng đoán.`, `Ba trụ cột nối thành chuỗi: thấy đúng (Transparency), soi kỹ (Inspection), sửa sớm (Adaptation).`, `Transparency là nền. Thông tin sai thì kiểm tra và điều chỉnh đều sai theo.`, `Kiểm tra mà không sẵn sàng điều chỉnh khi cần thì vô nghĩa.`],
   x: [
     [`Hình dung bằng việc lái xe`, `Kính chắn gió sạch là <b>minh bạch</b>. Mắt nhìn đường liên tục là <b>kiểm tra</b>. Tay chỉnh vô lăng là <b>thích ứng</b>. Kính bẩn thì nhìn kỹ mấy cũng lệch. Nhìn thấy ổ gà mà không đánh lái thì nhìn cũng bằng không.`],
     [`Ba trụ cột nằm ở đâu trong Scrum?`, `Ba tạo tác tạo ra minh bạch: ai cũng thấy việc còn lại, việc đang làm và phần đã xong. Năm sự kiện tạo ra dịp để kiểm tra và thích ứng. Vì thế khi bỏ một sự kiện, nhóm không chỉ bớt một cuộc họp mà mất một cơ hội phát hiện sai lệch.`],
-    [`Áp vào câu hỏi thi`, `Một nhóm báo “xong 90%” trong khi phần đó chưa kiểm thử. Trụ cột bị hỏng đầu tiên là Transparency, vì người nghe tưởng gần xong. Product Owner dựa vào đó hứa với khách, và quyết định sai bắt đầu từ thông tin sai.`]
+    [`Áp vào câu hỏi thi`, `Một nhóm báo “đã xong” nhưng giấu việc chưa làm bước kiểm thử mà Definition of Done yêu cầu. Trụ cột bị hỏng đầu tiên là Transparency, vì người nghe tưởng đã dùng được. Product Owner dựa vào đó hứa với khách, và quyết định sai bắt đầu từ thông tin sai.`]
   ]
 });
 M('scrum-03', {
@@ -32,9 +32,9 @@ M('scrum-04', {
 M('scrum-05', {
   s: [`Developers là mọi người trực tiếp tạo ra Increment, không riêng lập trình viên.`, `Bốn việc: lập Sprint Backlog, giữ chất lượng theo DoD, chỉnh kế hoạch mỗi ngày, giữ trách nhiệm với nhau.`, `Developers quyết <b>làm bao nhiêu</b> và <b>làm thế nào</b>.`, `Người làm là người ước lượng.`],
   x: [
-    [`Nguyên tắc phía sau: ai gần việc nhất thì quyết việc đó`, `Người trực tiếp làm hiểu rõ nhất việc khó tới đâu. Nếu người khác ấn định số lượng, con số đó là mong muốn chứ không phải dự báo. Nhóm sẽ phải cắt chất lượng để kịp, và cái giá xuất hiện ở các Sprint sau.`],
+    [`Nguyên tắc phía sau: ai gần việc nhất thì quyết việc đó`, `Người trực tiếp làm hiểu rõ nhất việc khó tới đâu. Nếu người khác ấn định số lượng, con số đó là mong muốn chứ không phải dự báo. Áp lực đó dễ khiến nhóm cắt chất lượng cho kịp, và cái giá xuất hiện ở các Sprint sau.`],
     [`Product Owner có mất tiếng nói không?`, `Không. Product Owner nói điều gì đáng làm trước và trao đổi để làm rõ phạm vi. Hãy nhớ như khi đi ăn: khách chọn món và thứ tự món, còn bếp quyết nấu thế nào và một lúc nấu được mấy món.`],
-    [`Bẫy trong đề`, `Đáp án nói Scrum Master phân việc, hoặc trưởng nhóm kỹ thuật quyết thay, là sai. Trong Developers không có chức danh hay cấp bậc.`]
+    [`Bẫy trong đề`, `Đáp án nói Scrum Master phân việc, hoặc trưởng nhóm kỹ thuật quyết thay, là sai. Scrum không đặt chức danh riêng cho Developers, và trong Scrum Team không có nhóm con hay cấp bậc.`]
   ]
 });
 M('scrum-06', {

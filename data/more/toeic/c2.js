@@ -2,9 +2,9 @@
 M('toeic-13', {
   s: [`Trước động từ: they. Sau động từ, giới từ: them. Trước danh từ: their.`, `Đứng một mình thay cho danh từ: theirs.`, `Themselves khi trùng chủ ngữ hoặc nhấn mạnh.`, `Hai cái: one… the other. Nhiều cái: one… another.`],
   x: [
-    [`Đây là câu dễ lấy điểm nhất`, `Chỉ cần nhìn hai bên chỗ trống. Có động từ ngay sau: I, he, they. Có danh từ ngay sau: my, his, their. Không có gì phía sau và phía trước là động từ hay giới từ: me, him, them. Hai ngoại lệ: sau “be” có thể là mine, hers, theirs; người làm và người nhận là một thì dùng -self. Không cần dịch câu.`],
+    [`Đây là câu dễ lấy điểm nhất`, `Chỉ cần nhìn hai bên chỗ trống. Làm chủ ngữ của động từ ngay sau: I, he, they (riêng sau let, make, help, see thì vẫn là him, them). Có danh từ ngay sau: my, his, their. Không có gì phía sau và phía trước là động từ hay giới từ: me, him, them. Hai ngoại lệ: sau “be” có thể là mine, hers, theirs; người làm và người nhận là một thì dùng -self. Không cần dịch câu.`],
     [`Khi nào dùng dạng -self?`, `Khi câu <b>đã đủ</b> mà vẫn còn chỗ trống: “The manager wrote the report ___.” Câu không thiếu gì, nên “himself” để nhấn mạnh tự tay làm. Hoặc khi người làm và người chịu là một: “She introduced herself”.`],
-    [`Those who`, `“Those who” nghĩa là “những người mà”. Đề hay đưa “they who” hoặc “them who” để gài, cả hai đều không dùng.`]
+    [`Those who`, `“Those who” nghĩa là “những người mà”. Đề hay đưa “them who” hoặc “their who” để gài. Trong tiếng Anh thương mại ngày nay, hãy dùng “those who”.`]
   ]
 });
 M('toeic-14', {
@@ -18,9 +18,9 @@ M('toeic-14', {
 M('toeic-15', {
   s: [`Người: who. Vật: which. Sở hữu, sau đó là danh từ: whose.`, `Where, when: phía sau là câu đủ ý.`, `Sau dấu phẩy hoặc giới từ không dùng that.`, `Rút gọn: chủ động V-ing, bị động V-ed.`],
   x: [
-    [`Ba bước chọn nhanh`, `Một, từ đứng trước là người hay vật? Hai, sau chỗ trống có danh từ trơn (không mạo từ) rồi tới động từ hoặc S + V không? Có thì whose. Ba, phần sau có thiếu chủ ngữ hay tân ngữ không? Thiếu thì who/which, đủ thì where/when.`],
+    [`Ba bước chọn nhanh`, `Một, từ đứng trước là người hay vật? Hai, sau chỗ trống có danh từ trơn (không mạo từ) rồi tới động từ hoặc S + V không? Nếu danh từ ấy thuộc về người hay vật đứng trước (của họ, của nó) thì whose. Ba, phần sau có thiếu chủ ngữ hay tân ngữ không? Thiếu thì who/which, đủ thì where/when.`],
     [`Which hay where?`, `“the hotel ___ we stayed at” còn thiếu tân ngữ sau “at”, dùng which. “the hotel ___ we stayed” đã đủ ý, dùng where. Vì vậy thấy địa điểm mà chọn ngay where là vội.`],
-    [`Nhận ra câu rút gọn`, `“All employees working on weekends will receive…”: động từ chính là “will receive”, còn “working” là “who work” rút gọn. Khi câu đã có động từ chính, chỗ trống không thể là một động từ chia thì nữa.`]
+    [`Nhận ra câu rút gọn`, `“All employees working on weekends will receive…”: động từ chính là “will receive”, còn “working” là “who work” rút gọn. Ở đây câu đã có động từ chính, và trước chỗ trống không có who để làm chủ ngữ, nên phải dùng phân từ chứ không dùng động từ chia thì.`]
   ]
 });
 M('toeic-16', {
@@ -39,9 +39,9 @@ Khách mới ký hợp đồng sáu tháng trước ngày 31/5 được giảm n
 M('toeic-17', {
   s: [`Plan, decide, agree, hope, manage + to V.`, `Consider, suggest, avoid, finish, postpone + V-ing.`, `Mọi giới từ + V-ing.`, `Look forward to, be committed to, be used to + V-ing.`],
   x: [
-    [`Một quy luật để đỡ phải thuộc`, `Nhóm to V thường hướng về <b>tương lai</b>: dự định, hy vọng, đồng ý làm. Nhóm V-ing thường nói về việc <b>đang có hoặc đã có</b>: tránh, hoàn thành, hoãn, thích. Quy luật này không đúng tuyệt đối nhưng giúp đoán được nhiều câu.`],
+    [`Một quy luật để đỡ phải thuộc`, `Nhóm to V thường hướng về <b>tương lai</b>: dự định, hy vọng, đồng ý làm. Nhóm V-ing hay gặp: tránh, hoàn thành, hoãn, thích, cân nhắc, đề nghị. Đây là mẹo nhớ, có ngoại lệ, nên vẫn cần thuộc theo từng động từ. Quy luật này không đúng tuyệt đối nhưng giúp đoán được nhiều câu.`],
     [`“To” nào là giới từ?`, `Thử thay bằng “it”: “look forward to it” nghe ổn, nên to là giới từ và sau nó là V-ing. “Plan to it” vô nghĩa, nên to thuộc động từ nguyên mẫu.`],
-    [`Used to hai nghĩa`, `“I used to work at night”: trước đây tôi hay làm đêm, nay không. “I am used to working at night”: tôi quen làm đêm. Có am/is/are đứng trước thì dùng V-ing.`]
+    [`Used to hai nghĩa`, `“I used to work at night”: trước đây tôi hay làm đêm, nay không. “I am used to working at night”: tôi quen làm đêm. Be used to + V-ing là quen làm gì. Còn be used to + động từ nguyên mẫu là được dùng để làm gì: This machine is used to cut metal.`]
   ]
 });
 M('toeic-18', {
@@ -59,7 +59,7 @@ M:Vậy được rồi. Tôi lấy chuyến đó. Trả bằng thẻ được kh
 F:Được chứ. Máy ở ngay kia.`],
   x: [
     [`Vì sao người ta nói “Tonight?”`, `Nghĩa đen là hỏi lại thời gian. Nhưng câu sau nói nhà in cần file lúc tám giờ sáng, nên ý thật là lo không kịp. Muốn hiểu ngụ ý, hãy nghe câu <b>ngay trước và ngay sau</b> câu được hỏi.`],
-    [`Đọc bảng thế nào?`, `Bảng có số tàu, giờ đi, giờ đến. Nếu đáp án là số tàu thì bài nói sẽ cho giờ đi hoặc giờ đến. Quy tắc: cột có trong đáp án sẽ không được đọc ra, hãy nghe cột còn lại.`]
+    [`Đọc bảng thế nào?`, `Bảng có số tàu, giờ đi, giờ đến. Nếu đáp án là số tàu thì bài nói sẽ cho giờ đi hoặc giờ đến. Quy tắc: cột có trong đáp án thường không được đọc thẳng ra, hãy nghe manh mối ở cột còn lại.`]
   ]
 });
 M('toeic-19', {
@@ -86,7 +86,7 @@ M('toeic-21', {
   s: [`Thì trong Part 6 phụ thuộc cả đoạn, không chỉ câu chứa chỗ trống.`, `Từ nối: xác định quan hệ hai câu trước, chọn từ sau.`, `Câu chèn: loại câu mâu thuẫn với bài.`],
   v: [`<b>Thông báo nội bộ: bãi đỗ xe.</b> Bãi đỗ phía tây sẽ đóng cửa từ thứ Hai 4/5 tới thứ Sáu 8/5. Trong thời gian này, công nhân sẽ (1) ______ mặt sân và sơn vạch mới. Nhân viên thường đỗ xe ở đó nên dùng khu vực phía sau tòa nhà C. (2) ______, xe đưa đón sẽ chạy giữa tòa nhà C và cổng chính mười phút một chuyến. (3) ______ Chúng tôi dự kiến công việc xong đúng hạn, nhưng lịch còn tùy (4) ______ thời tiết.`, `<b>Thư.</b> Kính gửi ông Okafor, cảm ơn ông đã đặt mua tạp chí Modern Kitchen. Số đầu tiên (1) ______ trước cuối tháng này. Là người đặt mới, ông cũng được xem toàn bộ (2) ______ công thức nấu ăn trực tuyến với hơn 5.000 món. Để đăng nhập, ông chỉ cần nhập mã khách hàng in trên tấm thẻ gửi kèm. (3) ______ Nếu gặp trục trặc, đội hỗ trợ làm việc vào các ngày trong tuần và sẽ (4) ______ giúp ông.`],
   x: [
-    [`Vì sao Part 6 không giống Part 5?`, `Một câu đứng riêng có thể đúng với cả quá khứ lẫn tương lai. “Workers ___ the surface”: phải đọc câu trước mới biết bãi xe <b>sẽ</b> đóng cửa, nên việc cũng ở tương lai. Chỉ nhìn một câu là thiếu dữ kiện.`],
+    [`Vì sao Part 6 không giống Part 5?`, `Một câu đứng riêng có thể đúng với cả quá khứ lẫn tương lai. “Workers ___ the surface”: câu trước cho biết bãi xe sẽ đóng cửa, nên việc cũng ở tương lai. Nhiều câu Part 6 chỉ nhìn một câu là thiếu dữ kiện.`],
     [`Chọn từ nối bằng tiếng Việt`, `Che chỗ trống, đọc hai câu rồi tự nối bằng tiếng Việt: “ngoài ra”, “tuy nhiên”, “vì vậy” hay “nếu không thì”. Có từ tiếng Việt rồi mới tìm từ tiếng Anh tương ứng. Làm ngược lại dễ bị từ quen mắt kéo đi.`]
   ]
 });
@@ -95,7 +95,7 @@ M('toeic-22', {
   v: [`F:Kính báo hành khách chuyến bay 286 đi Denver. Vì gió mạnh, giờ khởi hành bị lùi khoảng bốn mươi phút. Giờ mới là 4 giờ 15. Cửa ra máy bay cũng đã đổi. Xin mời quý khách tới cửa 22, cạnh khu ăn uống. Hành khách có chuyến bay nối ở Denver nên gặp nhân viên tại quầy dịch vụ. Cảm ơn quý khách đã kiên nhẫn.`, `M:Chào mọi người. Trước khi bắt đầu, tôi có tin về ứng dụng di động của mình. Tháng trước có hơn mười nghìn lượt tải, gấp đôi mục tiêu. Tuy nhiên, nhiều người dùng nói trang thanh toán khó hiểu. Vì vậy trong ba tuần tới, nhóm thiết kế sẽ chỉ tập trung vào trang đó. Lát nữa Sonia sẽ cho mọi người xem bản nháp đầu tiên. Mọi người ghi lại nhận xét, sau phần trình bày của cô ấy mình sẽ bàn.`],
   x: [
     [`Nghe theo từ báo hiệu`, `“However, many users say the payment page is confusing.” Trước however là tin vui, sau nó mới là vấn đề mà đề hỏi. Khi nghe however, but, unfortunately, hãy tập trung cao nhất trong vài giây kế.`],
-    [`Ai phải làm gì?`, `Trong bài nói cuộc họp có nhiều người: nhóm thiết kế sửa trang, Sonia trình bày, người nghe ghi nhận xét. Câu hỏi “What are the listeners asked to do?” chỉ hỏi về người nghe. Đáp án gài là việc của Sonia hoặc nhóm thiết kế.`]
+    [`Ai phải làm gì?`, `Trong bài nói cuộc họp có nhiều người: nhóm thiết kế sửa trang, Sonia trình bày, người nghe ghi nhận xét. Câu hỏi về “listeners” chỉ hỏi về người nghe. Đáp án gài là việc của Sonia hoặc nhóm thiết kế.`]
   ]
 });
 M('toeic-23', {

@@ -1,10 +1,10 @@
 /* Giảng thêm: TOEIC 37–48 */
 M('toeic-37', {
-  s: [`Due: đến hạn. Overdue: đã quá hạn. Expire: hết hiệu lực.`, `Balance: số dư hoặc số còn phải trả. Terms: điều khoản.`, `Revenue là tiền thu vào, expense là tiền chi ra.`],
+  s: [`Due: đến hạn. Overdue: đã quá hạn. Expire: hết hiệu lực.`, `Balance: số dư hoặc số còn phải trả. Terms: điều khoản.`, `Revenue là doanh thu, expense là chi phí.`],
   v: [`<b>Thư.</b> Kính gửi bà Quinn, thẻ tín dụng doanh nghiệp có số cuối 2208 của bà sẽ hết hạn ngày 31/7. Thẻ mới (1) ______ cho bà qua bưu điện vào tuần thứ hai của tháng 7. Số thẻ giữ nguyên, (2) ______ mã bảo mật ở mặt sau sẽ thay đổi. (3) ______ Khi nhận thẻ mới, vui lòng kích hoạt qua điện thoại hoặc ứng dụng. Để bảo đảm (4) ______ cho bà, hãy cắt nhỏ thẻ cũ trước khi vứt.`],
   x: [
     [`Dòng thời gian của một hóa đơn`, `Ngày 1/5 là hạn: “Payment is <b>due</b> on May 1”. Ngày 5/5 chưa trả: “The payment is <b>overdue</b>”. Hợp đồng thuê kết thúc tháng 6: “The lease <b>expires</b> in June”. Due nói về việc phải làm, expire nói về giấy tờ hết giá trị.`],
-    [`Terminate và expire`, `Hợp đồng tự hết hạn thì expire, không cần ai làm gì. Một bên chủ động chấm dứt sớm thì terminate. Vì vậy expire không có tân ngữ, còn terminate có: “terminate the contract”.`]
+    [`Terminate và expire`, `Hợp đồng tự hết hạn thì expire, không cần ai làm gì. Một bên chủ động chấm dứt thì thường dùng terminate. Vì vậy expire không có tân ngữ, còn terminate có: “terminate the contract”.`]
   ]
 });
 M('toeic-38', {
@@ -55,7 +55,7 @@ M('toeic-41', {
   ]
 });
 M('toeic-42', {
-  s: [`Bảng chuyến bay: gạch chuyến sai nơi đến, đã đi, bị hủy.`, `Khách sạn: vấn đề gì, thời gian chờ, được đền bù gì.`, `“I don’t think you’ll make it” là sợ không kịp.`],
+  s: [`Bảng chuyến bay: loại chuyến sai nơi đến, đã đi, bị hủy.`, `Khách sạn: vấn đề gì, thời gian chờ, được đền bù gì.`, `“I don’t think you’ll make it” là sợ không kịp.`],
   v: [`F:Chào buổi tối. Chào mừng anh tới Grand Harbor. Tôi giúp gì được ạ?
 M:Chào chị, tôi có đặt phòng tên Becker.
 F:Để tôi xem. Vâng, anh Becker, phòng đơn ba đêm. Rất tiếc phòng chưa sẵn sàng, chắc khoảng hai mươi phút nữa.
@@ -66,7 +66,7 @@ M:Bây giờ là 1:05 rồi. Tôi nghĩ chị không kịp đâu.
 F:Anh cứ đi trước. Tôi sẽ nhờ hãng xếp sang chuyến kế tiếp đi Chicago. Tôi vẫn tới kịp bữa tối với khách.
 M:Được. Tôi sẽ báo khách là chị đang trên đường. Có vé mới thì nhắn tôi nhé.`],
   x: [
-    [`Lọc bảng từng bước`, `Linda cần chuyến kế tiếp đi Chicago. Bảng có 318 (Chicago 1:20), 442 (Boston), 507 (Chicago 2:30), 611 (Miami). Bỏ Boston và Miami. 318 là chuyến cô sắp lỡ. Còn 507. Chỉ cần nghe được “next flight to Chicago”.`],
+    [`Lọc bảng từng bước`, `Linda cần chuyến kế tiếp đi Chicago. Bảng có 318 (Chicago 1:20), 442 (Boston), 507 (Chicago 2:30), 611 (Miami). Bỏ Boston và Miami. 318 là chuyến cô sắp lỡ. Còn 507. Nghe giờ hiện tại và “next flight to Chicago” rồi dò bảng.`],
     [`Một lời hỏi thăm hé lộ thông tin`, `Becker hỏi chỗ in tài liệu vì sáng mai có buổi thuyết trình. Trong đề thật, câu kiểu “What will the man do tomorrow?” thường lấy từ lý do như vậy. Lý do thường đứng ngay sau yêu cầu.`]
   ]
 });
@@ -75,7 +75,7 @@ M('toeic-43', {
   v: [`F:Chào buổi sáng, chào mừng mọi người tới tour đi bộ phố cổ. Tôi là Clara. Tour kéo dài khoảng hai tiếng và kết thúc ở chợ trung tâm, nơi mọi người có thể ăn trưa. Điểm dừng đầu tiên là tháp đồng hồ, đã hơn bốn trăm năm tuổi. Rất tiếc bảo tàng thành phố đang đóng cửa để sửa chữa, nên mình sẽ tới xưởng thủy tinh thay thế. Đường khá dốc, mọi người cẩn thận bước chân nhé.`, `M:Cảm ơn quý khách đã gọi Skyway Airlines. Tất cả nhân viên đang phục vụ khách khác. Thời gian chờ khoảng mười lăm phút. Để xem tình trạng chuyến bay, xin vào trang web hoặc dùng ứng dụng. Để đổi đặt chỗ, bấm phím một. Để báo mất hành lý, bấm phím hai. Nếu quý khách gọi về cơn bão ở vùng Đông Bắc, xin lưu ý tuần này chúng tôi không thu phí đổi vé.`],
   x: [
     [`Thứ tự nói không phải thứ tự đi`, `Clara nhắc chợ trung tâm trước, nhưng đó là điểm <b>cuối</b>. Tháp đồng hồ nhắc sau lại là điểm <b>đầu</b>. Nghe “finish at” và “first stop” chứ đừng dựa vào thứ tự xuất hiện.`],
-    [`Tổng đài tự động`, `Mẫu cố định là “To + việc, press + số”. Việc nói trước, số nói sau. Nếu câu hỏi là “bấm hai để làm gì?”, bạn phải giữ được việc vừa nghe trước chữ press.`]
+    [`Tổng đài tự động`, `Mẫu hay gặp là “To + việc, press + số”. Ở bài này việc nói trước, số nói sau; cũng có tổng đài nói ngược lại: “Press two to report…”. Nếu câu hỏi là “bấm hai để làm gì?”, bạn phải giữ được việc vừa nghe trước chữ press.`]
   ]
 });
 M('toeic-44', {
@@ -84,7 +84,7 @@ M('toeic-44', {
 <b>Email của Peter Wolff, ngày 2/10.</b> Chúng tôi rất mong chuyến thăm của bà. Tiếc là giám đốc của chúng tôi, bà Huber, phải có mặt ở Graz vào thứ Hai. Mình gặp nhau lúc 2 giờ chiều thứ Tư được không? Văn phòng chúng tôi cách hội chợ mười phút đi taxi và cách sân bay bốn mươi phút.
 Vì chiều thứ Hai bà sẽ rảnh, tôi rất vui được đưa bà tham quan xưởng thiết kế mới. Xưởng mở từ tháng Tám và bà sẽ là vị khách quốc tế đầu tiên.`],
   x: [
-    [`Vẽ lại lịch sau khi đọc email`, `Thứ Hai: tới nơi, chiều đi xem xưởng thiết kế. Thứ Tư: 10 giờ hội chợ, 2 giờ chiều họp, 6:15 bay. Có kịp không? Họp xong 3:30 thì ra sân bay lúc khoảng 4:10, vẫn ổn. Peter nhắc “bốn mươi phút tới sân bay” chính là để trấn an điều này.`],
+    [`Vẽ lại lịch sau khi đọc email`, `Thứ Hai: tới nơi, chiều đi xem xưởng thiết kế. Thứ Tư: 10 giờ hội chợ, 2 giờ chiều họp, 6:15 bay. Có kịp không? Nếu họp chừng 90 phút, tức xong lúc 3:30, thì ra sân bay lúc khoảng 4:10, vẫn ổn. Peter nhắc “bốn mươi phút tới sân bay” chính là để trấn an điều này.`],
     [`Vì sao người viết đưa chi tiết đó?`, `Câu hỏi suy luận hay nhắm vào mục đích của một chi tiết. Hãy hỏi: “Nếu bỏ câu này đi, người đọc sẽ lo điều gì?”. Câu trả lời chính là mục đích.`]
   ]
 });
@@ -92,12 +92,12 @@ M('toeic-45', {
   s: [`Install, inspect, repair, replace: lắp, kiểm tra, sửa, thay.`, `Under warranty: còn bảo hành. In operation: đang chạy.`, `Sau when, while, if chỉ tương lai: dùng hiện tại.`],
   v: [`<b>Thông báo: máy mới ở xưởng 2.</b> Cuối tuần này, bốn máy đóng gói sẽ được lắp ở xưởng 2. Chúng nhanh hơn và (1) ______ hơn nhiều so với máy hiện tại, nên có thể bạn không nghe thấy khi máy đang chạy. Vì lý do này, các vạch vàng (2) ______ quanh mỗi máy. Vui lòng không bước qua vạch (3) ______ máy đang vận hành. Mọi người vận hành phải dự buổi đào tạo một tiếng vào thứ Hai. (4) ______`],
   x: [
-    [`Đọc ngữ cảnh để chọn tính từ`, `“Bạn có thể không nghe thấy khi máy chạy” cho biết máy êm. Vậy chỗ trống là quieter, không phải larger hay cheaper. Trong Part 6, câu chứa manh mối thường đứng ngay sau chỗ trống, nên luôn đọc hết câu.`],
-    [`Shift và capacity`, `“Night shift” là ca đêm. “Production capacity” là sức sản xuất tối đa, còn “seating capacity” là số chỗ ngồi. Học cả cụm để khỏi nhầm capacity với ability, vốn là khả năng của con người.`]
+    [`Đọc ngữ cảnh để chọn tính từ`, `“Bạn có thể không nghe thấy khi máy chạy” cho biết máy êm. Có “much … than” nên cần dạng so sánh hơn: quieter. Trong Part 6, câu chứa manh mối thường đứng ngay sau chỗ trống, nên luôn đọc hết câu.`],
+    [`Shift và capacity`, `“Night shift” là ca đêm. “Production capacity” là sức sản xuất tối đa, còn “seating capacity” là số chỗ ngồi. Học cả cụm để khỏi nhầm capacity với ability, tức khả năng làm được một việc.`]
   ]
 });
 M('toeic-46', {
-  s: [`Sự cố máy: chuyện gì, nguyên nhân, tạm thời làm gì, lâu dài làm gì.`, `Nghe tên vật được hỏi, thông tin nằm ngay câu sau.`, `Until then báo giải pháp tạm thời.`],
+  s: [`Sự cố máy: chuyện gì, nguyên nhân, tạm thời làm gì, lâu dài làm gì.`, `Nghe tên vật được hỏi thì chú ý: thông tin thường nằm ngay trong câu đó hoặc câu sát bên.`, `Until then báo giải pháp tạm thời.`],
   v: [`M:Nadia, sáng nay dây chuyền đóng gói lại dừng. Đây là lần thứ ba trong tuần.
 F:Tôi biết. Kỹ thuật viên nói động cơ bị quá nóng. Nó gần mười lăm năm tuổi rồi.
 M:Có lẽ đã tới lúc mua cái mới thay vì sửa tiếp.
@@ -117,7 +117,7 @@ M('toeic-47', {
   s: [`Câu hỏi về điều cấm: nghe do not, never, avoid.`, `Hướng dẫn an toàn đi theo trình tự: nghe chuông → dừng máy → ra lối gần nhất.`, `Giới thiệu sản phẩm: điểm khác bản cũ và ưu đãi tại chỗ.`],
   v: [`M:Xin mọi người chú ý. Mười một giờ hôm nay chúng ta sẽ diễn tập cháy. Khi nghe chuông, hãy dừng máy, để dụng cụ tại chỗ và đi tới lối ra gần nhất. Không dùng thang máy. Giám sát sẽ điểm danh ở bãi đỗ xe. Toàn bộ buổi diễn tập khoảng hai mươi phút. Sau đó mọi người trở lại làm việc như thường.`, `F:Cảm ơn quý vị đã ghé gian hàng. Đây là AirPro 3, một máy nhỏ lọc không khí cho xưởng và nhà máy. Máy loại bỏ chín mươi phần trăm bụi và rất êm. Khác với các đời trước, máy lắp được mà không phải khoan lỗ, nên không cần thợ. Hôm nay chúng tôi mang theo ba máy, mời quý vị dùng thử. Nếu đặt hàng trong hội chợ này, thời hạn bảo hành được kéo từ một năm lên ba năm. Trước khi đi, mời quý vị lấy một tờ giới thiệu.`],
   x: [
-    [`Việc phải làm và việc không được làm nằm sát nhau`, `Trong bài diễn tập, ba việc phải làm nói liền một mạch, rồi tới một việc cấm: thang máy. Lựa chọn sai sẽ lấy “dừng máy” hoặc “để dụng cụ lại” gắn vào câu cấm. Chỉ câu có “do not” mới tính.`],
+    [`Việc phải làm và việc không được làm nằm sát nhau`, `Trong bài diễn tập, ba việc phải làm nói liền một mạch, rồi tới một việc cấm: thang máy. Lựa chọn sai lấy chính những việc được yêu cầu làm, như dừng máy hay đi ra lối thoát, gắn vào câu cấm. Ở bài này là câu có “do not”; bài khác có thể dùng “not allowed to”, “prohibited”.`],
     [`“Unlike older models”`, `Cụm này báo trước điểm khác biệt, chính là điều người bán muốn khoe và đề muốn hỏi. Tương tự: “What makes it special is…”, “For the first time…”.`]
   ]
 });

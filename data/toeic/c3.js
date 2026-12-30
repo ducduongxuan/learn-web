@@ -18,7 +18,7 @@ L('toeic-25', {
   ],
   q: [
     ['p5vocab', 'The meeting has been ______ until next Tuesday because two managers are ill.', ['postponed', 'attended', 'replaced', 'approved'], '“Postpone until”: hoãn tới.'],
-    ['p5vocab', 'Please add any topics you would like to discuss to the ______.', ['agenda', 'minutes', 'deadline', 'extension'], 'Chủ đề sẽ bàn thì vào chương trình họp. “Minutes” là biên bản, ghi sau.'],
+    ['p5vocab', 'Please add any topics you would like to discuss to the ______.', ['agenda', 'minutes', 'deadline', 'extension'], 'Chủ đề sẽ bàn thì vào chương trình họp. “Minutes” là biên bản, ghi lại nội dung đã bàn trong cuộc họp.'],
     ['p5vocab', 'These files are ______ and must not leave the office.', ['confidential', 'confident', 'considerate', 'constant'], '“Confident” là tự tin, dễ nhầm.'],
     ['p5vocab', 'All staff are expected to ______ the training session on Monday.', ['attend', 'participate', 'arrive', 'listen'], 'Chỉ “attend” đi thẳng với tân ngữ.'],
     ['p5form', 'We cannot order new chairs without the ______ of the office manager.', ['approval', 'approve', 'approving', 'approved'], '“The ___ of”: danh từ, đuôi -al.'],
@@ -48,7 +48,7 @@ L('toeic-26', {
     ['p2', 'Where do we keep the extra staplers?', ['In the cabinet by the window.', 'Since last winter.', 'Yes, we keep them.'], '“Where” cần nơi chốn.'],
     ['p2', 'Who took the minutes at yesterday’s meeting?', ['I believe it was Helen.', 'About thirty minutes.', 'It was very useful.'], '“Minutes” ở đây là biên bản, không phải phút.'],
     ['p2', 'Could you sign for the package if it comes?', ['Sorry, I’m about to leave.', 'It’s a stop sign.', 'Two packages, please.'], 'Từ chối vì sắp đi.'],
-    ['p2', 'Isn’t Room 4 big enough for the workshop?', ['There are thirty of us.', 'It’s a good workshop.', 'At four o’clock.'], 'Đáp gián tiếp: đông quá, không đủ chỗ.'],
+    ['p2', 'Isn’t Room 4 big enough for the workshop?', ['There are thirty of us.', 'It’s a good workshop.', 'At four o’clock.'], 'Đáp gián tiếp: nêu số người để ngụ ý phòng có thể không đủ chỗ.'],
     ['p2', 'Why is it so cold in here?', ['Someone left the window open.', 'No, I don’t have a cold.', 'Just a little sugar.'], 'Nêu lý do. “Cold” còn là cảm lạnh.'],
     { s: `F: Paul, do you know how to scan documents with this new copier? I’ve tried three times, and nothing happens.
 M: Did you enter your department code first? It won’t start without one.
@@ -105,7 +105,7 @@ L('toeic-27', {
 L('toeic-28', {
   t: 'Văn phòng: Part 7 và kiểm tra tuần', mode: 'test', lim: 18, pick: 5,
   g: ['Đọc văn bản nội quy trong 2 phút', 'Đạt từ 75%'],
-  k: [['tip', 'Câu “What is suggested about…?” cần suy ra từ một chi tiết. Đáp án đúng luôn <b>chứng minh được bằng một câu trong bài</b>.']],
+  k: [['tip', 'Câu “What is suggested about…?” cần suy ra từ một chi tiết. Đáp án đúng luôn có căn cứ trong bài, ở một câu hoặc vài câu ghép lại.']],
   q: [
     { h: 'Company policy', p: `<b>Remote Work Guidelines</b>
 Employees who have completed three months of service may work from home up to two days a week. Requests must be sent to a supervisor at least one week in advance. Please use the online form; requests by phone will not be accepted.
@@ -114,7 +114,7 @@ Teams that meet clients in person, such as Reception and Field Sales, should spe
       q: [
         ['p7', 'Who can work from home?', ['Staff who have worked for three months', 'Staff who work in the Reception team', 'Staff who were hired within the last week', 'Staff who do not have a supervisor'], '“Completed three months of service”.'],
         ['p7', 'How should employees make a request?', ['By filling in an online form', 'By calling Human Resources', 'By updating a calendar', 'By visiting a supervisor'], '“Please use the online form; requests by phone will not be accepted.”'],
-        ['p7', 'What is NOT allowed on remote days?', ['Using printed customer files', 'Using a company laptop', 'Working in the afternoon', 'Sharing a calendar'], 'Hồ sơ in của khách phải ở lại văn phòng.'],
+        ['p7', 'What is NOT allowed on remote days?', ['Taking printed customer files home', 'Using a company laptop', 'Working in the afternoon', 'Sharing a calendar'], 'Hồ sơ in của khách phải ở lại văn phòng.'],
         ['p7', 'What is suggested about the Field Sales team?', ['Its members meet clients face-to-face.', 'Its members may not ask for flexible hours.', 'It is part of Human Resources.', 'It has more staff than Reception.'], '“Teams that meet clients in person, such as … Field Sales”.']
       ] },
     ['p5form', 'The supply room must be kept ______ at all times.', ['locked', 'locking', 'lock', 'locks'], '“Keep + O + V-ed”: giữ ở trạng thái khóa.'],
@@ -244,7 +244,7 @@ Mei Tanaka`,
       q: [
         ['p7', 'What is NOT listed as a duty of the position?', ['Repairing old artworks', 'Planning exhibitions', 'Arranging school visits', 'Organizing concerts'], 'Ba việc còn lại nằm ở câu đầu quảng cáo.'],
         ['p7', 'What is suggested about Ms. Tanaka?', ['She has a skill the museum prefers.', 'She has less experience than required.', 'She is not able to work on weekends.', 'She does not have a driver’s license.'], 'Ghép hai bài: biết ngoại ngữ là lợi thế, và cô ấy dẫn tour bằng tiếng Nhật.'],
-        ['p7', 'What was missing from Ms. Tanaka’s email?', ['A letter of reference', 'A résumé', 'Her work history', 'The job title'], 'Thư của Mr. Ellis sẽ tới sau, trước ngày 14/6.'],
+        ['p7', 'What was missing from Ms. Tanaka’s email?', ['A letter of reference', 'A résumé', 'Her work history', 'The job title'], 'Thư của Mr. Ellis sẽ tới sau, chậm nhất là ngày 14/6.'],
         ['p7', 'Why might the interview be difficult to schedule?', ['She will be abroad at that time.', 'She has to work every evening.', 'Her supervisor is away in July.', 'The museum is closed in June.'], 'Phỏng vấn tuần cuối tháng 6, trong khi cô ấy ở nước ngoài 24–27/6.'],
         ['p7', 'In the email, the word “reach” in paragraph 2 is closest in meaning to', ['get to', 'touch', 'extend', 'achieve'], '“His letter will reach you”: sẽ tới tay bạn.']
       ] },
@@ -281,7 +281,7 @@ L('toeic-33', {
 Thank you for your recent order. We are writing to let you know that one item, the oak bookshelf, is <b>(1) ______</b> out of stock. We expect a new shipment on April 18. The other three items <b>(2) ______</b> from our warehouse this morning and should arrive within three days. <b>(3) ______</b> <b>(4) ______</b> you would prefer not to wait for the bookshelf, we can refund its price in full. Simply reply to this message.`,
       q: [
         ['p6', '(1)', ['temporarily', 'temporary', 'temporaries', 'more temporary'], 'Trạng từ bổ nghĩa cho “out of stock”.'],
-        ['p6', '(2)', ['were sent', 'will send', 'are sending', 'sending'], '“This morning” đã qua, hàng được gửi: bị động quá khứ.'],
+        ['p6', '(2)', ['were sent', 'will send', 'are sending', 'sending'], 'Hàng là thứ được gửi đi nên cần bị động: were sent.'],
         ['p6', '(3)', ['You will not be charged twice for shipping.', 'Please visit our new restaurant this week.', 'The bookshelf arrived at your house today.', 'We no longer sell any kind of furniture.'], 'Giao thành hai lần nên khách sẽ lo phí giao hàng. Các câu khác trái thông tin hoặc lạc đề.'],
         ['p6', '(4)', ['If', 'Unless', 'Although', 'So'], 'Đưa ra lựa chọn: nếu không muốn đợi.']
       ] }
@@ -312,7 +312,7 @@ F: OK, I’ve changed it. You’ll receive a confirmation email in a few minutes
       q: [
         ['p3', 'What did the man do wrong?', ['He entered an old address.', 'He ordered too many lamps.', 'He forgot to pay for the order.', 'He called the wrong company.'], '“I typed my old address.”'],
         ['p3', 'What does the woman say about the package?', ['It is still in the warehouse.', 'It was delivered last month.', 'It is too heavy to ship.', 'It was returned by mistake.'], '“The package hasn’t left our warehouse yet.”'],
-        ['p3', 'What will the man receive soon?', ['An email', 'A refund', 'A new lamp', 'A phone call'], '“You’ll receive a confirmation email.”']
+        ['p3', 'What will the man receive in a few minutes?', ['An email', 'A refund', 'A new lamp', 'A phone call'], '“You’ll receive a confirmation email.”']
       ] },
     { p: `<table><thead><tr><th>Number of boxes</th><th>Price per box</th></tr></thead><tbody><tr><td>1–9</td><td>$12</td></tr><tr><td>10–24</td><td>$11</td></tr><tr><td>25–49</td><td>$10</td></tr><tr><td>50 or more</td><td>$8</td></tr></tbody></table>`,
       s: `F: Hi, I’d like to order some copy paper for our school. Is the price list on your website up to date?
@@ -340,7 +340,7 @@ L('toeic-35', {
       ['import', 'nhập khẩu', 'coffee imports']]]],
   q: [
     ['p1', 'Ảnh: xe nâng đang nâng một kiện hàng trong kho.', ['A load is being lifted by a forklift.', 'A truck is parked beside a store.', 'Some shelves are completely empty.', 'Workers are sweeping the floor.'], '“Being lifted”: đang được nâng lên.'],
-    ['p1', 'Ảnh: người giao hàng đưa một gói hàng cho người phụ nữ đứng ở cửa.', ['A man is handing over a package.', 'A woman is locking a door.', 'A man is loading a van.', 'A woman is wrapping a gift.'], '“Hand over”: trao.'],
+    ['p1', 'Ảnh: người giao hàng đưa một gói hàng cho người phụ nữ đứng ở cửa.', ['A delivery worker is handing over a package.', 'A woman is locking a door.', 'A man is loading a van.', 'A woman is wrapping a gift.'], '“Hand over”: trao.'],
     { s: `F: Attention, shoppers. Our garden center is having a special sale this weekend only. All outdoor furniture is thirty percent off, and every customer who spends more than fifty dollars will get a free plant. We also offer same-day delivery within ten miles of the store. To arrange it, please go to the customer service desk on the first floor. The store closes at nine tonight. Thank you for shopping with us.`,
       q: [
         ['p4', 'What is on sale?', ['Outdoor furniture', 'Kitchen goods', 'Children’s clothes', 'Gardening books'], '“All outdoor furniture is thirty percent off.”'],

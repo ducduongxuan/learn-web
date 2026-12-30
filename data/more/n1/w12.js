@@ -47,8 +47,8 @@ M('n1-12-5', {
   v: [`Bà tôi là người làm gì cũng nhanh gọn. Rửa bát, đi chợ, cả cuộc điện thoại từ chối ai đó, bà đều giải quyết ngay tại chỗ. ［１］, có đúng một chiếc hộp mà mãi bà không động tới. Đó là hộp đựng thư của ông. Tôi hỏi “Bà không vứt được ạ?”, bà lắc đầu. “Bà quyết định là không vứt. Chứ không phải đang phân vân đâu.” Việc dọn ngay, và việc quyết định không dọn. ［２］ trông trái ngược, nhưng cả hai đều là cách khôn ngoan để không phải lo nghĩ mãi, bây giờ thì tôi hiểu. ［３］ như bà, nhưng ít nhất tôi muốn giảm bớt “những thứ để đó trong lúc còn phân vân”.`],
   x: [
     [`Từ láy theo âm thanh`, `Âm っ + り cho cảm giác gọn, dứt: きっぱり, はっきり, すっきり. Âm lặp mềm cho cảm giác kéo dài: しみじみ, くよくよ. Bạn có thể đoán từ láy lạ theo cách này, dù không phải lúc nào cũng đúng.`],
-    [`うやむや và あいまい`, `曖昧 tả trạng thái không rõ ngay từ đầu. うやむや tả việc đáng ra phải làm rõ mà bị bỏ lửng: 責任がうやむやになる. Động từ đi kèm là にする, になる.`],
-    [`ないまでも trong đoạn văn`, `Câu cuối có せめて. Thấy せめて là nghĩ tới 〜とまではいかないまでも, “dù không được tới mức như…”. Hai chữ này gần như luôn đi với nhau, nên chỗ trống trước せめて rất dễ đoán.`]
+    [`うやむや và あいまい`, `曖昧 chỉ trạng thái không rõ ràng nói chung. うやむや tả việc đáng ra phải làm rõ mà bị bỏ lửng: 責任がうやむやになる. Động từ đi kèm là にする, になる.`],
+    [`ないまでも trong đoạn văn`, `Câu cuối có せめて. Thấy せめて là nghĩ tới 〜とまではいかないまでも, “dù không được tới mức như…”. Hai chữ này hay đi với nhau, nên chỗ trống trước せめて rất dễ đoán.`]
   ]
 });
 M('n1-12-6', {

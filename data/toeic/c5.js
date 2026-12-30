@@ -19,13 +19,13 @@ L('toeic-49', {
     ['p5vocab', 'The company will ______ its new line of watches in November.', ['launch', 'land', 'lend', 'lean'], '“Launch a product”: ra mắt.'],
     ['p5vocab', 'We conducted a ______ to learn what customers want.', ['survey', 'supply', 'surface', 'surplus'], '“Conduct a survey”.'],
     ['p5vocab', 'The advertisement was designed to ______ younger customers.', ['attract', 'attach', 'attend', 'attain'], '“Attract customers”: thu hút khách.'],
-    ['p5form', 'Our prices are highly ______ compared with other stores.', ['competitive', 'competition', 'compete', 'competitor'], '“are highly ___”: tính từ.'],
+    ['p5form', 'Our prices are highly ______ compared with those of other stores.', ['competitive', 'competition', 'compete', 'competitor'], '“are highly ___”: tính từ.'],
     ['p5link', '______ the campaign began, sales have doubled.', ['Since', 'While', 'Until', 'During'], 'Mệnh đề chính ở hiện tại hoàn thành nên dùng “since”.'],
     ['p5verb', 'Customers who ______ to the newsletter will receive a coupon.', ['subscribe', 'subscribes', 'subscribing', 'subscription'], '“Customers” số nhiều.'],
     { h: 'Email', p: `Dear valued customer,
 To celebrate our tenth anniversary, Fable Books is holding a special event on Saturday, March 14. The price of everything in the store <b>(1) ______</b> by 20 percent for one day only. Members of our reading club will receive an <b>(2) ______</b> 5 percent off. The well-known author Irene Mott will read from her latest novel at 2:00 P.M. <b>(3) ______</b> Seats are limited, so please reserve yours <b>(4) ______</b> possible.`,
       q: [
-        ['p6', '(1)', ['will be reduced', 'will reduce', 'reducing', 'have reduced'], 'Giá được giảm, việc sắp tới.'],
+        ['p6', '(1)', ['will be reduced', 'will be reducing it', 'reducing', 'have reduced'], 'Giá được giảm, việc sắp tới.'],
         ['p6', '(2)', ['additional', 'addition', 'additionally', 'add'], 'Tính từ bổ nghĩa cho “5 percent off”.'],
         ['p6', '(3)', ['She will then sign copies of the book.', 'The store closed about ten years ago.', 'Members must return all of the books.', 'Her novel has not been written yet.'], '“Then” nối với việc đọc sách lúc 2 giờ.'],
         ['p6', '(4)', ['as soon as', 'so that', 'as far as', 'even if'], '“As soon as possible”: càng sớm càng tốt.']
@@ -36,7 +36,7 @@ To celebrate our tenth anniversary, Fable Books is holding a special event on Sa
 L('toeic-50', {
   t: 'Tiếp thị: Part 2 và Part 3',
   g: ['Nghe số liệu khảo sát và đề xuất', 'Phân biệt ý của từng người nói'],
-  k: [['trap', 'Câu “What does the <b>woman</b> recommend?”: đề xuất của người đàn ông luôn nằm trong lựa chọn sai. Ghi nhớ ai nói gì, không chỉ nội dung.'],
+  k: [['trap', 'Câu “What does the <b>woman</b> recommend?”: đề xuất của người đàn ông hay nằm trong lựa chọn sai. Ghi nhớ ai nói gì, không chỉ nội dung.'],
     ['terms', [
       ['referral program', 'chương trình giới thiệu bạn', 'start a referral program'],
       ['put together', 'soạn, chuẩn bị', 'put together a proposal'],
@@ -84,7 +84,7 @@ L('toeic-51', {
       ['guidelines', 'bản hướng dẫn', 'send out the guidelines']]]],
   q: [
     ['p1', 'Ảnh: nhân viên cửa hàng đang xếp giày lên kệ trưng bày.', ['Some shoes are being put on display.', 'Some shoes are being tried on.', 'A customer is leaving the store.', 'A sign is being painted.'], '“Put on display”: bày ra. “Try on” là thử.'],
-    ['p1', 'Ảnh: người bán hàng cho hai khách xem một chiếc đồng hồ đeo tay ở quầy.', ['A clerk is showing a watch to customers.', 'A clerk is hanging a clock on a wall.', 'The customers are paying for a watch.', 'The customers are cleaning a counter.'], '“Watch” là đồng hồ đeo tay, “clock” là đồng hồ treo.'],
+    ['p1', 'Ảnh: người bán hàng cho hai khách xem một chiếc đồng hồ đeo tay ở quầy.', ['A clerk is showing a watch to customers.', 'A clerk is hanging a clock on a wall.', 'The customers are paying for a watch.', 'The customers are cleaning a counter.'], '“Watch” là đồng hồ đeo tay, “clock” là đồng hồ treo tường hoặc để bàn.'],
     { s: `F: Do you want to speak a new language before your next vacation? With Lingo Walk, you can learn while you walk. Our app plays short lessons of ten minutes, and you answer out loud. No screen, no typing. More than two million people already use it. Download Lingo Walk today, and your first thirty days are free. After that, it costs less than a cup of coffee a month.`,
       q: [
         ['p4', 'What is being advertised?', ['A language app', 'A walking tour', 'A travel agency', 'A coffee shop'], '“Speak a new language … our app”.'],
@@ -142,7 +142,7 @@ L('toeic-53', {
   q: [
     ['p5vocab', 'The ______ for the conference can hold up to 800 people.', ['venue', 'value', 'review', 'revenue'], '“Venue”: địa điểm.'],
     ['p5vocab', '______ to the museum is free on the first Sunday of every month.', ['Admission', 'Permission', 'Mission', 'Commission'], '“Admission to”: vé, quyền vào cửa.'],
-    ['p5form', 'All ______ will receive a certificate at the end of the workshop.', ['participants', 'participate', 'participation', 'participating'], 'Người nhận chứng chỉ là người tham gia.'],
+    ['p5form', 'All ______ will receive a certificate at the end of the workshop.', ['participants', 'participate', 'participation', 'participates'], 'Người nhận chứng chỉ là người tham gia.'],
     ['p5verb', 'The annual festival is ______ by several local businesses.', ['sponsored', 'sponsoring', 'sponsor', 'sponsors'], 'Bị động, có “by”.'],
     ['p5link', 'Please register by May 1, ______ seats are limited.', ['as', 'despite', 'so that', 'unless'], '“As” ở đây nghĩa là vì.'],
     ['p5link', 'The event was a success thanks ______ the hard work of the volunteers.', ['to', 'for', 'of', 'by'], '“Thanks to”: nhờ có.'],
@@ -247,7 +247,7 @@ Carla Dent`,
         ['p7', 'What is Mr. Martin asked to bring?', ['An apron', 'Some vegetables', 'A photo ID', 'A cookbook'], '“Please bring your own apron and a container.”'],
         ['p7', 'What will Ms. Abe do for Mr. Martin?', ['Change a recipe', 'Give him a discount', 'Reserve a parking space', 'Move a class to Monday'], '“Prepare a version without meat”.']
       ] },
-    ['p5form', 'The charity raised ______ $20,000 at last night’s auction.', ['nearly', 'near', 'nearer', 'nearest'], '“Nearly”: gần như, đứng trước con số.'],
+    ['p5form', 'The charity raised ______ $20,000 at last night’s auction.', ['nearly', 'nearness', 'nearer', 'nearest'], '“Nearly”: gần như, đứng trước con số.'],
     ['p5form', 'Guests are asked to confirm their ______ by Friday.', ['attendance', 'attend', 'attendant', 'attended'], '“Attendance”: việc tham dự. “Attendant” là nhân viên phục vụ.'],
     ['p5form', '______ attending the gala should use the west entrance.', ['Anyone', 'Who', 'They', 'Whoever'], '“Anyone attending” rút gọn từ “anyone who attends”. “Whoever” cần động từ chia thì.']
   ]

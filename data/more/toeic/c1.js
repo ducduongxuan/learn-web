@@ -11,7 +11,7 @@ M:Tôi xin lỗi về việc đó. Tôi sẽ cho tài xế mang hai bình còn l
   ]
 });
 M('toeic-02', {
-  s: [`Trước danh từ → tính từ; bổ nghĩa động từ, tính từ → trạng từ.`, `Sau a/the và trước of → danh từ.`, `Sau be, become, seem → tính từ.`, `Ngoại lệ: friendly, timely, costly là tính từ; approval, proposal là danh từ.`],
+  s: [`Trước danh từ → thường là tính từ; bổ nghĩa động từ, tính từ → trạng từ.`, `Sau a/the và trước of → danh từ.`, `Sau be, become, seem → tính từ.`, `Ngoại lệ: friendly, timely, costly là tính từ; approval, proposal là danh từ.`],
   x: [
     [`Nghĩ như xếp ghế`, `Câu tiếng Anh có chỗ ngồi cố định cho từng loại từ. “The ___ of the store” có mạo từ phía trước và of phía sau, nên chỗ đó chỉ dành cho danh từ. Bạn chọn được “expansion” mà chưa cần biết nó nghĩa là mở rộng.`],
     [`Hai câu hỏi trước khi chọn`, `Một: chỗ trống bổ nghĩa cho từ nào? Hai: từ đó là danh từ, động từ hay tính từ? “a ___ detailed report”: chỗ trống bổ nghĩa cho “detailed” là tính từ, nên cần trạng từ như “highly”. “a ___ report”: bổ nghĩa cho danh từ, nên cần tính từ.`],
@@ -22,20 +22,20 @@ M('toeic-03', {
   s: [`Bắt từ để hỏi ngay đầu câu và giữ nó trong đầu.`, `Câu Wh- không đáp bằng Yes hay No.`, `Từ lặp lại hoặc nghe na ná thường là bẫy.`, `Loại hai câu sai thì chọn câu còn lại.`],
   x: [
     [`Vì sao đề cho nghe từ giống nhau?`, `Người nghe kém thường bám vào từ nghe được. Đề hỏi “When is the report due?” rồi đưa câu “It’s due to the rain”. Ai chỉ bắt được chữ “due” sẽ chọn sai. Câu đúng có thể là “By Friday”, không lặp từ nào.`],
-    [`Cách giữ từ để hỏi`, `Khi nghe “When”, nhẩm luôn “thời gian, thời gian” trong lúc nghe ba câu đáp. Câu nào không trả lời được về thời gian thì gạch. Nếu quên mất từ để hỏi, bạn sẽ chọn câu nghe quen tai nhất.`],
+    [`Cách giữ từ để hỏi`, `Khi nghe “When”, nhẩm luôn “thời gian, thời gian” trong lúc nghe ba câu đáp. Ưu tiên câu nói về thời gian, nhưng vẫn giữ lại câu đáp gián tiếp hợp lý như “Let me check with the supplier.” Nếu quên mất từ để hỏi, bạn sẽ chọn câu nghe quen tai nhất.`],
     [`Câu đáp không trực tiếp`, `“Where is the marketing report?” – “Kevin has it.” Không có địa điểm nào, nhưng vẫn là câu trả lời tốt vì cho biết báo cáo đang ở chỗ ai.`]
   ]
 });
 M('toeic-04', {
-  s: [`Tìm dấu hiệu thời gian trước, chọn thì sau.`, `Since, for, over the past → hiện tại hoàn thành.`, `By the time + quá khứ → quá khứ hoàn thành.`, `Sau if, when, once, as soon as: không dùng will.`],
+  s: [`Tìm dấu hiệu thời gian trước, chọn thì sau.`, `Since, over the past, và for kéo dài tới nay → hiện tại hoàn thành.`, `By the time + quá khứ → quá khứ hoàn thành.`, `Sau if, when, once, as soon as: không dùng will.`],
   x: [
     [`Hiện tại hoàn thành và quá khứ đơn`, `Quá khứ đơn nói về một điểm đã khép lại: “We hired him last year”. Hiện tại hoàn thành nối quá khứ với bây giờ: “He has worked here since last year”, tới nay vẫn làm. Tiếng Việt dùng “đã” cho cả hai nên phải nhìn dấu hiệu thời gian, đừng dịch.`],
-    [`Quá khứ hoàn thành là “quá khứ của quá khứ”`, `Khi kể hai việc đều đã qua, việc xảy ra trước dùng had + V3: “By the time we arrived, the meeting had ended”. Họp xong trước, ta tới sau.`],
+    [`Quá khứ hoàn thành là “quá khứ của quá khứ”`, `Khi cần nói rõ việc nào xảy ra trước trong hai việc đều đã qua, việc xảy ra trước dùng had + V3: “By the time we arrived, the meeting had ended”. Họp xong trước, ta tới sau.`],
     [`Vì sao “once the contract is signed” không có will?`, `Mệnh đề chính đã báo tương lai (“work will begin”), nên mệnh đề phụ chỉ thời gian để ở hiện tại. Câu Part 5 rất hay gài “will be signed” ở chỗ này.`]
   ]
 });
 M('toeic-05', {
-  s: [`Người đang làm: is/are + V-ing. Vật ở trạng thái: has been + V3 hoặc is + V3.`, `“Is being + V3” chỉ đúng khi thấy có người đang làm việc đó.`, `Wearing là đang mặc trên người; putting on là đang mặc vào.`],
+  s: [`Người đang làm: is/are + V-ing. Vật ở trạng thái: has been + V3 hoặc is + V3.`, `“Is being + V3” chỉ đúng khi thấy việc đó đang diễn ra, thường là có người đang làm.`, `Wearing là đang mặc trên người; putting on là đang mặc vào.`],
   x: [
     [`“Has been” và “is being” nghe rất giống nhau`, `“Chairs have been arranged in a circle”: ghế đã xếp thành vòng, không cần ai trong ảnh. “Chairs are being arranged”: phải có người đang xếp. Khi ảnh không có người, nghe thấy âm “being” là loại gần như chắc chắn.`],
     [`Quét ảnh trước khi nghe`, `Trong vài giây trước câu đọc, trả lời: có mấy người, họ đang làm gì, vật gì nổi bật, nằm ở đâu? Bạn sẽ nghe để kiểm tra thay vì nghe để hiểu từ đầu.`],
@@ -45,7 +45,7 @@ M('toeic-05', {
 M('toeic-06', {
   s: [`Each, every, one of → động từ số ít.`, `The number of → số ít; a number of → số nhiều.`, `Either… or, neither… nor → chia theo từ gần động từ.`, `Happen, occur, arrive, remain không có bị động.`],
   x: [
-    [`Bỏ phần chen giữa để tìm chủ ngữ`, `“The boxes on the top shelf ___ heavy.” Phần “on the top shelf” chỉ là lời mô tả. Che nó đi, còn “The boxes ___ heavy”, chọn are. Đề luôn đặt một danh từ khác số ngay trước chỗ trống để đánh lừa.`],
+    [`Bỏ phần chen giữa để tìm chủ ngữ`, `“The boxes on the top shelf ___ heavy.” Phần “on the top shelf” chỉ là lời mô tả. Che nó đi, còn “The boxes ___ heavy”, chọn are. Đề hay đặt một danh từ khác số ngay trước chỗ trống để đánh lừa.`],
     [`The number và a number`, `“The number of visitors” là <b>con số</b>, một con số thì số ít: “has increased”. “A number of visitors” nghĩa là <b>nhiều khách</b>, nên số nhiều: “have arrived”.`],
     [`Chủ động hay bị động?`, `Hỏi: chủ ngữ tự làm hay bị tác động? “The package ___ yesterday”: gói hàng không tự giao, nên “was delivered”. Nhưng “The package arrived yesterday”, vì arrive là việc nó tự “đến”, không ai “đến” nó được.`]
   ]
@@ -55,14 +55,14 @@ M('toeic-07', {
   x: [
     [`Đáp gián tiếp hoạt động thế nào?`, `“Did you finish the report?” – “The printer isn’t working.” Người đáp không nói No, nhưng ta hiểu báo cáo chưa in được. Tiếng Việt cũng vậy: “Ăn cơm chưa?” – “Em mới họp xong”. Hãy hỏi “câu này có giải thích được tình hình không?”.`],
     [`Would you mind`, `Nghĩa gốc là “bạn có phiền không?”. “Not at all” là không phiền, tức sẵn lòng. “Yes, I would” lại là từ chối. Đừng dịch từng chữ, hãy nhớ cả cặp hỏi và đáp.`],
-    [`Lời mời và lời nhờ`, `“Why don’t we take a break?” không hỏi lý do mà là lời rủ. Nghe “Why don’t” mà chọn câu bắt đầu bằng “Because” là rơi vào bẫy.`]
+    [`Lời mời và lời nhờ`, `“Why don’t we take a break?” không hỏi lý do mà là lời rủ. Nghe “Why don’t” mà chọn ngay câu bắt đầu bằng “Because” thì dễ rơi vào bẫy.`]
   ]
 });
 M('toeic-08', {
   s: [`By: hạn chót. Until: kéo dài liên tục tới lúc đó.`, `For + khoảng thời gian; during + sự kiện.`, `Học giới từ theo cụm: comply with, eligible for, familiar with, in charge of.`],
   x: [
     [`By và until qua hai câu`, `“Submit the form <b>by</b> Friday”: nộp một lần, lúc nào cũng được miễn không quá thứ Sáu. “The office is closed <b>until</b> Friday”: đóng cửa suốt từ giờ tới thứ Sáu. Mẹo: động từ xảy ra một lần đi với by, động từ kéo dài đi với until.`],
-    [`Within và in`, `“Within two days”: trong vòng hai ngày, có thể xong ngay hôm nay. “In two days”: sau hai ngày nữa. Cam kết với khách hàng thường dùng within.`],
+    [`Within và in`, `“Within two days”: trong vòng hai ngày, có thể xong ngay hôm nay. “In two days”: hai ngày nữa; đi với quá khứ như “finished it in two days” thì là mất hai ngày. Cam kết với khách hàng thường dùng within.`],
     [`Vì sao phải học theo cụm?`, `Tiếng Việt nói “đủ điều kiện nhận”, không gợi ý gì về chữ “for”. Dịch xuôi không ra được giới từ. Hãy đọc to cả cụm “eligible for a refund” nhiều lần để tai quen; lúc thi, từ sai sẽ nghe chướng.`]
   ]
 });
@@ -77,7 +77,7 @@ M:Có, đây. Nếu được thì tôi muốn đổi máy khác hơn là lấy l
 F:Được ạ, nhưng hiện giờ chúng tôi hết mẫu đó. Cửa hàng ở phố Pine còn vài cái. Để tôi nhờ họ giữ cho anh một cái nhé?
 M:Vậy thì tốt quá. Trên đường về nhà tôi có đi ngang đó.`],
   x: [
-    [`Nghe có mục tiêu`, `Khi đã biết ba câu hỏi, bạn không cần hiểu hết. Bạn đang đợi ba mẩu thông tin. Ví dụ câu hỏi “What will the man do this afternoon?” thì chỉ cần chờ chữ “this afternoon”.`],
+    [`Nghe có mục tiêu`, `Khi đã biết ba câu hỏi, bạn không cần hiểu hết. Bạn đang đợi ba mẩu thông tin. Ví dụ câu hỏi “What will the man do this afternoon?” thì chờ chữ “this afternoon” hoặc cách nói tương đương như “after lunch”.`],
     [`Diễn đạt lại`, `Bài nói “it leaks when I turn it on”, đáp án viết “It does not work properly”. Đề làm vậy để kiểm tra bạn hiểu nghĩa chứ không chỉ nghe được âm. Khi chép lại lời thoại, hãy thử tự nói mỗi câu bằng cách khác.`],
     [`Lỡ một câu thì sao?`, `Bỏ ngay, chuyển mắt sang câu kế. Ngồi tiếc câu đã qua sẽ khiến bạn mất thêm hai câu nữa.`]
   ]

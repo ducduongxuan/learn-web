@@ -1,9 +1,9 @@
 /* Giảng thêm: N1 tuần 18 */
 M('n1-18-1', {
-  s: [`甚だしい chỉ dùng cho điều xấu: 誤解も甚だしい.`, `目覚ましい chỉ dùng cho điều tốt: 目覚ましい進歩.`, `閑静 chỉ tả khu nhà ở, không tả người.`, `煩雑 tả thủ tục, công việc rườm rà.`],
+  s: [`甚だしい phần lớn dùng cho điều xấu: 誤解も甚だしい.`, `目覚ましい chỉ dùng cho điều tốt: 目覚ましい進歩.`, `閑静 tả nơi chốn yên tĩnh, không tả người.`, `煩雑 tả thủ tục, công việc rườm rà.`],
   x: [
     [`Tính từ và bạn đồng hành`, `Câu 用法 đưa bốn câu đều có vẻ đúng. Khóa để loại là <b>danh từ đi kèm</b>. 閑静な人 sai, vì người thì 物静か. 円満な石 sai, vì 円満 là quan hệ êm đẹp chứ không phải tròn. Học tính từ cùng ít nhất hai danh từ.`],
-    [`紛らわしい và 曖昧`, `紛らわしい: hai thứ giống nhau nên dễ nhầm, 紛らわしい名前. 曖昧: một thứ không rõ ràng, 曖昧な返事. Hỏi: có bao nhiêu vật? Hai vật trở lên thì 紛らわしい.`],
+    [`紛らわしい và 曖昧`, `紛らわしい: hai thứ giống nhau nên dễ nhầm, 紛らわしい名前. 曖昧: một thứ không rõ ràng, 曖昧な返事. Hỏi: có dễ nhầm thứ này với thứ khác không? Dễ nhầm thì 紛らわしい, còn không rõ ràng thì 曖昧.`],
     [`煩雑 và 複雑`, `複雑 là nhiều phần đan vào nhau, có thể trung tính: 複雑な構造, 複雑な気持ち. 煩雑 thêm ý phiền: nhiều bước lặt vặt làm người ta mệt, 煩雑な手続き. Cảm xúc thì không 煩雑.`]
   ]
 });
@@ -41,7 +41,7 @@ M:Bây giờ tôi đang ở ngoài. Phải về nhà đã.
 F:Vậy sau khi kiểm tra, quý khách vui lòng gọi lại giúp chúng tôi được không ạ? Nếu thuộc diện đổi, chúng tôi sẽ gửi phiếu gửi hàng, nên xin quý khách cứ giữ lại chiếc hộp.
 M:Tôi hiểu rồi.`],
   x: [
-    [`Dòng thời gian`, `Đã xong: đổ rác, rửa lọc. Tiếp theo: về nhà → xem số mặt sau máy → gọi lại. Nếu đúng diện: nhận phiếu → gửi máy trong hộp. Câu hỏi “việc đầu tiên” rơi vào xem số máy. “Gọi lại” đứng sau một bước, nên là đáp án nhiễu mạnh nhất.`],
+    [`Dòng thời gian`, `Đã xong: đổ rác, rửa lọc. Tiếp theo: về nhà → xem số mặt sau máy → gọi lại. Nếu đúng diện: nhận phiếu → gửi máy trong hộp. Câu hỏi “việc đầu tiên” rơi vào xem số máy. “Gọi lại” đứng sau một bước, còn gửi máy là chuyện về sau nữa.`],
     [`Kính ngữ đi theo người làm`, `ご覧いただけますか: <b>khách</b> xem. お送りします: <b>công ty</b> gửi. お確かめになる: <b>khách</b> kiểm tra. Biết ai làm việc gì chỉ nhờ dạng động từ là lợi thế lớn khi chủ ngữ bị lược hết.`],
     [`でないと lại xuất hiện`, `「帰ってからでないと。」 giống 「確認してからじゃないと」 ở tuần 13. Phần bị lược là “không được”. Mẫu này quyết định thứ tự việc, nên hễ nghe thấy là ghi lại.`]
   ]
@@ -50,15 +50,15 @@ M('n1-18-5', {
   s: [`脆い dễ vỡ, 鈍い cùn/chậm, 尊い quý giá, 疎い không rành, 淡い nhạt.`, `てはばからない: nói ra không chút ngần ngại.`, `に至っては: nêu trường hợp quá nhất.`],
   v: [`Tôi mù mờ về máy móc. Mua điện thoại mới cũng chỉ dùng để gọi và xem giờ, tờ hướng dẫn thì ［１］ chưa từng mở. Em gái tôi cười tôi vì vậy, nhưng em cũng có điểm yếu. Đó là tên các loài cây. Hoa nở trong vườn, em gọi gọn hết là “bông đỏ”, “bông trắng”, còn cây cúc bà nâng niu chăm sóc ［２］, em tưởng cỏ dại nên nhổ mất. Hôm trước, trong lúc em chỉnh cài đặt điện thoại giúp tôi, tôi viết từng tên hoa trong vườn ra giấy. Lúc về, em gấp tờ giấy cẩn thận rồi cho vào túi. Con người ［３］ có thể rành mọi thứ. Chính vì thế, thật quý khi bên cạnh có một người khác với mình.`],
   x: [
-    [`Năm tính từ ngắn, hai lớp nghĩa`, `脆い: 脆い岩 và 情に脆い (dễ mềm lòng); dễ khóc là 涙脆い. 鈍い: 鈍い刃 và 反応が鈍い. 淡い: 淡い色 và 淡い期待 (hy vọng mong manh). 疎い: 機械に疎い, luôn đi với に. Đề hay hỏi lớp nghĩa thứ hai.`],
-    [`に至っては đứng sau “trường hợp nặng nhất”`, `Trước đó đã kể vài chuyện dở, rồi nêu chuyện dở nhất: 誰も来ない。森君に至っては連絡もない. Trong đoạn văn, chuyện gọi hoa là “bông đỏ” là nhẹ, chuyện nhổ mất hoa cúc là nặng nhất.`],
+    [`Năm tính từ ngắn, hai lớp nghĩa`, `脆い: 脆い岩 và 情に脆い (dễ mềm lòng); dễ khóc là 涙脆い. 鈍い: 鈍い刃 và 反応が鈍い. 淡い: 淡い色 và 淡い期待 (hy vọng mong manh). 疎い (không rành): 機械に疎い, đi với に. Đề hay hỏi lớp nghĩa thứ hai.`],
+    [`に至っては đứng sau “trường hợp nặng nhất”`, `Trước đó đã kể vài chuyện dở, rồi nêu chuyện dở nhất: 誰も来ない。森君に至っては連絡もない. Trong đoạn văn, người kể chỉ dùng điện thoại để gọi và xem giờ, còn tờ hướng dẫn thì chưa từng mở: 説明書に至っては.`],
     [`はばかる là e dè`, `Phủ định 〜てはばからない là không e dè gì mà nói thẳng. Người nói câu này thường thấy điều đó hơi quá: 自分は天才だと言ってはばからない. Đi trước hầu như luôn là と言って, と断言して.`]
   ]
 });
 M('n1-18-6', {
   s: [`Con số trông chính xác, nhưng chưa chắc hợp với rau hôm đó.`, `Bà không ghi các bước, mà ghi chỗ cần nhìn trong nồi.`, `とは限らない: chưa chắc; のだろう: nhận định của tác giả.`],
   v: [`Trong cuốn sổ công thức cũ của bà, những từ như “muối, một ít” hay “tới khi mềm ỉu” nằm thành hàng. Không ghi định lượng hay thời gian. Lúc đầu tôi nghĩ như vậy là thiếu chu đáo. Nhưng nấu vài lần rồi tôi dần hiểu ra. Lượng nước trong rau mỗi ngày mỗi khác, kích cỡ nồi mỗi nhà mỗi khác. Viết bằng con số thì trông chính xác, nhưng chưa chắc hợp với mớ rau của hôm đó. Có lẽ điều bà viết để lại không phải là các bước, mà là nên nhìn vào đâu trong nồi.`],
-  x: [[`Nối với bài đếm bước chân`, `Tuần 8 đã có ý này: con số cho biết “bao nhiêu” nhưng không cho biết “thế nào”. Tác giả N1 hay bênh vực những điều không đo được. Đáp án “nên ghi số cho dễ hiểu” là suy nghĩ ban đầu của người kể, đứng trước しかし.`]]
+  x: [[`Nối với bài đếm bước chân`, `Tuần 8 đã có ý này: con số cho biết “bao nhiêu” nhưng không cho biết “thế nào”. Tác giả N1 hay bênh vực những điều không đo được. Ý “ghi thế này thiếu chu đáo” chỉ là ấn tượng ban đầu của người kể, đứng trước しかし, chưa phải kết luận.`]]
 });
 M('n1-18-7', {
   s: [`Mốc: từ vựng ngữ pháp 70%, đọc 60%, nghe 60%.`, `Chọn hai dạng yếu nhất, không ôn đều tất cả.`, `Sau tuần này: mọi bài đều bấm giờ.`],

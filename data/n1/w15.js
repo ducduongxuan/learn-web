@@ -11,7 +11,7 @@ L('n1-15-1', {
       ['素朴', 'そぼく', 'mộc mạc', 'tố phác', '素朴な味わい。', 'Hương vị mộc mạc.'],
       ['斬新', 'ざんしん', 'mới mẻ, táo bạo', 'trảm tân', '斬新なデザイン。', 'Thiết kế mới mẻ.'],
       ['独創', 'どくそう', 'sáng tạo riêng', 'độc sáng', '独創的な発想。', 'Ý tưởng độc đáo.'],
-      ['情緒', 'じょうちょ', 'không khí, cảm xúc', 'tình tự', '下町の情緒を味わう。', 'Cảm nhận không khí phố cổ.']]],
+      ['情緒', 'じょうちょ', 'không khí, cảm xúc', 'tình tự', '下町の情緒を味わう。', 'Cảm nhận phong vị khu phố bình dân lâu đời.']]],
     ['cmp', ['継承', ['người sau nhận lấy và giữ tiếp', '技術, 王位, 伝統文化']], ['伝承', ['truyền từ đời này sang đời khác', '昔話, 民謡, 風習']]]
   ],
   q: [
@@ -31,7 +31,7 @@ L('n1-15-2', {
     ['gram', [
       ['〜ばこそ', 'chính vì', 'V ば／N であれば ＋ こそ', 'Nhấn mạnh lý do sâu xa: tình cảm, niềm tin, có khi là khó khăn (苦労すればこそ). Hay kết bằng のだ.', '君を思えばこそ、厳しく言うのだ。', 'Chính vì nghĩ cho em nên tôi mới nói nghiêm.'],
       ['〜ゆえに', 'vì', '普通形／N（の） ＋ ゆえに', 'Văn viết. N ゆえの N.', '貧しさゆえに、進学をあきらめた。', 'Vì nghèo nên đã từ bỏ học lên.'],
-      ['〜こととて', 'vì… (mong thông cảm)', 'N の／普通形 ＋ こととて', 'Vế sau hay là lời xin lỗi.', '慣れぬこととて、ご迷惑をおかけしました。', 'Vì chưa quen nên đã làm phiền quý vị.'],
+      ['〜こととて', 'vì… (mong thông cảm)', 'N の／Aな／普通形 ＋ こととて', 'Vế sau hay là lời xin lỗi.', '慣れぬこととて、ご迷惑をおかけしました。', 'Vì chưa quen nên đã làm phiền quý vị.'],
       ['〜手前', 'vì giữ lời, giữ thể diện', 'N の／V た ＋ 手前', 'Vế sau: không thể, đành phải.', '約束した手前、断れない。', 'Đã hứa rồi nên không từ chối được.']]],
     ['table', ['Vế sau', 'Mẫu'], [['のだ, のです (lý do sâu xa)', 'ばこそ'], ['すみません, お許しください', 'こととて'], ['やめられない, 行くしかない', '手前'], ['văn viết, trung tính', 'ゆえに']]]
   ],
@@ -47,7 +47,7 @@ L('n1-15-2', {
 
 L('n1-15-3', {
   t: 'Đọc hiểu: đổi vị để giữ vị',
-  g: ['Đọc bài nghị luận khoảng 650 chữ', 'Theo được một lập luận tưởng như mâu thuẫn'],
+  g: ['Đọc bài nghị luận khoảng 550 chữ', 'Theo được một lập luận tưởng như mâu thuẫn'],
   k: [
     ['flow', ['Chuyện lạ<small>giảm đường mà khách khen "không đổi"</small>', 'Giải thích<small>khẩu vị đã đổi</small>', 'Mở rộng<small>truyền thống là gì</small>', 'Luận điểm<small>giữ cái gì, đổi cái gì</small>']],
     ['tip', 'Bài nghị luận hay định nghĩa lại một từ quen: <b>「伝統とは、〜ことではなく、〜ことなのだ」</b>. Câu đó gần như luôn là đáp án câu cuối.']
@@ -111,7 +111,7 @@ L('n1-15-6', {
     ['context', '彼女の作品は（　　）性にあふれ、誰の真似でもない。', ['独創', '継承', '素朴', '由来'], 'Tính sáng tạo riêng: 独創性.'],
     ['para', '町は、千年の歴史を<u>誇って</u>いる。', ['自慢にして', '詳しく調べて', '大切に守って', '忘れかけて'], '誇る: lấy làm tự hào.'],
     ['usage', '鑑賞', ['秋の夜に、名曲を鑑賞する会が開かれた。', '顕微鏡で、細胞の動きを鑑賞した。', '警察が、駅前の様子をカメラで鑑賞している。', '医者は、患者の傷を丁寧に鑑賞した。'], '鑑賞 dùng cho tác phẩm nghệ thuật. Quan sát khoa học là 観察, giám sát là 監視, khám là 診察.'],
-    ['form', '雪の（　　）、出席者は少なかった。', ['こととて', '手前', 'ばこそ', 'がてら'], 'Vì tuyết nên ít người dự: 雪のこととて.'],
+    ['form', '急な大雪の（　　）、到着が遅れましたことをお許しください。', ['こととて', '手前', 'ばこそ', 'がてら'], 'Xin thông cảm vì tuyết lớn bất ngờ: 大雪のこととて, hay đi với lời xin lỗi.'],
     ['star', '', ['素人では', 'あるまいし、', '道具の', '使い方くらい'], '知っているよ。', 2, 'Đâu phải dân nghiệp dư, cách dùng dụng cụ thì tôi biết chứ.'],
     { p: `隣町の祭りが、三年ぶりに開かれた。行列の人数は昔の半分、みこしは台車に載せて引く。年配の見物客の中には、「こんなのは本物じゃない」と言う人もいた。だが、台車の横では、足の悪い元担ぎ手の老人が、綱を握って笑っていた。かつては丈夫な男しか加われなかった列に、今年は子供も、外国から来た留学生もいる。形は確かに小さくなった。けれども、祭りを自分のものだと思う人の輪は、むしろ広がったのではないだろうか。`,
       q: [['rshort', '筆者は、今年の祭りをどう見ているか。', ['規模は縮んだが、加われる人の範囲は広がった。', '昔と同じ形に、一日も早く戻すべきだ。', '担ぎ手が減り、本物の祭りではなくなった。', '見物客が増え、昔よりも華やかになった。'], '形は確かに小さくなった。けれども、…人の輪は、むしろ広がった. "Không phải hàng thật" là lời người xem lớn tuổi.']] },

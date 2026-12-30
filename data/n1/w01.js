@@ -35,7 +35,7 @@ L('n1-01-2', {
     ['gram', [
       ['〜が早いか', 'vừa… là lập tức…', 'Vる / Vた ＋ が早いか', 'Hai hành động gần như chồng lên nhau, nhấn vào tốc độ. Hay dùng khi kể lại việc quan sát được.', '彼は席に着くが早いか、弁当を食べ始めた。', 'Vừa ngồi vào chỗ là anh ta ăn cơm hộp ngay.'],
       ['〜や否や', 'ngay khi… thì…', 'Vる ＋ や否や', 'Việc sau thường là phản ứng trước việc trước. Hai vế khác chủ ngữ cũng được. Văn viết.', '結果が発表されるや否や、会場から歓声が上がった。', 'Kết quả vừa công bố, cả hội trường reo hò.'],
-      ['〜なり', 'vừa… đã (làm điều bất ngờ)', 'Vる ＋ なり', 'Hai vế phải cùng chủ ngữ. Việc sau khác thường, gây ngạc nhiên.', '父は手紙を読むなり、黙って部屋を出ていった。', 'Bố vừa đọc thư xong đã lặng lẽ ra khỏi phòng.'],
+      ['〜なり', 'vừa… đã (làm điều bất ngờ)', 'Vる ＋ なり', 'Hai vế thường cùng chủ ngữ. Việc sau khác thường, gây ngạc nhiên.', '父は手紙を読むなり、黙って部屋を出ていった。', 'Bố vừa đọc thư xong đã lặng lẽ ra khỏi phòng.'],
       ['〜そばから', 'cứ vừa… lại…', 'Vる / Vた ＋ そばから', 'Việc lặp đi lặp lại, người nói thấy phiền.', '片づけるそばから、子供が散らかす。', 'Cứ dọn xong là con lại bày ra.']]],
     ['trap', 'Cả bốn mẫu đều kể việc người nói quan sát được: ba mẫu đầu thường là một việc đã xảy ra, 〜そばから là việc cứ lặp lại. Vế sau không dùng mệnh lệnh, ý định, lời rủ (〜なさい, 〜つもりだ, 〜ましょう).'],
     ['table', ['Dạng câu ngữ pháp', 'Nội dung'], [
@@ -45,10 +45,10 @@ L('n1-01-2', {
   ],
   q: [
     ['form', '息子は「ただいま」と言う（　　）、かばんを放り出して遊びに行った。', ['なり', 'そばから', 'ついでに', 'ばかりに'], 'Cùng chủ ngữ 息子, hành động sau bột phát: なり. そばから dùng cho việc lặp lại, ついでに là nhân tiện, ばかりに là chỉ vì (dẫn đến kết quả xấu).'],
-    ['form', '年のせいか、単語を覚える（　　）忘れてしまう。', ['そばから', 'なり', 'とたんに', 'ついでに'], 'Quên lặp đi lặp lại và người nói thấy phiền: そばから. なり chỉ một lần cụ thể, とたんに phải đi với thể た (覚えたとたんに).'],
-    ['form', '開店のベルが鳴る（　　）、並んでいた客が一斉に店内へなだれ込んだ。', ['や否や', 'なり', 'そばから', 'ついでに'], 'Hai vế khác chủ ngữ (ベル / 客) nên なり không dùng được. Việc xảy ra một lần nên そばから cũng sai.'],
+    ['form', '年のせいか、単語を覚える（　　）忘れてしまう。', ['そばから', 'なり', 'とたんに', 'ついでに'], 'Quên lặp đi lặp lại và người nói thấy phiền: そばから. なり nhấn phản ứng bất ngờ ngay sau đó, không nói việc cứ lặp lại làm mất kết quả; とたんに phải đi với thể た (覚えたとたんに).'],
+    ['form', '開店のベルが鳴る（　　）、並んでいた客が一斉に店内へなだれ込んだ。', ['や否や', 'つつも', 'そばから', 'ついでに'], 'Chuông vừa reo là khách ùa vào: や否や, hai vế khác chủ ngữ vẫn dùng được. Việc xảy ra một lần nên そばから sai.'],
     ['form', '彼女は受話器を置くが早いか、（　　）。', ['部屋を飛び出していった', '部屋を出ていきなさい', '部屋を出るつもりだ', '部屋を出ましょう'], 'Sau が早いか chỉ kể sự việc đã xảy ra. Mệnh lệnh, ý định và lời rủ đều không dùng được.'],
-    ['star', '何度言っても、', ['注意した', 'そばから', '同じ間違いを', '繰り返す'], 'ので困っている。', 2, 'Cứ nhắc xong lại lặp lại đúng lỗi đó. 注意した ghép với そばから, còn 同じ間違いを là tân ngữ của 繰り返す.'],
+    ['star', '何度言っても、', ['注意を受けた', 'そばから', '同じ間違いを', '繰り返す'], 'ので困っている。', 2, 'Cứ nhắc xong lại lặp lại đúng lỗi đó. 注意を受けた ghép với そばから, còn 同じ間違いを là tân ngữ của 繰り返す.'],
     ['star', '電車のドアが', ['開く', 'や否や、', '待ちかねた', '乗客が'], '次々と乗り込んできた。', 2, 'Cửa tàu vừa mở, hành khách sốt ruột chờ đã ùa lên. 待ちかねた bổ nghĩa cho 乗客.']
   ]
 });
@@ -80,7 +80,7 @@ L('n1-01-4', {
     ['table', ['Dạng nghe N1', 'Số câu (khoảng)', 'Có in lựa chọn?'], [
       ['課題理解', '5', 'Có. Hỏi sau đó làm gì'], ['ポイント理解', '6', 'Có. Hỏi lý do, điểm chính'],
       ['概要理解', '5', 'Không. Hỏi ý chung'], ['即時応答', '11', 'Không. Chọn câu đáp'], ['統合理解', '3', 'Tùy câu. Bài dài, nhiều người']]],
-    ['tip', 'Ở 課題理解, mỗi lựa chọn đều được nhắc tới trong bài. Hãy gạch dần: việc nào <b>đã xong</b>, việc nào <b>người khác làm</b>, việc nào <b>phải chờ</b>. Việc còn lại là đáp án.']
+    ['tip', 'Ở 課題理解, phần lớn lựa chọn được nhắc tới trong bài. Hãy loại dần: việc nào <b>đã xong</b>, việc nào <b>người khác làm</b>, việc nào <b>phải chờ</b>. Việc còn lại là đáp án.']
   ],
   q: [
     { n: '会社で、男の人と女の人が話しています。男の人は、このあとまず何をしますか。', s: `F:田中さん、明日の会議の準備、どうなってる？
@@ -115,7 +115,7 @@ L('n1-01-5', {
     ['kanji', '次の時代を<u>担う</u>若者を育てたい。', ['になう', 'やしなう', 'おぎなう', 'さそう'], '担う đọc là になう. やしなう là 養う (nuôi dưỡng), おぎなう là 補う (bù đắp), さそう là 誘う (rủ).'],
     ['context', '新しい店長は、赤字続きの店を一年で立て直し、その（　　）を高く評価された。', ['手腕', '裁量', '抜擢', '委託'], 'Được đánh giá cao vì vực dậy cửa hàng thua lỗ: tài năng, 手腕. 裁量 là quyền tự quyết, 抜擢 là việc cất nhắc.'],
     ['context', '現場のことは現場の（　　）に任せる、というのが社長の考えだ。', ['裁量', '手腕', '妥協', '打診'], '「裁量に任せる」 là cụm cố định: để người đó tự quyết.'],
-    ['form', '子供が（　　）、生活のリズムがすっかり変わった。', ['生まれてからというもの', '生まれたからには', '生まれたからといって', '生まれてからでないと'], 'Thay đổi lớn kéo dài từ một mốc: 〜てからというもの. からには (đã… thì phải) đi với quyết tâm, からといって với phủ định, てからでないと cũng cần vế sau phủ định.'],
+    ['form', '子供が（　　）、生活のリズムがすっかり変わった。', ['生まれてからというもの', '生まれたからには', '生まれたからといって', '生まれてからでないと'], 'Thay đổi lớn kéo dài từ một mốc: 〜てからというもの. からには (đã… thì phải) dẫn tới quyết tâm hoặc nghĩa vụ, からといって bác bỏ cách suy luận từ lý do đứng trước, てからでないと cũng cần vế sau phủ định.'],
     ['star', 'その歌手は来月、', ['東京での公演を', '皮切りに', '全国を回る', 'コンサートツアーを'], '始める。', 2, 'Ca sĩ bắt đầu tour vòng quanh cả nước, mở màn ở Tokyo. 全国を回る bổ nghĩa cho コンサートツアー.']
   ]
 });

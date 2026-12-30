@@ -3,7 +3,7 @@ M('n1-11-1', {
   s: [`示唆: dữ liệu, chuyên gia gợi ra khả năng. 暗示: hình ảnh, giấc mơ báo ngầm.`, `言及 nhắc tới; 趣旨 mục đích, ý chính.`, `釈明 thanh minh cho mình; 訂正 đính chính chỗ sai.`],
   x: [
     [`釈明, 弁解, 説明`, `説明 là giải thích trung tính. 弁解 là biện bạch, thường bị nghĩ là viện cớ. 釈明 là giải thích trước công chúng khi bị nghi ngờ, giọng báo chí: 記者会見で釈明する.`],
-    [`Mức độ chắc chắn của lời nói`, `Từ yếu tới mạnh: ほのめかす (bóng gió) → 示唆する (gợi ý có cơ sở) → 言及する (nhắc tới) → 主張する (chủ trương) → 断言する (khẳng định chắc). Đề đọc hay đổi mức độ này: bài viết 示唆, đáp án sai viết như 断言.`],
+    [`Người viết nói chắc tới đâu?`, `ほのめかす và 示唆する là gợi ý gián tiếp, 主張する là nêu và bảo vệ ý kiến, 断言する là khẳng định dứt khoát. 言及する chỉ là nhắc tới, không cho biết chắc hay không. Đề đọc hay đổi mức độ này: bài viết 示唆, đáp án sai viết như 断言.`],
     [`曖昧`, `曖昧な返事 là câu trả lời lấp lửng. Trong văn hóa Nhật không phải lúc nào cũng xấu, có bài đọc còn khen tính 曖昧 là cách giữ hòa khí. Hãy đọc thái độ của tác giả trước khi chọn.`]
   ]
 });
@@ -11,7 +11,7 @@ M('n1-11-2', {
   s: [`すら = さえ trong văn viết.`, `だに chỉ trong cụm cố định: 想像だにしない, 微動だにしない.`, `たりとも: 一 + đơn vị + phủ định.`, `はおろか: A thì khỏi nói, đến B cũng không.`],
   x: [
     [`はおろか: phần đã đành trước, phần gây ngạc nhiên sau`, `漢字はおろか、ひらがなも書けない: chữ Hán khó đã đành, đến hiragana dễ cũng không viết được. Phần gây ngạc nhiên là B. Nếu đảo thứ tự, câu mất nghĩa. Dịch thử bằng “đừng nói là A, ngay cả B cũng”.`],
-    [`たりとも luôn bắt đầu từ một`, `一日, 一人, 一円, 一秒. Lấy đơn vị nhỏ nhất rồi phủ định: đến một ngày cũng không được phí. Không ai nói 三日たりとも. Thấy chữ 一 đứng trước và ない ở cuối là chọn được.`],
+    [`たりとも thường bắt đầu từ một`, `一日, 一人, 一円, 一秒. Lấy đơn vị nhỏ nhất rồi phủ định: đến một ngày cũng không được phí. Số khác cũng gặp khi coi đó là lượng nhỏ, như 三日たりとも休めない. Thấy chữ 一 đứng trước và ない ở cuối là chọn được.`],
     [`想像だにしなかった`, `“Đến tưởng tượng cũng không”, mạnh hơn 想像もしなかった. 微動だにしない là đứng im không nhúc nhích. Chỉ cần thuộc hai cụm này là đủ cho だに ở phần lớn đề luyện.`]
   ]
 });
@@ -50,5 +50,5 @@ M('n1-11-6', {
 });
 M('n1-11-7', {
   s: [`Nhấn mạnh: すら, だに, たりとも, はおろか.`, `にして (trình độ), をおいて (duy nhất).`, `Bài nói và bài đọc: câu cuối thường mang ý chính.`],
-  x: [[`Kiểm tra bằng hai câu hỏi`, `Với nhóm “ngay cả”, hỏi: (1) đứng trước là gì, có chữ 一 không, có phải 想像 không? (2) câu có hai vật được so sánh không? Có chữ 一: たりとも. Có 想像, 微動: だに. Có hai vật: はおろか. Còn lại: すら.`]]
+  x: [[`Kiểm tra bằng hai câu hỏi`, `Với nhóm “ngay cả”, hỏi: (1) đứng trước là gì, có chữ 一 không, có phải 想像 không? (2) câu có hai vật được so sánh không? Có chữ 一: たりとも. Có 想像, 微動: だに. Có hai vật: はおろか. Còn lại thường là すら. Đây là dấu hiệu hay gặp, vẫn phải xét nghĩa của câu.`]]
 });

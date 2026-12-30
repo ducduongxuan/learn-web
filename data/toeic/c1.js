@@ -100,7 +100,7 @@ L('toeic-04', {
     ['p5verb', 'By the time the technician arrived, the staff ______ the problem themselves.', ['had solved', 'have solved', 'will solve', 'solve'], 'Giải quyết xong trước khi kỹ thuật viên tới.'],
     ['p5verb', 'Once the contract ______, construction will begin immediately.', ['is signed', 'will be signed', 'signs', 'signing'], 'Mệnh đề “once” dùng hiện tại; hợp đồng được ký nên bị động.'],
     ['p5verb', 'Ms. Kim ______ the Busan office next Thursday.', ['is visiting', 'visited', 'has visited', 'visiting'], 'Hiện tại tiếp diễn diễn tả lịch đã định.'],
-    ['p5verb', 'The cafeteria ______ at 7 A.M. every weekday.', ['opens', 'is opening', 'opening', 'has opened'], '“Every weekday”: việc lặp lại.'],
+    ['p5verb', 'The cafeteria ______ at 7 A.M. every weekday.', ['opens', 'open', 'opening', 'has opened'], '“Every weekday”: việc lặp lại.'],
     ['p5verb', 'By the end of this year, we ______ more than 40 new stores.', ['will have opened', 'had opened', 'were opening', 'opening'], '“By the end of this year”: hoàn thành trước một mốc tương lai.'],
     ['p5verb', 'The shipment ______ yesterday afternoon, two days ahead of schedule.', ['arrived', 'has arrived', 'arrives', 'will arrive'], '“Yesterday” đi với quá khứ đơn, không dùng hiện tại hoàn thành.'],
     ['p5link', 'Mr. Costa has worked in the legal department ______ 2019.', ['since', 'for', 'in', 'during'], '“Since” + mốc bắt đầu, “for” + khoảng thời gian.']
@@ -191,7 +191,7 @@ L('toeic-08', {
       ['by / until', 'by: hạn chót làm xong · until: kéo dài liên tục tới lúc đó'],
       ['for / during', 'for + độ dài (two weeks) · during + sự kiện (the meeting)'],
       ['within / in', 'within: trong vòng · in: sau khoảng đó'],
-      ['between / among', 'hai bên · từ ba trở lên']]],
+      ['between / among', 'giữa các bên riêng biệt (thường là hai) · trong một nhóm']]],
     ['terms', [
       ['comply with', 'tuân thủ', 'comply with the rules'],
       ['be eligible for', 'đủ điều kiện nhận', 'eligible for a refund'],
@@ -263,7 +263,7 @@ L('toeic-10', {
       ['Mặc dù', 'although, even though, while', 'despite, in spite of'],
       ['Trong khi', 'while, when', 'during'],
       ['Để', 'so that, in order that', 'for · (in order to + V)'],
-      ['Nếu', 'if, unless, as long as, provided that', 'in case of, without']]],
+      ['Nếu', 'if (nếu), unless (trừ khi), as long as, provided that (miễn là)', 'in case of (trong trường hợp), without (không có)']]],
     ['trap', '<b>However, therefore, nevertheless</b> là trạng từ nối. Chúng không nối hai mệnh đề bằng một dấu phẩy, nên ít khi là đáp án ở đầu mệnh đề phụ.'],
     ['tip', 'Nhìn sau chỗ trống tới hết vế: <b>có động từ chia thì</b> → liên từ. <b>Chỉ có danh từ</b> → giới từ.']
   ],
@@ -318,7 +318,7 @@ F: I’d prefer to wait for Dr. Lin. Friday is fine.
 M: All right. Please arrive ten minutes early to update your insurance information.`,
       q: [
         ['p3', 'Why is the woman calling?', ['To reschedule an appointment', 'To ask about a bill', 'To cancel her insurance', 'To apply for a job'], '“Can I come in later this week?”'],
-        ['p3', 'When will the woman visit the clinic?', ['Friday at 10:00 A.M.', 'Tomorrow at 3:00 P.M.', 'Tomorrow at 5:30 P.M.', 'Friday at 5:30 P.M.'], 'Bệnh nhân chọn bác sĩ Lin, thứ Sáu.'],
+        ['p3', 'When is the woman’s new appointment?', ['Friday at 10:00 A.M.', 'Tomorrow at 3:00 P.M.', 'Tomorrow at 5:30 P.M.', 'Friday at 5:30 P.M.'], 'Bệnh nhân chọn bác sĩ Lin, thứ Sáu.'],
         ['p3', 'What is the woman asked to do?', ['Arrive a little early', 'Bring a payment', 'Call back on Friday', 'See a different doctor'], '“Please arrive ten minutes early.”']
       ] },
     ['p5form', 'The marketing team worked ______ to finish the campaign on time.', ['diligently', 'diligent', 'diligence', 'more diligent'], 'Bổ nghĩa cho “worked”.'],

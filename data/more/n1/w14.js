@@ -28,7 +28,7 @@ Từ đó, mỗi lần nghe từ katakana trong cuộc họp, tôi thử nói l�
   ]
 });
 M('n1-14-4', {
-  s: [`Lý do chính: bán cơm trưa kiểu Nhật nên tên katakana không còn hợp.`, `Tên dài: có từ đầu, không phiền. Quán trùng tên: là tiệm tóc.`, `Biển cũ chỉ là lý do kèm: 〜し、ちょうどいいかな.`],
+  s: [`Lý do chính: bán cơm trưa kiểu Nhật nên tên katakana không còn hợp.`, `Tên dài: có từ đầu, không phiền. Quán tên na ná: là tiệm tóc.`, `Biển cũ chỉ là lý do kèm: 〜し、ちょうどいいかな.`],
   v: [`M:Nghe nói quán đổi tên à? Cất công làm tới mười năm rồi mà.
 F:Ừ. Từ tháng sau tôi định đổi sang tên chữ Hán.
 M:Tên bây giờ cũng bị nói là dài, khó nhớ nhỉ.
@@ -39,13 +39,13 @@ M:Ồ, không chỉ cà phê nữa.
 F:Đúng. Mà với tên katakana như bây giờ thì người ta đâu nhận ra là quán có món Nhật. Biển hiệu cũng cũ rồi, nên tôi nghĩ vừa hay.
 M:Ra vậy. Đổi cho hợp với nội dung.`],
   x: [
-    [`Bốn lý do trên bàn`, `Tên dài: loại bằng 困ってはいない. Trùng tên: loại bằng ううん. Biển cũ: có thật, nhưng chỉ ちょうどいい. Bán món Nhật: đi sau 実はね và nối với それで. Câu cuối của người nam, 中身に合わせるわけだ, tóm lại đúng lý do này.`],
+    [`Bốn lý do trên bàn`, `Tên dài: loại bằng 困ってはいない. Tên na ná: loại bằng ううん. Biển cũ: có thật, nhưng chỉ ちょうどいい. Bán món Nhật: đi sau 実はね và nối với それで. Câu cuối của người nam, 中身に合わせるわけだ, tóm lại đúng lý do này.`],
     [`わけだ là lời tóm tắt miễn phí`, `Khi người nghe đáp なるほど。〜わけだ, họ đang nói lại ý chính bằng lời của mình. Lỡ sót phần trước thì câu này cứu được bạn.`],
-    [`もの ở cuối câu`, `「あれは美容院だもの」: もの nêu lý do với giọng hiển nhiên, “đó là tiệm tóc mà”. Nó kéo theo ý “nên không liên quan”. Nghe もの là biết giả thiết trước đó bị bác.`]
+    [`もの ở cuối câu`, `「あれは美容院だもの」: もの nêu lý do với giọng hiển nhiên, “đó là tiệm tóc mà”. Nó kéo theo ý “nên không liên quan”. ううん bác giả thiết, còn もの nêu lý do bác.`]
   ]
 });
 M('n1-14-5', {
-  s: [`ネック điểm vướng, ルーズ lỏng lẻo, コンスタント đều đặn.`, `をよそに: mặc cho lo lắng, phản đối của người khác.`, `をものともせず: không ngại khó khăn, lời khen.`, `をものともせず không dùng cho chính mình.`],
+  s: [`ネック điểm vướng, ルーズ lỏng lẻo, コンスタント đều đặn.`, `をよそに: mặc cho lo lắng, phản đối của người khác.`, `をものともせず: không ngại khó khăn, lời khen.`, `をものともせず ít dùng cho chính mình.`],
   v: [`Bác tôi có một xưởng nhỏ trong phố, suốt thời gian dài không chịu dạy kỹ thuật của mình cho ai. “Bí quyết là báu vật của tiệm” là câu cửa miệng của bác. ［１］, ba năm trước, khi sức khỏe suy sụp mà chưa có người nối nghiệp, bác đột nhiên bắt đầu công khai cảnh làm việc bằng video. ［２］ nỗi lo của những người xung quanh, bác cho xem không tiếc gì, từ động tác tay tới cả những chuyện thất bại. Thế là những người trẻ xem video bắt đầu tìm tới từ khắp cả nước, và bây giờ có bốn người làm việc bên bác. Lúc đóng kín để giữ thì không ai tới, vậy mà vừa mở ra là người tụ lại. Báu vật dường như ［３］ cứ cất đi là được.`],
   x: [
     [`Hai mẫu “bất chấp”`, `<b>をよそに</b> gạt sang một bên cảm xúc của người khác: 親の反対をよそに. Có thể chê, có thể trung tính. <b>をものともせず</b> đối mặt với trở ngại và vượt qua: けがをものともせず. Danh từ đứng trước là lòng người hay là khó khăn, đó là chỗ để chọn.`],

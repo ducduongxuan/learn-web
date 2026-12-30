@@ -8,7 +8,7 @@ Web tĩnh (HTML/CSS/JS thuần) chạy trên **GitHub Pages**.
 |---|---|---|---|
 | N – JLPT N1 | Đỗ kỳ tháng 7/2027 | Mỗi ngày 15 phút, 28/12/2026 – 30/06/2027 | 185 |
 | P – PMP | Thi 12/06/2027 | T3, T5, T7 đến 20/3; sau đó T2, T4, T6 | 72 |
-| S – Scrum (PSM I) | Thi 21/03/2027 | T2, T4, T6 đến 19/3 | 36 |
+| S – Scrum (PSM I) | Thi 21/03/2027 | T2, T4, T6 đến 12/2; sau đó thêm T7, xong ngày 12/3 | 36 |
 | T – TOEIC L&R | 730+, thi 26/09/2027 | T3, T5 từ 23/3; từ 5/7 học 4 buổi/tuần | 72 |
 
 ## Cách hoạt động

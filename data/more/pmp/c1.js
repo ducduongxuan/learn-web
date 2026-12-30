@@ -18,7 +18,7 @@ M('pmp-02', {
 M('pmp-03', {
   s: [`Bảy miền: Governance, Scope, Schedule, Finance, Stakeholders, Resources, Risk.`, `Năm vùng trọng tâm chồng lên nhau và lặp lại, <b>không phải giai đoạn</b>.`, `Charter cho phép dự án tồn tại; business case nói vì sao nên làm.`],
   x: [
-    [`Giai đoạn và vùng trọng tâm khác nhau ra sao?`, `Giai đoạn chia theo công việc: thiết kế, xây dựng, lắp đặt. Vùng trọng tâm chia theo loại hoạt động quản lý: khởi động, lập kế hoạch, thực hiện, giám sát, đóng. Trong riêng giai đoạn thiết kế, bạn đã làm đủ cả năm loại hoạt động đó.`],
+    [`Giai đoạn và vùng trọng tâm khác nhau ra sao?`, `Giai đoạn chia theo công việc: thiết kế, xây dựng, lắp đặt. Vùng trọng tâm chia theo loại hoạt động quản lý: khởi động, lập kế hoạch, thực hiện, giám sát, đóng. Ngay trong một giai đoạn thiết kế, bạn có thể gặp cả năm loại hoạt động đó.`],
     [`Bốn tài liệu hay nhầm`, `<b>Business case</b>: có đáng làm không? <b>Charter</b>: được phép làm, ai phụ trách. <b>Project management plan</b>: làm bằng cách nào. <b>Baseline</b>: mốc đã duyệt để so sánh. Đọc câu hỏi, xác định người ta cần câu trả lời nào trong bốn câu, tài liệu sẽ tự hiện ra.`],
     [`Tên cũ hay tên mới?`, `Nhiều sách và đề luyện vẫn dùng tên cũ như Create WBS. Nội dung công việc gần như không đổi, nên hãy nhớ việc đó làm gì thay vì cố thuộc tên.`]
   ]

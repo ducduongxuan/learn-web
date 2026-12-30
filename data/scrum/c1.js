@@ -70,7 +70,7 @@ L('scrum-03', {
   ],
   q: [
     ['sth', 'Đâu là một trong 5 giá trị Scrum?', ['Courage', 'Transparency', 'Velocity', 'Efficiency'], 'Transparency là trụ cột, Velocity là chỉ số bổ trợ, Efficiency không có trong danh sách.'],
-    ['sth', 'Một Developer gặp khó suốt ba ngày nhưng không nói với ai. Giá trị nào thiếu rõ nhất?', ['Openness', 'Focus', 'Commitment', 'Respect'], 'Không chia sẻ khó khăn là thiếu cởi mở. Người đó vẫn đang tập trung và cam kết với việc của mình.'],
+    ['sth', 'Một Developer gặp khó suốt ba ngày nhưng không nói với ai. Giá trị nào thiếu rõ nhất?', ['Openness', 'Focus', 'Commitment', 'Respect'], 'Không chia sẻ khó khăn là thiếu cởi mở. Đề chưa cho biết gì về các giá trị còn lại.'],
     ['sth', 'Commitment trong Scrum nghĩa là nhóm cam kết hoàn thành mọi hạng mục đã chọn trong Sprint.', 'S', 'Nhóm cam kết đạt mục tiêu và hỗ trợ lẫn nhau. Phạm vi trong Sprint có thể được làm rõ và thương lượng lại với Product Owner.'],
     ['sth', 'Khi các giá trị Scrum được cả nhóm thể hiện, điều gì được tạo nên?', ['Lòng tin, và ba trụ cột trở nên sống động', 'Tốc độ tăng gấp đôi', 'Không còn cần Scrum Master', 'Ước lượng luôn chính xác'], 'Scrum Guide: các trụ cột "come to life building trust". Scrum không hứa về tốc độ hay độ chính xác của ước lượng.'],
     ['sth', 'Giám đốc yêu cầu Developers làm thêm một báo cáo không liên quan Sprint Goal ngay trong Sprint. Từ chối khéo và mời giám đốc trao đổi với Product Owner thể hiện rõ nhất giá trị nào?', ['Focus và Courage', 'Respect và Velocity', 'Openness và Inspection', 'Commitment và Adaptation'], 'Giữ việc của Sprint là Focus; dám nói điều khó với cấp trên là Courage. Velocity, Inspection và Adaptation không phải giá trị.']
@@ -90,7 +90,7 @@ L('scrum-04', {
       ['cohesive unit', 'một khối gắn kết', 'Tập trung vào một mục tiêu tại một thời điểm: Product Goal.']]]
   ],
   q: [
-    ['stm', 'Một Scrum Team thường có bao nhiêu người?', ['10 người trở xuống', 'Đúng 7 người', 'Từ 3 đến 9 Developers', 'Không quá 15 người'], 'Bản 2020 ghi "typically 10 or fewer people". Con số 3–9 Developers thuộc bản 2017 và là bẫy quen thuộc.'],
+    ['stm', 'Một Scrum Team thường có bao nhiêu người?', ['10 người trở xuống', 'Đúng 7 người', 'Từ 3 đến 9 Developers', 'Từ 11 đến 15 người'], 'Bản 2020 ghi "typically 10 or fewer people". Con số 3–9 Developers thuộc bản 2017 và là bẫy quen thuộc.'],
     ['stm', 'Cross-functional nghĩa là mỗi thành viên phải thành thạo mọi kỹ năng.', 'S', 'Yêu cầu đặt lên cả nhóm: gộp lại phải đủ kỹ năng. Từng người vẫn có thể có chuyên môn riêng.'],
     ['stm', 'Ai quyết định ai làm gì, khi nào và làm thế nào trong Scrum Team?', ['Chính Scrum Team', 'Scrum Master', 'Product Owner', 'Quản lý bộ phận'], 'Đây là định nghĩa của self-managing. Không ai bên ngoài giao việc cho từng người.'],
     ['stm', 'Ba Scrum Team cùng phát triển một sản phẩm. Họ nên có gì chung? (Chọn 3)', ['Product Goal', 'Product Backlog', 'Product Owner', 'Sprint Backlog', 'Scrum Master'], 'Một sản phẩm có một Product Goal, một Product Backlog, một Product Owner. Sprint Backlog là của từng nhóm; Scrum Master có thể chung hoặc riêng.', { m: 3 }],
@@ -118,7 +118,7 @@ L('scrum-05', {
     ['stm', 'Ai quyết định cách biến một hạng mục Product Backlog thành Increment?', ['Chỉ Developers', 'Scrum Master và Developers', 'Product Owner', 'Kiến trúc sư trưởng của công ty'], 'Scrum Guide: "No one else tells them how to turn Product Backlog items into Increments of value."'],
     ['stm', 'Trách nhiệm nào thuộc về Developers? (Chọn 2)', ['Lập Sprint Backlog', 'Tuân thủ Definition of Done để giữ chất lượng', 'Sắp thứ tự Product Backlog', 'Hủy Sprint khi cần'], 'Sắp thứ tự Product Backlog và hủy Sprint thuộc về Product Owner.', { m: 2 }],
     ['stm', 'Người thiết kế giao diện làm việc trong Scrum Team được gọi là gì theo Scrum Guide?', ['Developer', 'Designer', 'UX Lead', 'Thành viên hỗ trợ'], 'Ai góp phần tạo ra Increment đều là Developer, bất kể chuyên môn.'],
-    ['stm', 'Giữa Sprint, Developers thấy khối lượng nhiều hơn dự tính. Việc nên làm trước tiên là gì?', ['Trao đổi lại phạm vi với Product Owner', 'Kéo dài Sprint thêm vài ngày cho kịp', 'Nới lỏng Definition of Done một chút', 'Chờ đến Sprint Review rồi thông báo'], 'Phạm vi có thể làm rõ và thương lượng lại với Product Owner, miễn không gây hại Sprint Goal. Độ dài Sprint và chất lượng thì không được giảm.']
+    ['stm', 'Giữa Sprint, Developers thấy khối lượng nhiều hơn dự tính. Việc nên làm trước tiên là gì?', ['Trao đổi lại phạm vi với Product Owner', 'Kéo dài Sprint thêm vài ngày cho kịp', 'Nới lỏng Definition of Done một chút', 'Chờ đến Sprint Review rồi thông báo'], 'Phạm vi có thể làm rõ và thương lượng lại với Product Owner, miễn không gây hại Sprint Goal. Không đổi độ dài Sprint đang chạy và không hạ chất lượng.']
   ]
 });
 
@@ -137,7 +137,7 @@ L('scrum-06', {
   q: [
     ['stm', 'Ai có quyền quyết định cuối cùng về thứ tự Product Backlog?', ['Product Owner', 'Khách hàng lớn nhất', 'Developers', 'Scrum Master'], 'Muốn thay đổi thứ tự thì phải thuyết phục Product Owner. Cả tổ chức cần tôn trọng quyết định này.'],
     ['stm', 'Product Owner có thể nhờ Developers viết hạng mục Product Backlog.', 'Đ', 'Có thể giao việc, nhưng Product Owner vẫn là người chịu trách nhiệm.'],
-    ['stm', 'Giám đốc kinh doanh yêu cầu thẳng một Developer thêm tính năng. Developer nên làm gì?', ['Mời giám đốc trao đổi với Product Owner', 'Làm ngay vì đó là yêu cầu của lãnh đạo', 'Từ chối và không nói với ai', 'Đưa thẳng vào Sprint Backlog'], 'Không ai được bắt Developers làm theo một bộ yêu cầu khác. Mọi yêu cầu đi qua Product Owner.'],
+    ['stm', 'Giám đốc kinh doanh yêu cầu thẳng một Developer thêm tính năng. Developer nên làm gì?', ['Mời giám đốc trao đổi với Product Owner', 'Làm ngay vì đó là yêu cầu của lãnh đạo', 'Từ chối và không nói với ai', 'Đưa thẳng vào Sprint Backlog'], 'Không ai được bắt Developers làm theo một bộ yêu cầu khác. Người ngoài vẫn được trao đổi với Developers, nhưng muốn đổi Product Backlog thì phải thuyết phục Product Owner.'],
     ['stm', 'Vì sản phẩm lớn, công ty lập hội đồng 5 người cùng làm Product Owner. Nhận xét nào đúng?', ['Không đúng Scrum, vì Product Owner là một người', 'Đúng, nếu họ bỏ phiếu', 'Đúng, nếu có Scrum Master chủ trì', 'Không đúng, vì cần ít nhất 7 người'], 'Product Owner là một người, có thể đại diện ý muốn của hội đồng. Hội đồng đưa ý kiến, một người quyết định.'],
     ['spr', 'Thước đo nào phản ánh tốt nhất Product Owner đang làm tốt?', ['Giá trị sản phẩm mang lại cho người dùng', 'Số hạng mục nhóm hoàn thành mỗi Sprint', 'Số giờ làm việc thực tế của Developers', 'Số cuộc họp với các bên liên quan'], 'Trách nhiệm là tối đa hóa giá trị, không phải sản lượng. Làm nhiều tính năng ít người dùng không phải là tốt.']
   ]

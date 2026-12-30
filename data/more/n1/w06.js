@@ -2,13 +2,13 @@
 M('n1-06-1', {
   s: [`Chuỗi nghiên cứu: 仮説 → 検証 → 解明.`, `画期的 đột phá, 精密 chính xác, 模倣 bắt chước.`, `蓄積 tích lũy dần; 駆使 dùng thành thạo.`],
   x: [
-    [`Vì sao là 解明 chứ không phải 説明?`, `説明 là nói cho người khác hiểu điều mình đã biết. 解明 là tìm ra điều chưa ai biết: 原因を解明する. Đối tượng của 解明 thường là 原因, 謎, 仕組み.`],
+    [`Vì sao là 解明 chứ không phải 説明?`, `説明 là nói cho người khác hiểu điều mình đã biết. 解明 là làm sáng tỏ điều còn chưa rõ: 原因を解明する. Đối tượng của 解明 thường là 原因, 謎, 仕組み.`],
     [`駆使 không chỉ là “dùng”`, `Chữ 駆 là phi ngựa. 駆使 là điều khiển thành thạo, nhuần nhuyễn: 最新技術を駆使する, 三か国語を駆使する. Dùng bút viết bình thường thì không ai nói 駆使.`],
     [`模倣 có xấu không?`, `Không nhất thiết. 模倣から始まる là bắt đầu bằng việc học theo, nghĩa trung tính. Khi nói 模倣品 thì là hàng nhái. Đọc cả câu mới biết khen hay chê.`]
   ]
 });
 M('n1-06-2', {
-  s: [`べく: nhằm để, văn viết, vế sau là hành động của mình.`, `んがため: bằng mọi giá để đạt.`, `ことなしに: không làm V thì không được.`, `なくして: không có N thì không thành.`],
+  s: [`べく: nhằm để, văn viết, vế sau là hành động có chủ đích của cùng một người.`, `んがため: quyết đạt cho được mục đích.`, `ことなしに: không làm V thì không được.`, `なくして: không có N thì không thành.`],
   x: [
     [`Ba mức của “để”`, `合格する<b>ために</b>勉強する: trung tính. 合格す<b>べく</b>勉強した: trang trọng, như lời kể trong tiểu sử. 合格せ<b>んがために</b>: quyết liệt, có khi hy sinh thứ khác. する thành せんがため, còn べく có cả すべく và するべく.`],
     [`Cùng ý, khác từ đứng trước`, `努力<b>なくして</b>、成功はない: đứng trước là danh từ. 努力する<b>ことなしに</b>、成功はない: đứng trước là động từ. Nghĩa giống nhau, nên đề kiểm tra hình thức chứ không kiểm tra nghĩa.`],
@@ -39,7 +39,7 @@ F:Còn giá thì sao?
 M:Ừ thì, cái đó làm nhiều là sẽ giảm thôi.`],
   x: [
     [`Cách bác bỏ kiểu Nhật`, `Dốc: “chỉ ngày đầu”. Pin: “không tệ như tưởng” (思ったほどじゃない). Giá: “làm nhiều thì giảm” (まあ、そこは…). Không câu nào nói “không phải vấn đề đó”. Còn lại một chuyện chưa ai giải được: người vây quanh.`],
-    [`解決しないことには`, `〜ないことには nghĩa là “chừng nào chưa…”. Vế sau luôn phủ định. Khi ai nói 〜ないことには, họ đang chỉ ra điều kiện tiên quyết, cũng là vấn đề lớn nhất.`],
+    [`解決しないことには`, `〜ないことには nghĩa là “chừng nào chưa…”. Vế sau thường phủ định hoặc nói điều bất lợi. Khi ai nói 〜ないことには, họ đang chỉ ra điều kiện tiên quyết, cũng là vấn đề lớn nhất.`],
     [`笑い事じゃない`, `Người nữ đùa, người nam đáp “không phải chuyện cười”. Phản ứng nghiêm túc giữa cuộc trò chuyện vui là tín hiệu rằng đây mới là điều quan trọng.`]
   ]
 });
@@ -49,7 +49,7 @@ M('n1-06-5', {
 “Vứt đi thì dễ. Nhưng chúng tôi đánh số và giữ lại tất cả”, giám đốc nói. Một hôm, một nhân viên trẻ xem lại các bản hỏng cũ và nhận ra khác biệt rất nhỏ ở đường rãnh. Điều đó （2） đầu mối dẫn tới thành công.
 Chỉ nhìn vào một chiếc thành công, người ta gọi đó là “tia lóe sáng”. Nhưng （3） hai nghìn lần thất bại, tia lóe sáng ấy hẳn đã không ra đời.`],
   x: [
-    [`なしに, なくして, ことなしに`, `<b>許可なしに</b>入る: vào mà không có phép, chỉ mô tả cách làm. <b>信頼なくして</b>友情はない: thiếu lòng tin thì không thể có tình bạn, nói điều kiện sống còn. Vế sau của なくして luôn phủ định, của なしに thì không cần.`],
+    [`なしに, なくして, ことなしに`, `<b>許可なしに</b>入る: vào mà không có phép, chỉ mô tả cách làm. <b>信頼なくして</b>友情はない: thiếu lòng tin thì không thể có tình bạn, nói điều kiện sống còn. Vế sau của なくして thường phủ định hoặc nói là khó, của なしに thì không cần.`],
     [`べからず trong đời sống`, `Biển cũ ở đền chùa: 立ち入るべからず. Ngày nay hay viết 立入禁止. Câu nổi tiếng: 初心忘るべからず, đừng quên tấm lòng ban đầu. Nhớ câu này là nhớ được cách dùng.`],
     [`突き止める`, `突く là chọc, 止める là dừng: lần theo tới tận nơi và dừng lại ở đó. Dùng cho 原因, 居場所, 犯人. 見つける chỉ là tìm thấy, có thể tình cờ.`]
   ]
@@ -61,5 +61,5 @@ M('n1-06-6', {
 });
 M('n1-06-7', {
   s: [`Vる + べく/ことなしに/べからず; gốc ない + んがため; N + なくして/なしに.`, `仮説 → 検証 → 解明.`, `Câu hỏi tu từ cuối bài là khẳng định mềm.`],
-  x: [[`Bảng nối quan trọng hơn bảng nghĩa`, `Nhóm mẫu tuần này dịch ra tiếng Việt đều là “để” hoặc “không có… thì không”. Nếu chỉ nhớ nghĩa, bốn lựa chọn đều có vẻ đúng. Nhớ dạng của từ đứng trước thì chỉ còn một. Che cột “Mẫu” trong bảng ôn, nhìn cột đầu và nói ra mẫu, làm hai lượt.`]]
+  x: [[`Bảng nối quan trọng hơn bảng nghĩa`, `Nhiều mẫu tuần này dịch ra tiếng Việt đều là “để” hoặc “không có… thì không”. Nếu chỉ nhớ nghĩa, bốn lựa chọn đều có vẻ đúng. Nhớ dạng của từ đứng trước để loại bớt, rồi xét nghĩa của vế sau. Che cột “Mẫu” trong bảng ôn, nhìn cột đầu và nói ra mẫu, làm hai lượt.`]]
 });

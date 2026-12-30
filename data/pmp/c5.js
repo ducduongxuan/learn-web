@@ -15,7 +15,7 @@ L('pmp-37', {
     ['pr6', 'Tổng các gói công việc là 500 triệu, dự phòng rủi ro đã biết 50 triệu, management reserve 40 triệu. Cost baseline là bao nhiêu?', ['550 triệu', '590 triệu', '500 triệu', '540 triệu'], 'Cost baseline = 500 + 50. Cộng thêm management reserve mới thành ngân sách 590.'],
     ['pr6', 'Lúc khởi động, bạn đưa ước lượng sơ bộ 1 tỷ đồng. Khoảng hợp lý theo thông lệ là gì?', ['750 triệu đến 1,75 tỷ', '950 triệu đến 1,1 tỷ', '900 triệu đến 1,25 tỷ', '500 triệu đến 1,5 tỷ'], 'ROM: −25% đến +75%. Khoảng 950 triệu đến 1,1 tỷ là của ước lượng chi tiết.'],
     ['pr6', 'Công ty chỉ cấp tối đa 300 triệu mỗi quý, trong khi quý 2 cần 450 triệu. Nên làm gì?', ['Xem lại lịch để dời bớt hoạt động sang quý sau', 'Chi trước 450 triệu rồi giải trình khi quyết toán', 'Dùng management reserve để bù mà không cần xin', 'Bỏ bớt phạm vi quý 2 mà không cần báo ai'], 'Cân đối nhu cầu vốn với giới hạn cấp vốn bằng cách điều chỉnh lịch, rồi đưa qua quy trình nếu chạm baseline.'],
-    ['pr6', 'Một rủi ro đã có trong risk register xảy ra, chi phí xử lý bằng đúng mức dự phòng. Dùng nguồn nào?', ['Contingency reserve', 'Management reserve', 'Lợi nhuận của công ty', 'Yêu cầu khách hàng trả thêm'], 'Rủi ro đã biết dùng contingency reserve, quản lý dự án được quyền dùng.'],
+    ['pr6', 'Một rủi ro đã có trong risk register xảy ra, chi phí xử lý bằng đúng mức dự phòng. Dùng nguồn nào?', ['Contingency reserve', 'Management reserve', 'Lợi nhuận của công ty', 'Yêu cầu khách hàng trả thêm'], 'Rủi ro đã biết dùng contingency reserve, theo kế hoạch ứng phó và trong quyền hạn được giao.'],
     ['pr6', 'Chi phí thuê văn phòng chung của công ty phân bổ một phần cho dự án là loại chi phí nào?', ['Gián tiếp', 'Trực tiếp', 'Chìm', 'Cơ hội'], 'Chi phí dùng chung cho nhiều dự án là chi phí gián tiếp.']
   ]
 });
@@ -26,9 +26,9 @@ L('pmp-38', {
   k: [
     ['fig', '<svg viewBox="0 0 400 214" role="img" aria-label="Biểu đồ đường cong S: tại tháng 5, PV 100, AC 100, EV 80"><g stroke="var(--line)" stroke-width="1.5" fill="none"><path d="M44 14v164h342"/><path d="M214 14v164" stroke-dasharray="4 5"/></g><path d="M44 178C110 174 160 134 214 100S320 26 380 20" fill="none" stroke="var(--mut)" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M44 178C104 176 170 148 214 114" fill="none" stroke="var(--pmp)" stroke-width="4"/><path d="M44 178C90 172 150 126 214 90" fill="none" stroke="var(--no)" stroke-width="3"/><g font-size="12.5"><text x="206" y="80" font-weight="700" text-anchor="end">AC: đã chi</text><text x="222" y="126" font-weight="700">EV: giá trị đạt được</text><text x="312" y="66">PV: kế hoạch</text><text x="186" y="196">Hôm nay</text><text x="4" y="24">Chi phí</text><text x="342" y="196">Thời gian</text></g></svg>', 'EV nằm dưới cả PV và AC: vừa chậm vừa vượt chi.'],
     ['table', ['Ký hiệu', 'Nghĩa', 'Công thức'], [
-      ['PV', 'Giá trị theo kế hoạch tới hôm nay', '% kế hoạch × BAC'], ['EV', 'Giá trị phần đã làm xong', '% hoàn thành × BAC'], ['AC', 'Chi phí thực tế', 'số tiền đã chi'],
+      ['PV', 'Giá trị theo kế hoạch tới hôm nay', '% kế hoạch × BAC'], ['EV', 'Giá trị phần đã làm xong', '% hoàn thành × BAC'], ['AC', 'Chi phí thực tế', 'chi phí thực tế của phần việc đã làm'],
       ['CV / CPI', 'Chi phí', 'EV − AC / EV ÷ AC'], ['SV / SPI', 'Tiến độ', 'EV − PV / EV ÷ PV']]],
-    ['tip', 'Mọi công thức đều bắt đầu bằng <b>EV</b>. Kết quả âm hoặc nhỏ hơn 1 là <b>xấu</b>.'],
+    ['tip', 'Mọi công thức đều bắt đầu bằng <b>EV</b>. CV, SV <b>âm</b> là xấu; CPI, SPI <b>dưới 1</b> là xấu.'],
     ['terms', [
       ['EV (earned value)', 'giá trị đạt được', 'Phần việc xong, quy ra tiền theo kế hoạch.'],
       ['CPI', 'chỉ số hiệu quả chi phí', 'EV ÷ AC. Dưới 1 là vượt chi.'],
@@ -77,7 +77,7 @@ L('pmp-40', {
     ['terms', [
       ['cost of quality (CoQ)', 'chi phí chất lượng', 'Phòng ngừa + đánh giá + lỗi trong + lỗi ngoài.'],
       ['prevention', 'phòng ngừa', 'Giữ lỗi không vào quy trình.'],
-      ['grade', 'cấp hạng', 'Số lượng tính năng, độ cao cấp. Khác với chất lượng.']]]
+      ['grade', 'cấp hạng', 'Phân hạng những thứ cùng công dụng nhưng khác đặc tính kỹ thuật, ví dụ bản thường và bản cao cấp. Khác với chất lượng.']]]
   ],
   q: [
     ['pr7', 'Chi phí nào thuộc external failure?', ['Đổi hàng cho khách trong thời gian bảo hành', 'Đào tạo nhân viên trước khi sản xuất', 'Thuê phòng thí nghiệm thử mẫu', 'Làm lại chi tiết hỏng phát hiện trong xưởng'], 'Lỗi lọt tới khách hàng. Đào tạo là prevention, thử mẫu là appraisal, làm lại trong xưởng là internal failure.'],
@@ -150,7 +150,7 @@ L('pmp-43', {
     ['pr5', 'Yêu cầu rất rõ và không đổi, bên mua muốn ít rủi ro chi phí nhất. Chọn loại hợp đồng nào?', ['Firm fixed price', 'Cost plus fixed fee', 'Time and material', 'Cost plus award fee'], 'Với FFP, bên bán chịu mọi khoản vượt chi.'],
     ['pr5', 'Dự án nghiên cứu vật liệu mới, chưa ai biết cần bao nhiêu công sức. Loại hợp đồng nào phù hợp?', ['Cost reimbursable', 'Firm fixed price', 'Fixed price incentive', 'Đơn đặt hàng'], 'Phạm vi chưa rõ thì bên bán khó báo giá cố định, hoặc sẽ cộng dự phòng rất cao.'],
     ['pr5', 'Bên mua chịu rủi ro chi phí lớn nhất ở loại hợp đồng nào?', ['CPFF', 'FFP', 'FPIF', 'T&M có mức trần'], 'Bên mua trả mọi chi phí hợp lệ cộng một khoản phí cố định, bên bán ít động lực tiết kiệm.'],
-    ['pr5', 'Cần mua 200 máy tính cùng cấu hình tiêu chuẩn. Nên gửi tài liệu nào?', ['RFQ', 'RFP', 'RFI', 'SOW chi tiết 50 trang'], 'Hàng tiêu chuẩn chỉ cần so giá.'],
+    ['pr5', 'Cần mua 200 máy tính cùng cấu hình tiêu chuẩn. Nên gửi tài liệu nào?', ['RFQ', 'RFP', 'RFI', 'SOW chi tiết 50 trang'], 'Cấu hình đã rõ thì chỉ cần xin báo giá để so sánh, chưa cần đề xuất giải pháp.'],
     ['pr5', 'Hợp đồng CPIF: chi phí mục tiêu 100, phí mục tiêu 10, chia phần tiết kiệm 80/20 (bên mua/bên bán). Chi phí thực tế 90. Bên mua trả tổng cộng bao nhiêu?', ['102', '100', '110', '108'], 'Tiết kiệm 10, bên bán được 20% là 2. Phí = 10 + 2 = 12. Tổng = 90 + 12 = 102.']
   ]
 });
@@ -160,7 +160,7 @@ L('pmp-44', {
   g: ['Xử lý khi nhà cung cấp làm không đạt', 'Biết các dạng hợp đồng hợp với agile'],
   k: [
     ['flow', ['Lập kế hoạch mua', 'Mời thầu, đánh giá', 'Đàm phán, ký', 'Theo dõi, nghiệm thu', 'Đóng hợp đồng']],
-    ['ul', ['Đánh giá bằng <b>tiêu chí có trọng số</b> đã công bố trước, không chỉ dựa vào giá.', 'Đàm phán hướng tới lợi ích hai bên và quan hệ lâu dài.', 'Khi có tranh chấp: <b>đọc lại hợp đồng</b> trước. Ưu tiên thương lượng, rồi hòa giải, trọng tài, cuối cùng mới kiện.', 'Hợp đồng là văn bản pháp lý: muốn thay đổi phải bằng <b>văn bản</b>.']],
+    ['ul', ['Đánh giá bằng <b>tiêu chí có trọng số</b> đã công bố trước, không chỉ dựa vào giá.', 'Đàm phán hướng tới lợi ích hai bên và quan hệ lâu dài.', 'Khi có tranh chấp: <b>đọc lại hợp đồng</b> trước. Ưu tiên thương lượng. Không xong thì theo cơ chế ghi trong hợp đồng: hòa giải, rồi trọng tài hoặc tòa án.', 'Hợp đồng là văn bản pháp lý: muốn thay đổi phải bằng <b>văn bản</b>.']],
     ['table', ['Hợp đồng hợp agile', 'Ý chính'], [['Giá cố định theo từng phần tăng trưởng', 'Trả tiền sau mỗi phần dùng được'], ['T&M có mức trần', 'Linh hoạt phạm vi, giới hạn chi'], ['Có quyền kết thúc sớm', 'Dừng khi đã đủ giá trị'], ['Đổi phạm vi cùng quy mô', 'Thay việc cũ bằng việc mới cùng cỡ mà không tốn thêm']]],
     ['terms', [
       ['claim', 'khiếu nại hợp đồng', 'Yêu cầu bồi thường hoặc thay đổi mà hai bên chưa thống nhất.'],
@@ -170,7 +170,7 @@ L('pmp-44', {
   q: [
     ['pr5', 'Nhà thầu nói một việc không nằm trong hợp đồng, bạn thì nghĩ là có. Nên làm gì đầu tiên?', ['Xem lại điều khoản và SOW trong hợp đồng', 'Ngừng thanh toán cho đến khi họ làm', 'Gửi vụ việc sang phòng pháp chế để khởi kiện', 'Tự làm phần đó để kịp tiến độ'], 'Hợp đồng là căn cứ. Sau khi rõ điều khoản mới thương lượng.'],
     ['pr5', 'Nhà cung cấp giao trễ ba lần liên tiếp. Bước tiếp theo hợp lý nhất?', ['Họp với họ, xem dữ liệu hiệu suất và thống nhất cách khắc phục', 'Chấm dứt hợp đồng ngay trong ngày để giữ tiến độ dự án', 'Chấp nhận vì đổi nhà cung cấp mất nhiều thời gian hơn', 'Giảm số lần kiểm tra để họ có thêm thời gian giao hàng'], 'Đánh giá hiệu suất và xử lý theo hợp đồng. Chấm dứt là bước sau khi đã thử khắc phục.'],
-    ['pr5', 'Bạn muốn dùng agile với một nhà thầu nhưng vẫn cần giới hạn chi phí. Loại hợp đồng nào hợp?', ['Time and material có mức trần', 'Giá cố định cho toàn bộ phạm vi chốt trước', 'Hoàn chi phí không giới hạn', 'Thỏa thuận miệng dựa trên lòng tin'], 'Phạm vi linh hoạt, chi phí có trần. Giá cố định cho phạm vi chốt trước trái với tinh thần agile.'],
+    ['pr5', 'Bạn muốn dùng agile với một nhà thầu nhưng vẫn cần giới hạn chi phí. Loại hợp đồng nào hợp?', ['Time and material có mức trần', 'Giá cố định cho toàn bộ phạm vi chốt trước', 'Hoàn chi phí không giới hạn', 'Thỏa thuận miệng dựa trên lòng tin'], 'Phạm vi linh hoạt, chi phí có trần. Hợp đồng giá cố định cho toàn bộ phạm vi chốt trước khiến việc thay đổi khó hơn.'],
     ['pr5', 'Hai nhà thầu gần bằng điểm. Một nhà thầu là công ty của em họ bạn. Nên làm gì?', ['Khai báo quan hệ và rút khỏi việc chấm thầu', 'Loại công ty của em họ để tránh dị nghị', 'Vẫn chấm vì bạn tự tin là mình công bằng', 'Chọn công ty em họ vì hiểu rõ năng lực của họ'], 'Xung đột lợi ích phải được khai báo. Tự ý loại cũng không công bằng với nhà thầu đó.'],
     ['pr5', 'Trước khi đóng hợp đồng, cần làm những gì? (Chọn 3)', ['Xác nhận sản phẩm đã được nghiệm thu', 'Giải quyết các khiếu nại còn lại', 'Thanh toán lần cuối và lưu hồ sơ', 'Ký hợp đồng tiếp theo với cùng nhà thầu', 'Đổi điều khoản hợp đồng đã ký'], 'Đóng hợp đồng cần xác nhận hai bên đã hoàn thành nghĩa vụ.', { m: 3 }]
   ]
@@ -192,7 +192,7 @@ L('pmp-45', {
   q: [
     ['pr9', 'Báo cáo tháng nào cũng ghi "xanh", đến tháng cuối bỗng chuyển "đỏ". Nguyên nhân nhiều khả năng nhất?', ['Chỉ số không phản ánh thực tế hoặc nhóm ngại báo xấu', 'Rủi ro luôn xảy ra ở tháng cuối của mọi dự án', 'Nhà tài trợ đọc báo cáo không kỹ', 'Phần mềm báo cáo bị lỗi hiển thị màu'], 'Cần chỉ số khách quan, báo trước được, và môi trường an toàn để nói thật.'],
     ['pr9', 'Đâu là leading indicator?', ['Số trở ngại đang mở tăng dần mỗi ngày', 'Tổng chi phí vượt khi kết thúc dự án', 'Số lỗi khách hàng đã báo quý trước', 'Ngày kết thúc thực tế của giai đoạn 1'], 'Chỉ số báo trước cho phép hành động sớm. Ba chỉ số kia là chuyện đã rồi.'],
-    ['pr9', 'Hai kỹ sư làm theo hai phiên bản bản vẽ khác nhau. Điều gì còn yếu?', ['Quản lý cấu hình và phiên bản tài liệu', 'Quản lý xung đột trong nhóm', 'Kế hoạch dự phòng rủi ro', 'Ước lượng chi phí'], 'Phải có một nguồn chính thức, đúng phiên bản, ai cũng truy cập được.'],
+    ['pr9', 'Hai kỹ sư làm theo hai phiên bản bản vẽ khác nhau. Điều gì còn yếu?', ['Quản lý cấu hình và phiên bản tài liệu', 'Quản lý xung đột trong nhóm', 'Kế hoạch dự phòng rủi ro', 'Ước lượng chi phí'], 'Phải có một nguồn chính thức, đúng phiên bản, và người cần dùng thì truy cập được.'],
     ['pr9', 'Nhà tài trợ hỏi "dự án sao rồi?". Câu trả lời nào hữu ích nhất?', ['Đang chậm 5 ngày ở phần giấy phép, cần được duyệt phương án B', 'Mọi việc vẫn ổn, nhóm đang cố gắng hết sức từng ngày', 'Đã họp 12 lần, gửi 40 email, hoàn thành 3 báo cáo', 'Đã xong 63,7% theo số giờ ghi nhận trên hệ thống'], 'Có tình trạng, nguyên nhân và quyết định cần đưa ra.'],
     ['pr9', 'Nhóm mất 6 giờ mỗi tuần để cập nhật một báo cáo không ai dùng. Nên làm gì?', ['Xác nhận với người nhận rồi bỏ hoặc thay báo cáo đó', 'Tiếp tục vì kế hoạch giao tiếp có ghi báo cáo này', 'Giao cho người mới để đỡ tốn thời gian của nhóm', 'Tự động gửi báo cáo cũ lặp lại mỗi tuần'], 'ECO: liên tục đánh giá hiệu quả của việc quản lý tài liệu. Bỏ thì cũng cần báo và cập nhật kế hoạch.']
   ]
@@ -222,7 +222,7 @@ L('pmp-46', {
 L('pmp-47', {
   t: 'Kiểm tra 5: miền Process', mode: 'test', lim: 20, pick: 6,
   g: ['Đạt từ 75% ở miền chiếm 41% đề', 'Tính nhanh EVM không nhìn công thức'],
-  k: [['tip', 'Câu EVM: viết ngay ra nháp ba số <b>PV, EV, AC</b>. Có đủ ba số thì mọi câu hỏi chỉ là cộng trừ nhân chia.']],
+  k: [['tip', 'Câu EVM: viết ngay ra nháp ba số <b>PV, EV, AC</b>. Đủ ba số là tính được CV, SV, CPI, SPI. Câu dự báo cần thêm BAC và giả định về phần còn lại.']],
   q: [
     ['pr6', 'BAC 500, hoàn thành 60%, đã chi 250, kế hoạch 50%. CPI và SPI là bao nhiêu?', ['CPI 1,2 và SPI 1,2', 'CPI 0,83 và SPI 0,83', 'CPI 1,2 và SPI 0,83', 'CPI 0,83 và SPI 1,2'], 'EV = 300, PV = 250, AC = 250. Cả hai đều 300 ÷ 250 = 1,2: tiết kiệm và nhanh.'],
     ['pr7', 'Đào tạo nhóm về quy trình hàn mới trước khi thi công thuộc loại chi phí chất lượng nào?', ['Prevention', 'Appraisal', 'Internal failure', 'External failure'], 'Ngăn lỗi trước khi xảy ra.'],

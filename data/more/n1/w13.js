@@ -60,5 +60,5 @@ M('n1-13-6', {
 });
 M('n1-13-7', {
   s: [`Năm mẫu có ばかり: nhìn chữ đứng ngay trước.`, `Động từ ghép: nghĩa nằm ở mảnh sau.`, `Bài dài kể hai chuyện: tìm điểm chung ở đoạn áp chót.`],
-  x: [[`Phân biệt ばかり trong một phút`, `Trước ばかり là câu trích, có と: “như thể nói”. Là ん (言わんばかりに): “gần như sắp”. Là た mà sau không có に: “vừa mới”. Là thể thường mà sau có に: “chỉ vì” (知識があるばかりに). Là て: “suốt ngày chỉ”. Đọc đúng hai chữ quanh ばかり là đủ, không cần dịch cả câu.`]]
+  x: [[`Phân biệt ばかり trong một phút`, `Trước ばかり là câu trích, có と: “như thể nói”. Là ん (言わんばかりに): “gần như sắp”. Là た mà sau không có に: “vừa mới”. Là thể thường mà sau có に: “chỉ vì” (知識があるばかりに). Là て: “suốt ngày chỉ”. Đọc hai chữ quanh ばかり để khoanh vùng, rồi kiểm lại bằng nghĩa cả câu.`]]
 });

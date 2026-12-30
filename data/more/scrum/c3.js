@@ -8,7 +8,7 @@ M('scrum-16', {
   ]
 });
 M('scrum-17', {
-  s: [`Refinement là hoạt động <b>liên tục</b>, không phải sự kiện chính thức, không có timebox.`, `Hạng mục sẵn sàng khi nhóm có thể đưa nó tới Done trong một Sprint.`, `Developers ước lượng; Product Owner giải thích và cân nhắc đánh đổi.`, `User story và story point là tùy chọn.`],
+  s: [`Refinement là hoạt động <b>liên tục</b>, không phải sự kiện chính thức, không có timebox.`, `Hạng mục sẵn sàng khi nhóm có thể đưa nó tới Done trong một Sprint.`, `Developers ước lượng; Product Owner giúp họ hiểu hạng mục và chọn phương án đánh đổi.`, `User story và story point là tùy chọn.`],
   x: [
     [`Vì sao không làm rõ hết ngay từ đầu?`, `Việc ở cuối danh sách có thể sáu tháng nữa mới làm, hoặc không bao giờ làm. Bỏ công mô tả chi tiết cho nó là lãng phí. Vì vậy việc ở trên cùng thì nhỏ và rõ, việc ở dưới thì to và mờ. Giống chuyến đi xa: ngày mai cần biết giờ tàu, tuần sau chỉ cần biết đi tỉnh nào.`],
     [`Cách chia nhỏ tốt`, `Chia theo lát mỏng mà mỗi lát người dùng vẫn dùng được: “trả bằng thẻ”, rồi “trả bằng ví điện tử”. Tránh chia theo tầng kỹ thuật như “làm cơ sở dữ liệu”, rồi “làm giao diện”, vì từng phần riêng lẻ không dùng được.`],
@@ -19,7 +19,7 @@ M('scrum-18', {
   s: [`Sprint Backlog = Sprint Goal (why) + hạng mục được chọn (what) + kế hoạch (how).`, `Do Developers lập và cập nhật suốt Sprint.`, `Sprint Goal tốt nói về <b>kết quả</b>, để ngỏ cách làm.`],
   x: [
     [`Mục tiêu tốt cứu nhóm khi có biến cố`, `Giữa Sprint, một phần việc khó hơn dự kiến gấp đôi. Nếu mục tiêu là “làm xong 12 hạng mục”, nhóm coi như thất bại. Nếu mục tiêu là “khách mới tự mở được tài khoản”, nhóm có thể đổi cách làm mà vẫn đạt. Mục tiêu cố định, con đường linh hoạt.`],
-    [`Ai được thêm việc vào Sprint Backlog?`, `Chỉ Developers, vì đó là kế hoạch của họ. Khi phát hiện việc cần làm thêm để đạt mục tiêu, họ tự thêm vào. Khi thấy việc thừa, họ bỏ đi. Người khác muốn thêm thì phải trao đổi, không tự ghi vào.`],
+    [`Ai được thêm việc vào Sprint Backlog?`, `Chỉ Developers, vì đó là kế hoạch của họ. Khi phát hiện việc cần làm thêm để đạt mục tiêu, họ tự thêm vào. Khi thấy một việc trong kế hoạch là thừa, họ bỏ đi; còn muốn bớt cả hạng mục đã chọn thì thương lượng với Product Owner. Người khác muốn thêm thì phải trao đổi, không tự ghi vào.`],
     [`Cách thử một Sprint Goal`, `Hỏi: “Nếu chỉ đạt đúng điều này, Sprint có đáng không?”. Nếu câu trả lời là có thì mục tiêu tốt. Nếu phải ghép ba câu bằng chữ “và”, có lẽ đó là danh sách việc.`]
   ]
 });
@@ -35,7 +35,7 @@ M('scrum-20', {
   s: [`DoD là mô tả chung về “thế nào là xong”, áp dụng cho mọi hạng mục.`, `Tiêu chí chấp nhận thì riêng cho từng hạng mục.`, `Chuẩn của tổ chức là mức tối thiểu; nhóm có thể khắt khe hơn.`, `Nhiều nhóm chung sản phẩm thì chung một DoD.`],
   x: [
     [`Chuyện gì xảy ra khi không có DoD?`, `Lập trình viên nói “xong” nghĩa là đã viết mã. Người kiểm thử hiểu “xong” là đã thử hết. Product Owner hiểu “xong” là khách dùng được ngày mai. Ba người dùng cùng một từ cho ba thực trạng khác nhau, và kế hoạch vỡ. DoD buộc cả ba hiểu giống nhau, nên nó là công cụ <b>minh bạch</b>.`],
-    [`Phân biệt nhanh`, `Hỏi: “Điều này có đúng cho mọi hạng mục không?”. “Đã rà soát mã” đúng cho mọi việc nên thuộc DoD. “Khóa tài khoản sau ba lần sai mật khẩu” chỉ đúng cho màn hình đăng nhập nên là tiêu chí chấp nhận.`],
+    [`Phân biệt nhanh`, `Hỏi: “Điều này có đúng cho mọi hạng mục không?”. “Mọi thay đổi mã đã được rà soát” áp dụng chung nên nhóm phần mềm thường đưa vào DoD. “Khóa tài khoản sau ba lần sai mật khẩu” chỉ đúng cho màn hình đăng nhập nên là tiêu chí chấp nhận.`],
     [`Áp lực kịp hạn`, `Khi trễ, có người đề nghị “tạm bỏ kiểm thử, Sprint sau làm bù”. Đừng chọn đáp án đó. Hạng mục chưa đạt DoD thì chưa xong, hãy đưa lại vào Product Backlog và nói rõ tình trạng.`]
   ]
 });

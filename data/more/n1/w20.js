@@ -2,7 +2,7 @@
 M('n1-20-1', {
   s: [`概念 khái niệm, 本質 bản chất, 前提 điều coi như đúng sẵn.`, `必然 tất yếu, 普遍 đúng ở mọi nơi, 妥当 hợp lý.`, `矛盾 hai điều chọi nhau; 錯覚 tưởng nhầm.`, `Các từ này báo trước hướng lập luận của bài đọc.`],
   x: [
-    [`Bốn từ, bốn biển chỉ đường`, `Thấy <b>前提</b>: tác giả sắp hỏi “điều ai cũng tin có đúng không?”. Thấy <b>錯覚</b>: điều vừa nói là nhầm, sự thật ở câu sau. Thấy <b>本質</b>: sắp tới ý chính. Thấy <b>矛盾</b>: sắp có lời giải thích. Đây là lý do nên học kỹ nhóm từ này hơn các nhóm khác.`],
+    [`Bốn từ, bốn biển chỉ đường`, `Thấy <b>前提</b>: xem tác giả có sắp hỏi “điều ai cũng tin có đúng không?”. Thấy <b>錯覚</b>: điều vừa nói là nhầm, sự thật ở câu sau. Thấy <b>本質</b>: sắp tới ý chính. Thấy <b>矛盾</b>: sắp có lời giải thích. Đây là lý do nên học kỹ nhóm từ này hơn các nhóm khác.`],
     [`必然, 当然, 偶然`, `<b>当然</b>: đương nhiên theo lẽ thường. <b>必然</b>: không thể khác, do nguyên nhân dẫn tới. <b>偶然</b>: tình cờ, trái nghĩa với 必然. 普遍 khác 不変 (không đổi), dù cùng đọc ふへん.`]
   ]
 });

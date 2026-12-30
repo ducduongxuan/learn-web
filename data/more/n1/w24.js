@@ -1,17 +1,17 @@
 /* Giảng thêm: N1 tuần 24 */
 M('n1-24-1', {
-  s: [`把握する không dùng cho vật cầm tay: tay vịn thì つかむ.`, `閑静 tả nơi ở, không tả tính người.`, `滞る là tự động từ: 仕事が滞る.`, `甚だしい chê, 目覚ましい khen; 還元 không phải 返却.`],
+  s: [`把握する ngày nay hầu như chỉ dùng với tình hình, nội dung: tay vịn thì つかむ.`, `閑静 tả nơi ở, không tả tính người.`, `滞る là tự động từ: 仕事が滞る.`, `甚だしい chê, 目覚ましい khen; 還元 không phải 返却.`],
   x: [
     [`Quy trình cho câu 用法`, `Bước 1: từ này là danh từ, tính từ hay động từ, tự hay tha? Bước 2: nó tả cái gì, người, vật hay việc? Bước 3: khen hay chê? Đi qua ba bước thường loại được cả ba câu sai mà không cần dịch hết.`],
-    [`Mẹo thay từ`, `Với mỗi câu, thử thay bằng một từ dễ có nghĩa đó. 本を図書館に<b>還元</b>する → “trả lại lợi ích”? Không hợp, đúng ra là 返す, 返却する. Nếu câu nghe đúng với <b>một từ khác</b>, đó là câu sai cố ý.`],
+    [`Mẹo thay từ`, `Với mỗi câu, thử thay bằng một từ dễ có nghĩa đó. 本を図書館に<b>還元</b>する → “trả lại lợi ích”? Không hợp, đúng ra là 返す, 返却する. Câu chỉ đúng khi thay bằng một từ khác thì là câu sai cố ý.`],
     [`Từ gần chữ Hán Việt càng phải cẩn thận`, `Người Việt có lợi thế đoán nghĩa, nhưng dễ dùng sai phạm vi. 還元 đọc là “hoàn nguyên”, nghe như trả lại, nên dễ gắn với sách thư viện. Trong tiếng Nhật nó dùng cho lợi nhuận, điểm thưởng: 利益を社会に還元する.`]
   ]
 });
 M('n1-24-2', {
-  s: [`Cảm xúc: を禁じ得ない, といったらない, 極まりない, の至り, てやまない.`, `Buộc phải: を余儀なくされる, ずにはすまない, ずにはおかない.`, `Không cần: までもない, にはあたらない, までのことだ.`, `Đánh giá: に足る, てしかるべきだ, に堪えない, まじき.`],
+  s: [`Cảm xúc: を禁じ得ない, といったらない, 極まりない, の至り, てやまない.`, `Buộc phải: を余儀なくされる, ずにはすまない, ずにはおかない.`, `Không cần: までもない, にはあたらない. Cùng lắm thì làm: までのことだ.`, `Đánh giá: に足る, てしかるべきだ, に堪えない, まじき.`],
   x: [
-    [`Hai câu hỏi cho nhóm “buộc phải”`, `Ai ép? Hoàn cảnh ép: を余儀なくされる. Lương tâm, đạo lý ép: ずにはすまない. Còn ずにはおかない thì không ai ép, mà là sự vật có sức mạnh khiến điều đó xảy ra.`],
-    [`Hai câu hỏi cho nhóm “không cần”`, `説明する<b>までもない</b>: vì đã quá rõ. 驚く<b>にはあたらない</b>: vì chuyện không đáng tới mức đó. やり直す<b>までのことだ</b>: vì có cách khác, đơn giản. Lý do vì sao không cần sẽ quyết định mẫu.`],
+    [`Hai câu hỏi cho nhóm “buộc phải”`, `Ai ép? Hoàn cảnh ép: を余儀なくされる. Lương tâm, đạo lý ép: ずにはすまない. Còn ずにはおかない là sức mạnh tất yếu gây ra điều đó, hoặc quyết tâm làm cho bằng được.`],
+    [`Hai câu hỏi cho nhóm “không cần”`, `説明する<b>までもない</b>: vì đã quá rõ. 驚く<b>にはあたらない</b>: vì chuyện không đáng tới mức đó. Riêng やり直す<b>までのことだ</b> không phải “không cần” mà là “thì chỉ việc làm lại thôi”.`],
     [`Đuôi giống, nghĩa khác`, `に堪えない (nghe không nổi) và に忍びない (không nỡ) đều là “không chịu được”. Một bên vì khó chịu, một bên vì thương. に足る và に堪える thì gần nghĩa nhau: đáng để. 鑑賞に堪える作品 là tác phẩm đáng thưởng thức.`]
   ]
 });
@@ -22,7 +22,7 @@ M('n1-24-3', {
 Trung bình thì tiện. Nhưng nếu chỉ nhìn trung bình, một quán hợp miệng tất cả mà không đọng lại trong trí nhớ của ai và quán ăn này sẽ đứng ngang nhau với cùng số điểm. Con số giống nhau mà bên trong thì trái lại hoàn toàn đối nghịch.
 Tôi hỏi thử ông chủ có tính làm gì để tăng sao không. “Giảm lượng đi và ngồi im thì chắc được bốn sao đấy.” Nói rồi, ông đặt đĩa dưa muối mà tôi không gọi xuống trước mặt tôi. “Nhưng làm thế thì anh đâu có tới nữa, đúng không?”`],
   x: [
-    [`Vẽ hai biểu đồ`, `Quán A: ai cũng cho 3–4 sao. Quán này: một nửa 5 sao, một nửa 2 sao. Trung bình bằng nhau. Bài nói rằng con số tóm tắt làm mất hình dạng thật. Ý này rất gần bài đếm bước chân tuần 8.`],
+    [`Vẽ hai biểu đồ`, `Thử lấy ví dụ: quán A có nửa số khách cho 3 sao, nửa cho 4 sao; quán B nửa cho 5 sao, nửa cho 2 sao. Cả hai đều trung bình 3,5. Bài nói rằng con số tóm tắt làm mất hình dạng thật. Ý này rất gần bài đếm bước chân tuần 8.`],
     [`Giải mã câu cuối`, `あんたは来ないだろう？ là câu hỏi mà không cần trả lời. Đĩa dưa không gọi chính là “lượng nhiều, hay bắt chuyện”, thứ người khác chê. Ông biết người kể thích điều đó. Ý: thà được một số người yêu thích thật sự còn hơn được mọi người chấp nhận.`],
     [`どころか và にすぎない`, `気にする<b>どころか</b>…笑っている: không những không lo mà còn ngược lại. 割った結果<b>にすぎない</b>: chẳng qua chỉ là kết quả phép chia. Hai mẫu này không thuộc N1 nhưng luôn đứng ở chỗ quan trọng.`]
   ]
@@ -62,6 +62,6 @@ F:Hóa ra chủ mới là người buồn.`],
   x: [[`Câu trả lời lật vai`, `Người nữ đoán chó buồn, người nam đáp いや. Nghe tới 留守番 mà chọn ngay “chó buồn khi ở nhà” là sai. Phải nghe thêm 「こっちがだめなんだよ」: こっち là “phía tôi”. Bài thiệp cũng vậy: “liên lạc bằng email” nghe tiện, nhưng sự thật là chưa bao giờ có email nào.`]]
 });
 M('n1-24-7', {
-  s: [`Mẫu cuối câu: xếp theo nhóm cảm xúc, buộc phải, không cần, đánh giá.`, `用法: loại đối tượng, tự tha động từ, khen chê.`, `Hai tuần tới: thi thử rút gọn, kèm một đề mẫu đầy đủ.`],
+  s: [`Mẫu cuối câu: xếp theo nhóm cảm xúc, buộc phải, không cần, đánh giá.`, `用法: loại đối tượng, tự tha động từ, khen chê.`, `Hai tuần tới: thi thử rút gọn, kèm hai đề đầy đủ vào Chủ nhật.`],
   x: [[`Chuẩn bị cho thi thử`, `Ba điều nên chốt trước: làm phần đọc theo thứ tự nào, mỗi dạng bao nhiêu phút, và khi hết giờ thì tô thế nào. Quyết trước ở nhà thì trong phòng thi không mất sức suy nghĩ. Hai tuần thi thử là để kiểm tra <b>kế hoạch</b> đó, không chỉ để lấy điểm.`]]
 });

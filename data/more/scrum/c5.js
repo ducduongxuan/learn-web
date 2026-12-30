@@ -16,11 +16,11 @@ M('scrum-34', {
   x: [[`Quy trình ba bước cho câu tình huống`, `Một, ai đang gặp vấn đề và vấn đề thuộc quyền của ai? Hai, đáp án nào lấy mất quyền đó thì loại. Ba, trong các đáp án còn lại, cái nào làm nhóm mạnh lên về lâu dài? Ví dụ Developers xin Scrum Master quyết công nghệ: quyền thuộc Developers, nên Scrum Master giúp họ thảo luận rồi tự chọn.`]]
 });
 M('scrum-35', {
-  s: [`Nhóm: 10 người trở xuống, không phải 3–9.`, `Cải tiến từ Retrospective: <i>may</i> đưa vào Sprint Backlog.`, `Sprint Goal: cả Scrum Team xác định. DoD: Scrum Team tạo, Developers tuân thủ.`, `Accountabilities, không phải roles.`],
-  x: [[`Vì sao hay nhầm hai bản?`, `Phần lớn bài viết và đề luyện trên mạng ra đời trước tháng 11/2020. Khi luyện đề ngoài, nếu thấy “Development Team”, “servant-leader” hay “self-organizing” làm đáp án đúng, đó là đề cũ. Hãy đối chiếu với Scrum Guide 2020 thay vì học thuộc đáp án đó.`]]
+  s: [`Scrum Team thường có 10 người trở xuống; 3–9 là số Developers trong bản 2017.`, `Cải tiến từ Retrospective: <i>may</i> đưa vào Sprint Backlog.`, `Sprint Goal: cả Scrum Team xác định. DoD: Scrum Team tạo, Developers tuân thủ.`, `Accountabilities, không phải roles.`],
+  x: [[`Vì sao hay nhầm hai bản?`, `Phần lớn bài viết và đề luyện trên mạng ra đời trước tháng 11/2020. Khi luyện đề ngoài, nếu đề coi “Development Team” là một nhóm riêng, hoặc dùng “servant-leader”, “self-organizing” theo câu chữ bản 2017, rất có thể đó là đề cũ. Hãy đối chiếu với Scrum Guide 2020 thay vì học thuộc đáp án đó.`]]
 });
 M('scrum-36', {
-  s: [`Điểm đạt 85%, tức 68 trên 80 câu.`, `Đạt từ 90% ở hai lần liền và 100% ổn định ở Scrum Open rồi hãy thi.`, `Không để trống câu nào; đánh dấu câu khó để quay lại.`],
+  s: [`Điểm đạt 85%, tức khoảng 68 trên 80 câu.`, `Đạt từ 90% ở hai lần liền và 100% ổn định ở Scrum Open rồi hãy thi.`, `Không để trống câu nào; đánh dấu câu khó để quay lại.`],
   x: [
     [`Nếu lần này chưa đạt 90%`, `Đừng làm lại ngay, vì bạn sẽ nhớ đáp án. Hãy đọc lại Scrum Guide một lượt, dọn sổ câu sai, để hai ba ngày rồi làm lại. Ngày thi có thể dời; mỗi lượt mua chỉ thi được một lần.`],
     [`Chiến thuật 60 phút`, `Vòng một đi hết 80 câu trong khoảng 45 phút, câu nào phân vân thì chọn tạm và đánh dấu. Vòng hai dùng 15 phút còn lại cho câu đã đánh dấu. Chỉ đổi đáp án khi tìm ra lý do cụ thể, không đổi vì hồi hộp.`]

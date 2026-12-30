@@ -3,7 +3,7 @@ M('n1-15-1', {
   s: [`継承: người sau nhận và giữ tiếp. 伝承: truyền qua nhiều đời.`, `趣がある: có phong vị; 情緒: không khí gợi cảm xúc.`, `斬新 mới táo bạo, 素朴 mộc mạc, 独創 sáng tạo riêng.`, `鑑賞: thưởng thức nghệ thuật.`],
   x: [
     [`鑑賞, 観賞, 干渉`, `Ba từ đều đọc かんしょう. <b>鑑賞</b>: tranh, nhạc, phim, có suy ngẫm. <b>観賞</b>: ngắm hoa, cá cảnh, chỉ cần đẹp mắt. <b>干渉</b>: can thiệp vào chuyện người khác. Đề chữ Hán rất thích nhóm này.`],
-    [`趣 và 情緒`, `趣のある庭: khu vườn có nét riêng đáng ngắm. 下町の情緒: không khí của phố cổ, làm lòng người xao động. 趣 nghiêng về cái đẹp của vật, 情緒 nghiêng về cảm xúc của người. 情緒不安定 là tâm trạng thất thường, nghĩa khác hẳn.`],
+    [`趣 và 情緒`, `趣のある庭: khu vườn có nét riêng đáng ngắm. 下町の情緒: phong vị của khu phố bình dân lâu đời, làm lòng người xao động. 趣 nghiêng về cái đẹp của vật, 情緒 nghiêng về cảm xúc của người. 情緒不安定 là tâm trạng thất thường, nghĩa khác hẳn.`],
     [`斬新 khác 新鮮`, `新鮮 là tươi, hoặc mới lạ dễ chịu: 新鮮な魚, 新鮮な気持ち. 斬新 là mới tới mức phá lệ: 斬新なデザイン. Rau quả không thể 斬新.`]
   ]
 });
@@ -28,7 +28,7 @@ Thứ nên giữ, phải chăng là tác dụng mà hình thức ấy mang lại
   ]
 });
 M('n1-15-4', {
-  s: [`Chủ đề: vì sao phòng này hầu như không có bảng giải thích.`, `Khách dành hơn nửa thời gian để đọc chữ, chỉ liếc qua tranh.`, `Mục đích: để khách nhìn tranh bằng mắt mình trước.`, `Sổ nhỏ ở cửa ra dành cho ai muốn biết thêm.`],
+  s: [`Chủ đề: vì sao phòng này hầu như không có bảng giải thích.`, `Khách dành từ nửa thời gian trở lên để đọc chữ, chỉ liếc qua tranh.`, `Mục đích: để khách nhìn tranh bằng mắt mình trước.`, `Sổ nhỏ ở cửa ra dành cho ai muốn biết thêm.`],
   v: [`F:Phòng này hầu như không có bảng giải thích. Cũng có khách tới xem góp ý rằng như vậy là thiếu chu đáo. Tuy nhiên, việc này có lý do ạ. Trước đây, khi chúng tôi khảo sát cách khách xem tranh, hơn một nửa thời gian đứng trước tranh được dùng để đọc lời giải thích. Đọc xong thì liếc qua bức tranh rồi đi sang bức kế. Như thế, kiến thức có tăng nhưng không thể nói là đã đối diện với bức tranh. Vì vậy, ở phòng này, chúng tôi muốn trước hết quý khách ngắm bằng chính mắt mình, bao lâu tùy thích. Với những ai muốn biết về tác giả và thời đại, chúng tôi có chuẩn bị một cuốn sổ nhỏ ở lối ra. Việc so đáp án, xin hãy để tới cuối cùng.`],
   x: [
     [`Chủ đề bao trùm cả bài`, `Phàn nàn, khảo sát, ý định, sổ nhỏ: bốn mảnh đều trả lời một câu hỏi “vì sao không có bảng?”. Lựa chọn như “kết quả khảo sát khách” hay “cách dùng sổ” chỉ đúng một mảnh. Hãy chọn câu mà mảnh nào cũng nằm gọn bên trong.`],
